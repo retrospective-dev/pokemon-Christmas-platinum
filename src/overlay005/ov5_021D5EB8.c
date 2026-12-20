@@ -2530,7 +2530,7 @@ static void ov5_021D7E54(SysTask *param0, void *param1)
 
     switch (v0->unk_BA2) {
     case 0:
-        ov5_021D7210(&v2->unk_00, v0, 1, 30, 6, 3, -5, 2, 1, ov5_021D8098);
+        ov5_021D7210(&v2->unk_00, v0, 2, 20, 12, 2, -6, 2, 2, ov5_021D8098);
         ov5_021D7308(&v2->unk_4C, &v2->unk_1C, v0->unk_00->fieldSystem->fogMan, 3, 0x6F6F + -0x200, GX_RGB(24, 24, 24), 2, v0->unk_BA4);
 
         v2->unk_B4[0] = 8;
@@ -2551,7 +2551,7 @@ static void ov5_021D7E54(SysTask *param0, void *param1)
         }
         break;
     case 2:
-        ov5_021D7210(&v2->unk_00, v0, 6, 3, 6, 3, -5, 2, 1, ov5_021D8098);
+        ov5_021D7210(&v2->unk_00, v0, 12, 2, 12, 2, -6, 2, 2, ov5_021D8098);
 
         if (v0->unk_BA4 != 0) {
             v2->unk_1C.unk_00 = v0->unk_00->fieldSystem->fogMan;
@@ -2560,7 +2560,7 @@ static void ov5_021D7E54(SysTask *param0, void *param1)
         }
 
         v2->unk_B4[1] = 0;
-        ov5_021D7568(v0, ov5_021D8098, 20, 2, 3, ov5_021D81BC);
+        ov5_021D7568(v0, ov5_021D8098, 40, 2, 3, ov5_021D81BC);
         v0->unk_BA2 = 3;
         break;
     case 3:

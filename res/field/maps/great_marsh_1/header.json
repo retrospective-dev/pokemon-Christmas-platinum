@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_GreatMarsh",
   "textBank": "TEXT_BANK_GREAT_MARSH_1",
   "popupStyle": "MAP_LABEL_WINDOW_FOREST",
-  "weather": "OVERWORLD_WEATHER_SNOWING",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_ZOOMED_IN",
   "battleBackground": "BACKGROUND_FOREST",
   "mapType": "MAP_TYPE_OUTDOORS",

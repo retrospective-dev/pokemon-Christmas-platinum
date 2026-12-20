@@ -3669,8 +3669,7 @@ int BattleSystem_TriggerEffectOnSwitch(BattleSystem *battleSys, BattleContext *b
                     result = SWITCH_IN_CHECK_RESULT_BREAK;
                     break;
 
-                // Christmas hack: light snow is cosmetic only, no battle Hail
-                case OVERWORLD_WEATHER_HEAVY_SNOW:
+                // Christmas hack: light and heavy snow are cosmetic only; Blizzard still hails
                 case OVERWORLD_WEATHER_BLIZZARD:
                     subscript = subscript_overworld_hail;
                     result = SWITCH_IN_CHECK_RESULT_BREAK;

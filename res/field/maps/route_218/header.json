@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_Route218",
   "textBank": "TEXT_BANK_ROUTE_218",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_SNOWING",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_DEFAULT",
   "battleBackground": "BACKGROUND_PLAIN",
   "mapType": "MAP_TYPE_OUTDOORS",

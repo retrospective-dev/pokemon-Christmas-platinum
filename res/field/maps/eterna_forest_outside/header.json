@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_EternaForest",
   "textBank": "TEXT_BANK_ETERNA_FOREST_OUTSIDE",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_SNOWING",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_DEFAULT",
   "battleBackground": "BACKGROUND_PLAIN",
   "mapType": "MAP_TYPE_OUTDOORS",
