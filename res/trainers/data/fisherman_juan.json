@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
             ]
         },
         {

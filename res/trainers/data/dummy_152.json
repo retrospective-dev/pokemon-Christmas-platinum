@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 36,
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 12,
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

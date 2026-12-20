@@ -39,15 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

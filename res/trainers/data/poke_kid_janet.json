@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

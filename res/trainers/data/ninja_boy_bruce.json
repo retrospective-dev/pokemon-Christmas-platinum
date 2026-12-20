@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You look like you could use\n",
-                "some holiday cheer. A battle\r",
-                "should do it!\r"
+                "I hid in a snowdrift to ambush\n",
+                "you! Merry Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Spotted in the snow...\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

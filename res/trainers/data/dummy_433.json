@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 50,
             "en_US": [
-                "My guitar’s tuned to Christmas\n",
-                "cheer! Let’s rock!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 29,
             "en_US": [
-                "Even the snow’s on your side\n",
-                "today!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

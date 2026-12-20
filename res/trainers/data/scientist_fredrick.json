@@ -43,15 +43,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

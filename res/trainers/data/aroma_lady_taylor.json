@@ -31,16 +31,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

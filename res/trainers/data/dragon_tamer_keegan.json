@@ -32,15 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My dragons breathe fire to\n",
-                "keep me warm in the snow!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Trapinch needs a mince pie\n",
-                "and a long nap.\n"
+                "My dragons need to warm up by\n",
+                "the fire.\n"
             ]
         },
         {

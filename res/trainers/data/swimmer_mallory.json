@@ -30,14 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

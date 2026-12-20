@@ -66,15 +66,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see whose team is the\n",
-                "merriest!\r"
+                "My rarest ornament is a golden\n",
+                "Delibird. Battle me for a\r",
+                "look!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

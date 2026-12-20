@@ -41,16 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see if you’re good\n",
-                "enough to be my Christmas\r",
-                "challenge!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

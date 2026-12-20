@@ -41,14 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Even dragons love Christmas!\n",
-                "Let’s battle!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

@@ -26,16 +26,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

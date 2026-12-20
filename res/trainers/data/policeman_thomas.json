@@ -30,15 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

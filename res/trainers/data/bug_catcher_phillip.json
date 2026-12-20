@@ -53,16 +53,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I hung up my stocking and came\n",
-                "straight out to battle. Let’s\r",
-                "go!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

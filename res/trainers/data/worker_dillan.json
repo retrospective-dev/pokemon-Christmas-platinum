@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "We’re putting up the town’s\n",
+                "Christmas lights. Battle me on\r",
+                "my break!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

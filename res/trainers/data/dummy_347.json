@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 32,
             "en_US": [
-                "Do you like my Christmas\n",
-                "outfit? Let’s battle!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 23,
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "My festive look is ruined!\n"
             ]
         },
         {

@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

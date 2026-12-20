@@ -30,15 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I’ve been skiing since\n",
+                "Christmas morning! Battle me\r",
+                "on the slopes!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

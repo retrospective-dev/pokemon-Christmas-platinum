@@ -39,16 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Finneon has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

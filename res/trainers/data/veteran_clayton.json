@@ -42,15 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It’s too cold to stand around.\n",
-                "Let’s warm up with a battle!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

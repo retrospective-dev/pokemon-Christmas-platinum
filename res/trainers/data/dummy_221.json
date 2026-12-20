@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 18,
             "en_US": [
-                "My Rattata wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 13,
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

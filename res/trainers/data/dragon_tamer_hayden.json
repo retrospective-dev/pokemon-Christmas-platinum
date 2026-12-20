@@ -32,15 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "My dragons need to warm up by\n",
+                "the fire.\n"
             ]
         },
         {

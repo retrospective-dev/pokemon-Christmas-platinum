@@ -56,16 +56,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

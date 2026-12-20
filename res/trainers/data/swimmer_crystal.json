@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Brr! I’m going back in to warm\n",
-                "up. Wait...\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

@@ -30,14 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

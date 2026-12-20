@@ -30,17 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "Fairy lights on my bike! Let’s\n",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

@@ -39,14 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

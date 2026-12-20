@@ -65,7 +65,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "You’ve got the spirit of a\n",
+                "true champion!\n"
             ]
         }
     ]

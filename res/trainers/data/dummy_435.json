@@ -22,16 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 50,
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "My guitar’s tuned to Christmas\n",
+                "cheer! Let’s rock!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 29,
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

@@ -42,16 +42,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My team’s been fed on\n",
-                "Christmas pudding. They’re\r",
-                "full of energy!\r"
+                "Let’s see if you’re good\n",
+                "enough to be my Christmas\r",
+                "challenge!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

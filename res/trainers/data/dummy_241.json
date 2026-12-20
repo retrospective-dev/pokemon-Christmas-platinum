@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 55,
             "en_US": [
-                "Ice fishing at Christmas is\n",
-                "the most peaceful thing. Until\r",
-                "a trainer shows up!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 10,
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

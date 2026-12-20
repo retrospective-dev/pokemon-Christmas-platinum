@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 32,
             "en_US": [
-                "My Rattata has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 6,
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

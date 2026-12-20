@@ -56,16 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Scyther has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A worthy rival to end the\n",
-                "year!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

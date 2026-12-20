@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll battle you, then it’s\n",
-                "back home for hot cocoa!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

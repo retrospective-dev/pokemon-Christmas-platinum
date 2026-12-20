@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "Christmas is the cutest time\n",
+                "of year! Battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

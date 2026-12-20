@@ -32,15 +32,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Dratini has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

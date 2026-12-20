@@ -22,17 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I climbed a mountain to find\n",
-                "the perfect Christmas tree.\r",
-                "Now let’s battle!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

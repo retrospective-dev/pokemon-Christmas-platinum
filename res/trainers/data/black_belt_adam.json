@@ -22,15 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

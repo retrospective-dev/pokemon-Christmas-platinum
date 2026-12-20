@@ -42,16 +42,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "Christmas in the snow is where\n",
+                "real trainers are made!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Even the snow’s on your side\n",
-                "today!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

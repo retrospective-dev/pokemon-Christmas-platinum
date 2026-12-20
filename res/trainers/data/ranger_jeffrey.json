@@ -23,14 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I’m keeping the wild Pokémon\n",
+                "warm this winter. Battle me!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

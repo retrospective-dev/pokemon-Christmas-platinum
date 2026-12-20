@@ -42,15 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It’s too cold to stand around.\n",
-                "Let’s warm up with a battle!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

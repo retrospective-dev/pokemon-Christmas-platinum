@@ -39,14 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

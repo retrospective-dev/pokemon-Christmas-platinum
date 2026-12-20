@@ -30,16 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "My collection is incomplete...\n"
             ]
         },
         {

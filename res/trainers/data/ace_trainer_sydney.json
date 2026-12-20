@@ -42,16 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A worthy rival to end the\n",
-                "year!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

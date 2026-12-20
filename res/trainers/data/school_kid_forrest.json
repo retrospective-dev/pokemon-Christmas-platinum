@@ -28,16 +28,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "I’ll study battling over the\n",
+                "holidays!\n"
             ]
         },
         {

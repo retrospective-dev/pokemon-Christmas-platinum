@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The sea’s freezing, but I swim\n",
-                "every Christmas Day! Battle me\r",
-                "while I thaw!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Brr! I’m going back in to warm\n",
-                "up. Wait...\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

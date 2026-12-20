@@ -24,15 +24,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "I’ll ask Santa for stronger\n",
+                "Pokémon!\n"
             ]
         },
         {

@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 32,
             "en_US": [
-                "I hung up my stocking and came\n",
-                "straight out to battle. Let’s\r",
-                "go!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 16,
             "en_US": [
-                "My Rattata needs a mince pie\n",
-                "and a long nap.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

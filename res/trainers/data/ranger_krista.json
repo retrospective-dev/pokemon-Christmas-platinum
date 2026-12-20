@@ -32,15 +32,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Even the snow’s on your side\n",
-                "today!\n"
+                "Back to my patrol.\n"
             ]
         },
         {

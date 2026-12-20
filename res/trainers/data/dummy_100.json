@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 29,
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 16,
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

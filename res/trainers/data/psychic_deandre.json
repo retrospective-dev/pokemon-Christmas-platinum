@@ -27,15 +27,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "I foresaw a battle on this\n",
+                "snowy day... and here you are!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

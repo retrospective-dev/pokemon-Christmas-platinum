@@ -22,15 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 27,
             "en_US": [
-                "It’s too cold to stand around.\n",
-                "Let’s warm up with a battle!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 8,
             "en_US": [
-                "I didn’t foresee that!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

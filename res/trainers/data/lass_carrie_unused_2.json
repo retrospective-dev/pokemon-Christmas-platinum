@@ -40,15 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

@@ -24,15 +24,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "My poor festive darlings!\n"
             ]
         },
         {

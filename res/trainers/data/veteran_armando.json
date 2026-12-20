@@ -56,16 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got the spirit of a\n",
-                "true champion!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

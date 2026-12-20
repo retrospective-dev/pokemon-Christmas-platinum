@@ -30,16 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

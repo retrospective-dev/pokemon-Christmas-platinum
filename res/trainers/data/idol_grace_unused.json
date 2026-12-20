@@ -21,16 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Clefairy has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "My fans gave me so many\n",
+                "presents! Now it’s my turn to\r",
+                "give you a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

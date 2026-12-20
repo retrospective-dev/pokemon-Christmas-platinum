@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "Ice fishing at Christmas is\n",
+                "the most peaceful thing. Until\r",
+                "a trainer shows up!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

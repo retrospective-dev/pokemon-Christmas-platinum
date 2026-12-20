@@ -21,15 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Would you like a battle with\n",
+                "your Christmas pudding?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

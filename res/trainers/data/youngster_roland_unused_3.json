@@ -30,15 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "I’m wearing my new Christmas\n",
+                "jumper! Battle me!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll ask Santa for stronger\n",
-                "Pokémon!\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

@@ -39,14 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

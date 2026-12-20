@@ -48,7 +48,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         }
     ]

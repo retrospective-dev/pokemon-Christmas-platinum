@@ -22,14 +22,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m snowed under!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

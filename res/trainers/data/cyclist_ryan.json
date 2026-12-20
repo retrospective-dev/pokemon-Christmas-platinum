@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see whose team is the\n",
-                "merriest!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "Skidded on the ice!\n"
             ]
         },
         {

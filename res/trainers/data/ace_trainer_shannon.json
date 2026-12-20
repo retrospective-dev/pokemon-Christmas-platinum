@@ -53,15 +53,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Cherrim needs a mince pie\n",
-                "and a long nap.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

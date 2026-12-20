@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "We’re reporting live on\n",
+                "Christmas in Sinnoh! Can we\r",
+                "film a battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "What a Christmas scoop!\n"
             ]
         },
         {

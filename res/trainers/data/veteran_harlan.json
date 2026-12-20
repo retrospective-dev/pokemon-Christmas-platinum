@@ -56,14 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see whose team is the\n",
-                "merriest!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

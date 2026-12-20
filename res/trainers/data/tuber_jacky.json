@@ -26,15 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "I’m going back in the warm\n",
+                "water!\n"
             ]
         },
         {

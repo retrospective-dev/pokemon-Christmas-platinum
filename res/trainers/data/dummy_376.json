@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 83,
             "en_US": [
-                "I’ll battle you, then it’s\n",
-                "back home for hot cocoa!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 30,
             "en_US": [
-                "That’s a wrap... like a\n",
-                "present!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

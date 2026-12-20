@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 86,
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "My fans gave me so many\n",
+                "presents! Now it’s my turn to\r",
+                "give you a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 5,
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

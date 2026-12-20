@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 33,
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "Daddy bought me a gold-plated\n",
+                "Christmas tree! Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 12,
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

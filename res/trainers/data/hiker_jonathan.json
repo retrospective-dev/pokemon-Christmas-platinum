@@ -22,16 +22,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

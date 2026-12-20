@@ -22,16 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I climbed a mountain to find\n",
-                "the perfect Christmas tree.\r",
-                "Now let’s battle!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

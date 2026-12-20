@@ -51,15 +51,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I trained through every\n",
-                "snowstorm this winter! Hyah!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

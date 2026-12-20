@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 21,
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 24,
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

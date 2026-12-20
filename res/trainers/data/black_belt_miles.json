@@ -22,15 +22,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I trained through every\n",
-                "snowstorm this winter! Hyah!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

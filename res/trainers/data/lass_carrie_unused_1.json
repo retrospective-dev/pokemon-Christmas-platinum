@@ -37,15 +37,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas is the cutest time\n",
-                "of year! Battle!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

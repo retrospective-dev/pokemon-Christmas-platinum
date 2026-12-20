@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "Hard hat, tinsel and a battle.\n",
+                "That’s how I do Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

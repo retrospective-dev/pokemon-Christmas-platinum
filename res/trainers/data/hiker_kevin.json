@@ -49,15 +49,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snowy trails, rocky paths...\n",
-                "and a battle at the end! Merry\r",
-                "Christmas!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

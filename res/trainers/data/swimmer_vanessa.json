@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Brr! I’m going back in to warm\n",
-                "up. Wait...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

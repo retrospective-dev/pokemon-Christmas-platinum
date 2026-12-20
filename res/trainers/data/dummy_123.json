@@ -22,17 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 24,
             "en_US": [
-                "My Rattata has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 15,
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

@@ -48,15 +48,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "Can I open my presents now?\n"
             ]
         },
         {

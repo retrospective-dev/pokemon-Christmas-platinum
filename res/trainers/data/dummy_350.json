@@ -22,16 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 45,
             "en_US": [
-                "Fresh snow, fresh battle!\n",
-                "Let’s go!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 9,
             "en_US": [
-                "My Rattata needs a mince pie\n",
-                "and a long nap.\n"
+                "Wiped out on the slopes!\n"
             ]
         },
         {

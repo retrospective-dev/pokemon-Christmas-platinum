@@ -41,17 +41,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

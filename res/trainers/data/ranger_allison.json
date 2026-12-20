@@ -32,17 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Marill has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "Snowy forests are beautiful at\n",
+                "Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

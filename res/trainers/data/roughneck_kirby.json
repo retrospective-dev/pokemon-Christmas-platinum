@@ -21,14 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Even tough guys love\n",
-                "Christmas! Battle me!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "...Merry Christmas, I guess.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

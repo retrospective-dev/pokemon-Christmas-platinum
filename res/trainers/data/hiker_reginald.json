@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I hung up my stocking and came\n",
-                "straight out to battle. Let’s\r",
-                "go!\r"
+                "Snowy trails, rocky paths...\n",
+                "and a battle at the end! Merry\r",
+                "Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

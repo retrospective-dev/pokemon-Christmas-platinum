@@ -39,16 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Wingull wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

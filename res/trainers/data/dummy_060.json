@@ -22,17 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 27,
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 32,
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

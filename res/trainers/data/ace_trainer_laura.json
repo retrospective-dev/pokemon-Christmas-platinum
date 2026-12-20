@@ -28,16 +28,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My team’s been fed on\n",
-                "Christmas pudding. They’re\r",
-                "full of energy!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "You’re colder than the\n",
+                "blizzard!\n"
             ]
         },
         {

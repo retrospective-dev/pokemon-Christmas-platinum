@@ -22,15 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 85,
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 30,
             "en_US": [
-                "My hypothesis has melted.\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

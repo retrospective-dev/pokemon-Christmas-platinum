@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 65,
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 20,
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

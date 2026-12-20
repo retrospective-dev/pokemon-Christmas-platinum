@@ -42,16 +42,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

@@ -41,15 +41,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Even the snow’s on your side\n",
-                "today!\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

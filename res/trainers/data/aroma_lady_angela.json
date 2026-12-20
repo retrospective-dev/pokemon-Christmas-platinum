@@ -26,15 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What a lovely festive scent of\n",
-                "defeat.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

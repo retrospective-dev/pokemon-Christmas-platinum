@@ -26,17 +26,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My powers tell me you’ll get a\n",
-                "lovely present this year. But\r",
-                "first, a battle!\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

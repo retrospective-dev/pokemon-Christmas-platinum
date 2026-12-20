@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

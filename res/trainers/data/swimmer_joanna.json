@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

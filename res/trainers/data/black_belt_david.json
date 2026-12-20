@@ -41,14 +41,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It’s too cold to stand around.\n",
-                "Let’s warm up with a battle!\r"
+                "My Christmas present to\n",
+                "myself: a tough battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "My festive fists failed me!\n"
             ]
         },
         {

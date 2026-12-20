@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My ship’s decked with lights\n",
-                "from bow to stern! Ahoy and\r",
-                "Merry Christmas!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

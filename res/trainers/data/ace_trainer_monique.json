@@ -56,17 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Luxray wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

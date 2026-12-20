@@ -22,15 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll battle you, then it’s\n",
-                "back home for hot cocoa!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

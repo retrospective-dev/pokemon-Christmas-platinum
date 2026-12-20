@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 18,
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "We’re putting up the town’s\n",
+                "Christmas lights. Battle me on\r",
+                "my break!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 17,
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

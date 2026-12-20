@@ -39,16 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The sea’s freezing, but I swim\n",
-                "every Christmas Day! Battle me\r",
-                "while I thaw!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Marill needs a mince pie\n",
-                "and a long nap.\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -48,16 +48,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Christmas came early! A\n",
-                "challenger!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
             ]
         },
         {

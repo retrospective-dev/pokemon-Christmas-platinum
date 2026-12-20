@@ -25,16 +25,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "Snowflakes in my hair and a\n",
+                "battle ahead. Perfect!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -41,15 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

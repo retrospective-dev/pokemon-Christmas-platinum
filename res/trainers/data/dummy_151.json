@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 43,
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 9,
             "en_US": [
-                "Brr! I’m going back in to warm\n",
-                "up. Wait...\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

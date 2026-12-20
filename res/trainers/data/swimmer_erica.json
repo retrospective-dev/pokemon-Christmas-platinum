@@ -21,16 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

@@ -26,17 +26,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My team’s been fed on\n",
-                "Christmas pudding. They’re\r",
-                "full of energy!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "My hypothesis has melted.\n"
             ]
         },
         {

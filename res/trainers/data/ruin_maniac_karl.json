@@ -41,16 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I hung up my stocking and came\n",
-                "straight out to battle. Let’s\r",
-                "go!\r"
+                "They had midwinter festivals\n",
+                "thousands of years ago! Let’s\r",
+                "battle like the ancients!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

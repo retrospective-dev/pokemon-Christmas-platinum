@@ -56,15 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "Christmas in the snow is where\n",
+                "real trainers are made!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

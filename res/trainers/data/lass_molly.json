@@ -25,17 +25,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You look like you could use\n",
-                "some holiday cheer. A battle\r",
-                "should do it!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

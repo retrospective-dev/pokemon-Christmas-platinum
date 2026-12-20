@@ -31,15 +31,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Xatu has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ho ho... oh no.\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -41,15 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m searching for ancient\n",
-                "Christmas decorations in the\r",
-                "ruins!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

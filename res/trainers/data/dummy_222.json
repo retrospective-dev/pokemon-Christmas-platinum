@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 29,
             "en_US": [
-                "Merry Christmas! My present to\n",
-                "you is a battle!\r"
+                "School’s out for Christmas!\n",
+                "Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 4,
             "en_US": [
-                "You’ve got more fight in you\n",
-                "than a Delibird with a sack of\r",
-                "presents!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

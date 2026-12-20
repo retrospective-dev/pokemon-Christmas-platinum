@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 85,
             "en_US": [
-                "My Rattata wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 30,
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

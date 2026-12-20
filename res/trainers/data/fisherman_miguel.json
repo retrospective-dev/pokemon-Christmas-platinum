@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
             ]
         },
         {

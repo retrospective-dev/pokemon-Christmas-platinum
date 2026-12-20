@@ -54,15 +54,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I hung up my stocking and came\n",
-                "straight out to battle. Let’s\r",
-                "go!\r"
+                "A Christmas Day swim and a\n",
+                "battle? Best holiday ever!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

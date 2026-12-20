@@ -21,14 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

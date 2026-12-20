@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m patrolling for anyone\n",
-                "who’s been naughty this\r",
-                "Christmas!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re cleared for Christmas!\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

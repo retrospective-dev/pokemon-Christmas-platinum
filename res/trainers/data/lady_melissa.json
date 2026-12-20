@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My team’s been fed on\n",
-                "Christmas pudding. They’re\r",
-                "full of energy!\r"
+                "Christmas in the snow is so\n",
+                "elegant, don’t you think?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

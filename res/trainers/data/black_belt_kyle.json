@@ -22,15 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Christmas present to\n",
-                "myself: a tough battle!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

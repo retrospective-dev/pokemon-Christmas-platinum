@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 16,
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 6,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

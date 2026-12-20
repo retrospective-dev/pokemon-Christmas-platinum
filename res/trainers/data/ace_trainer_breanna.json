@@ -53,16 +53,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see if you’re good\n",
-                "enough to be my Christmas\r",
-                "challenge!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

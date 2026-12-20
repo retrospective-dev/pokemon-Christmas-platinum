@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You look like you could use\n",
-                "some holiday cheer. A battle\r",
-                "should do it!\r"
+                "We’re putting up the town’s\n",
+                "Christmas lights. Battle me on\r",
+                "my break!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

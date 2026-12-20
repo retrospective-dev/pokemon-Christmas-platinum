@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 19,
             "en_US": [
-                "I’m keeping the wild Pokémon\n",
-                "warm this winter. Battle me!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 29,
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

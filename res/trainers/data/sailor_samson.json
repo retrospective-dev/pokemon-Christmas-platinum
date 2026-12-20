@@ -51,16 +51,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "Shipwrecked on Christmas!\n"
             ]
         },
         {

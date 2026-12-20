@@ -32,15 +32,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll battle you, then it’s\n",
-                "back home for hot cocoa!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow! Merry Christmas to you,\n",
-                "winner!\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

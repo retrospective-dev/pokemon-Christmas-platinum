@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 32,
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 9,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 33,
             "en_US": [
-                "Ho ho ho! I’m the Christmas\n",
-                "clown! Let’s have a laugh and\r",
-                "a battle!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 5,
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

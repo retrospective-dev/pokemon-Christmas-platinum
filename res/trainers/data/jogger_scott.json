@@ -21,16 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You look like you could use\n",
-                "some holiday cheer. A battle\r",
-                "should do it!\r"
+                "I’m doing a Christmas morning\n",
+                "run! Keep up if you can!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

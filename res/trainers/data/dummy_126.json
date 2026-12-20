@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 31,
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 30,
             "en_US": [
-                "My festive fists failed me!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

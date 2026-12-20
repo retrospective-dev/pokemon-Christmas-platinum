@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been skiing since\n",
-                "Christmas morning! Battle me\r",
-                "on the slopes!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wiped out on the slopes!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

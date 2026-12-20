@@ -42,15 +42,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It’s too cold to stand around.\n",
-                "Let’s warm up with a battle!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

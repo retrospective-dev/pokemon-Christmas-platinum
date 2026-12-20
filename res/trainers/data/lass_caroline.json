@@ -37,17 +37,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Cherubi wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

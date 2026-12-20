@@ -22,15 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 15,
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "I got a Running Shoes upgrade\n",
+                "for Christmas! Battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 14,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

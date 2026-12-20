@@ -24,16 +24,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I finished my Christmas\n",
-                "shopping, so now I’ve got time\r",
-                "to battle you!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Lost you like a fish off the\n",
-                "hook... wait, I lost!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -22,17 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 66,
             "en_US": [
-                "Snow’s falling, the lights are\n",
-                "up... perfect weather for a\r",
-                "battle!\r"
+                "Today’s special: Christmas\n",
+                "dinner and a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 19,
             "en_US": [
-                "Your table is ready... for a\n",
-                "victory feast!\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

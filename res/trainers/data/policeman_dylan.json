@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Hoothoot wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

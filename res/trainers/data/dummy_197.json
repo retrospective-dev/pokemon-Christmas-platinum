@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 27,
             "en_US": [
-                "I’ll battle you, then it’s\n",
-                "back home for hot cocoa!\r"
+                "We’re putting up the town’s\n",
+                "Christmas lights. Battle me on\r",
+                "my break!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 14,
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

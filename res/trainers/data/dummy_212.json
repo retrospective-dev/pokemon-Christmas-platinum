@@ -22,15 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 32,
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "I trained through every\n",
+                "blizzard this year. Show me\r",
+                "what you’ve got!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 16,
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

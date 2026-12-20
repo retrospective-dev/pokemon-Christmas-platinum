@@ -22,17 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 22,
             "en_US": [
-                "A Christmas Day swim and a\n",
-                "battle? Best holiday ever!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 7,
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

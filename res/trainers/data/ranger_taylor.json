@@ -32,15 +32,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m keeping the wild Pokémon\n",
-                "warm this winter. Battle me!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "Back to my patrol.\n"
             ]
         },
         {

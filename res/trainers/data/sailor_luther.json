@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "My ship’s decked with lights\n",
+                "from bow to stern! Ahoy and\r",
+                "Merry Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

@@ -23,17 +23,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Raichu has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "I packed a Christmas picnic\n",
+                "for my Pokémon!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re definitely on the nice\n",
-                "list. And on my list of strong\r",
-                "trainers!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

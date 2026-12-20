@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 27,
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 9,
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

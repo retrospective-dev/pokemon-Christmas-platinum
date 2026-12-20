@@ -22,17 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 46,
             "en_US": [
-                "The sea’s freezing, but I swim\n",
-                "every Christmas Day! Battle me\r",
-                "while I thaw!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 21,
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

@@ -22,16 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 17,
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "A battle on a snowy day...\n",
+                "reminds me of my youth!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 16,
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

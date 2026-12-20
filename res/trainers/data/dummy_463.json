@@ -30,7 +30,8 @@
             "type": "TRMSG_DEFEAT",
             "garbage": 9,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

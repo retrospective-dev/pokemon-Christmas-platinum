@@ -22,15 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 30,
             "en_US": [
-                "Ho ho ho! Ready for a festive\n",
-                "battle?\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 26,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "My poor festive darlings!\n"
             ]
         },
         {

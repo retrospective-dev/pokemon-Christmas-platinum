@@ -29,14 +29,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A trainer! The best present I\n",
-                "could ask for!\r"
+                "I’m researching why snowflakes\n",
+                "are all different. Battle me\r",
+                "for science!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get you next Christmas!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

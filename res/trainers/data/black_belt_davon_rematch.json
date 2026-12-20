@@ -47,7 +47,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My festive fists failed me!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         }
     ]

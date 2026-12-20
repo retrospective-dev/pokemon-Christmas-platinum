@@ -39,7 +39,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         }
     ]

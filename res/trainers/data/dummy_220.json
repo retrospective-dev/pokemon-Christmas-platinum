@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 18,
             "en_US": [
-                "I’ll unwrap your strategy like\n",
-                "a present!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 15,
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

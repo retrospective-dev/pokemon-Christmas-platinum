@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The pool’s heated so I can\n",
-                "splash in the snow! Battle!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m going back in the warm\n",
-                "water!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

@@ -30,14 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Even ninjas celebrate\n",
-                "Christmas! Surprise!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Spotted in the snow...\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

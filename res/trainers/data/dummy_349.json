@@ -22,16 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 33,
             "en_US": [
-                "Let’s make this battle a\n",
-                "Christmas memory!\r"
+                "I’ve been skiing since\n",
+                "Christmas morning! Battle me\r",
+                "on the slopes!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 21,
             "en_US": [
-                "My team’s going to need extra\n",
-                "Christmas pudding to recover.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

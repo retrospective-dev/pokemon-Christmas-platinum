@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 25,
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 15,
             "en_US": [
-                "I’ll be getting coal in my\n",
-                "stocking after that...\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

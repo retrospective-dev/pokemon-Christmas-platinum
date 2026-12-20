@@ -31,15 +31,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "I foresaw a battle on this\n",
+                "snowy day... and here you are!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Solrock needs a mince pie\n",
-                "and a long nap.\n"
+                "I didn’t foresee that!\n"
             ]
         },
         {

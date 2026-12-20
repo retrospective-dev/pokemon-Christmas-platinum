@@ -39,17 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Carvanha wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, that’s my New Year’s\n",
-                "resolution sorted: train\r",
-                "harder!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

@@ -22,16 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 33,
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "Christmas in the snow is where\n",
+                "real trainers are made!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 12,
             "en_US": [
-                "That battle melted me like a\n",
-                "snowman in spring!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

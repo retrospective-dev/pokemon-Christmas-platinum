@@ -38,16 +38,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Wingull has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "I sailed home for Christmas.\n",
+                "Let’s battle on the docks!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Christmas wish didn’t come\n",
-                "true...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

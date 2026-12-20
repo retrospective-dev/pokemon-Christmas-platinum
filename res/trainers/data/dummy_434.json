@@ -22,15 +22,17 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 50,
             "en_US": [
-                "My guitar’s tuned to Christmas\n",
-                "cheer! Let’s rock!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 29,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

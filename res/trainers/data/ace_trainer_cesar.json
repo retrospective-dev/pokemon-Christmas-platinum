@@ -28,15 +28,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "An elite trainer never takes\n",
-                "Christmas off!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Even the snow’s on your side\n",
-                "today!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

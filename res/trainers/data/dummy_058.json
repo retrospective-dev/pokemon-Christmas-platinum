@@ -22,16 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 29,
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 11,
             "en_US": [
-                "That was the best present I\n",
-                "got all year.\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

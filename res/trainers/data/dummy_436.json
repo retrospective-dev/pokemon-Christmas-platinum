@@ -22,17 +22,16 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 50,
             "en_US": [
-                "You look like you could use\n",
-                "some holiday cheer. A battle\r",
-                "should do it!\r"
+                "I wrote a Christmas song!\n",
+                "Battle me and I’ll play you\r",
+                "the chorus!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 29,
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

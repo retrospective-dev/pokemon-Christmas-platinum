@@ -49,15 +49,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been practising all\n",
-                "through the holidays. Let’s\r",
-                "see if it paid off!\r"
+                "My Christmas present to\n",
+                "myself: a tough battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bah! Humbug!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

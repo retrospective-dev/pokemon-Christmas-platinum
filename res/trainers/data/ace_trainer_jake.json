@@ -40,14 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Santa brought me new moves\n",
-                "this year. Want to see them?\r"
+                "Let’s see if you’re good\n",
+                "enough to be my Christmas\r",
+                "challenge!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped my whole team!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

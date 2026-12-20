@@ -46,7 +46,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wiped out on the slopes!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         }
     ]

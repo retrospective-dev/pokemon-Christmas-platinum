@@ -25,16 +25,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Roselia has been looking\n",
-                "forward to this since\r",
-                "Christmas Eve!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My Roselia needs a mince pie\n",
-                "and a long nap.\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

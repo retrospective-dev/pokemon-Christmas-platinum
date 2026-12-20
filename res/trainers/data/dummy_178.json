@@ -22,16 +22,18 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 70,
             "en_US": [
-                "I’m on the nice list, but I\n",
-                "battle like I’m on the naughty\r",
-                "one!\r"
+                "I wrote a Christmas song!\n",
+                "Battle me and I’ll play you\r",
+                "the chorus!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 23,
             "en_US": [
-                "Ho ho... oh no.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

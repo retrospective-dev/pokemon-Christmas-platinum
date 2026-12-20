@@ -42,16 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Electabuzz wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not quite the gift I was\n",
-                "hoping for!\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

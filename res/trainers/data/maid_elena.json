@@ -26,7 +26,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ll get back to the tinsel.\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         }
     ]

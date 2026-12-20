@@ -28,15 +28,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see whose team is the\n",
-                "merriest!\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re colder than the\n",
-                "blizzard!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

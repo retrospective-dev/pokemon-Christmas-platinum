@@ -24,15 +24,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tis the season to battle! Here\n",
-                "I come!\r"
+                "I foresaw a battle on this\n",
+                "snowy day... and here you are!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was colder than the snow\n",
-                "outside!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

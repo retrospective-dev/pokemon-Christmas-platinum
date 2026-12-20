@@ -31,15 +31,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I foresaw a battle on this\n",
-                "snowy day... and here you are!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost, but I’m still in the\n",
-                "Christmas spirit!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

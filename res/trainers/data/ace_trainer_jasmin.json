@@ -28,16 +28,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Drapion wants to battle\n",
-                "before the Christmas dinner\r",
-                "gets cold!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A worthy rival to end the\n",
-                "year!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

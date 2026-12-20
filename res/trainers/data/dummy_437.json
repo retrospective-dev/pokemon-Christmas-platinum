@@ -22,17 +22,15 @@
             "type": "TRMSG_PRE_BATTLE",
             "garbage": 85,
             "en_US": [
-                "My team’s been fed on\n",
-                "Christmas pudding. They’re\r",
-                "full of energy!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "garbage": 5,
             "en_US": [
-                "My Rattata needs a mince pie\n",
-                "and a long nap.\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {
