@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_OreburghMine",
   "textBank": "TEXT_BANK_JUBILIFE_CITY",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
+  "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_DEFAULT",
   "battleBackground": "BACKGROUND_CAVE_1",
   "mapType": "MAP_TYPE_CAVE",
