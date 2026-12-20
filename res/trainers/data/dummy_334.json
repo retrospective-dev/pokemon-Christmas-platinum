@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 33
+            "garbage": 33,
+            "en_US": [
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 19
+            "garbage": 19,
+            "en_US": [
+                "I’ll ask Santa for a better\n",
+                "team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

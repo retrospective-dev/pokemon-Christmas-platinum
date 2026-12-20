@@ -55,17 +55,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "As an Ace Trainer, I have to take\n",
-                "battles in stride.\r",
-                "I need to stay cool and calm whether\n",
-                "I win or lose.\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Aiyeeeeh!\n",
-                "We lost!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

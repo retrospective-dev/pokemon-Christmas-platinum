@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m keeping my eyes open for crime.\n",
-                "Anyone arousing suspicion here?\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Now, just hold on. I didn’t say that\n",
-                "you were shady looking!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

@@ -31,13 +31,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’d sensed the presence of a\n",
-                "Trainer for a while. It was you!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Defeating you will be no easy matter.\n"
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

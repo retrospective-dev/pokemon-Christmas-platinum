@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Go for it, my Pokémon!\n",
-                "I’ll do my best, too!\r"
+                "Christmas campfire stories...\n",
+                "and a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh...\n",
-                "We lost...\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

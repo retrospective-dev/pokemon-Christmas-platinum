@@ -21,13 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It might not look like it, but I’m\n",
-                "traveling now.\r"
+                "A Christmas Day swim and a\n",
+                "battle? Best holiday ever!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve got the upper hand on me.\n"
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -20,11 +20,16 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "We’re just out on a power walk!\r"
+            "en_US": [
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, you!\n"
+            "en_US": [
+                "I’ll get you next Christmas!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

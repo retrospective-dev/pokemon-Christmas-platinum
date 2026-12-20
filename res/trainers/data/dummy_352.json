@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 32
+            "garbage": 32,
+            "en_US": [
+                "My Rattata has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 6
+            "garbage": 6,
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

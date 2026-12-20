@@ -31,13 +31,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whoa! You startled me!\n",
-                "Well, we may as well battle!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Your power startles me!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

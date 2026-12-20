@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m a rookie breeder, but I’ll do\n",
-                "my very best!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "It’s all right!\n",
-                "I’m still a rookie!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

@@ -39,13 +39,18 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Me and my Pokémon are pumped up\n",
-                "and ready to go all out!\r"
+                "My Carvanha wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Our muscles are deflating...\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

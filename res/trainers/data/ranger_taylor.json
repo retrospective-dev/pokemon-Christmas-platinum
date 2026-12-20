@@ -32,13 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hi, Trainer!\n",
-                "Can you keep up with me?\r"
+                "I’m keeping the wild Pokémon\n",
+                "warm this winter. Battle me!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve got energy to burn!\n"
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -39,13 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh? A little kid like you is going to\n",
-                "teach me about Pokémon?\r"
+                "Do you like my Christmas\n",
+                "outfit? Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Wow, is that right?\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

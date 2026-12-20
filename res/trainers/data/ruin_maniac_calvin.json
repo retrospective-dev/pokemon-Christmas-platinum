@@ -32,16 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m a treasure hunter.\r",
-                "Today, the loot is a victory from\n",
-                "you!\r"
+                "I’m searching for ancient\n",
+                "Christmas decorations in the\r",
+                "ruins!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I can’t win.\n",
-                "You’re too strong for me to win.\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

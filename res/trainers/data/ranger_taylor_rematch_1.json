@@ -38,7 +38,11 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve got energy to burn!\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         }
     ]
 }

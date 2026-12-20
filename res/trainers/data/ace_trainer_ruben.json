@@ -42,16 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There’s something about you...\n",
-                "You’re not just anybody.\r",
-                "I challenge you!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re at a different level of\n",
-                "expertise for sure!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

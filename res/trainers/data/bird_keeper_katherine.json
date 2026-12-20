@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I go everywhere with my NOCTOWL.\n",
-                "We’re gonna show you owl best! Ha!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "We did our best. That’s what\n",
-                "matters. Right?\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

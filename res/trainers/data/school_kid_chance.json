@@ -29,15 +29,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you lost?\n",
-                "Are you enjoying yourself?\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Let me guess.\n",
-                "You are enjoying yourself.\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

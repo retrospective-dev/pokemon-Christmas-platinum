@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon grew up in the arms of\n",
-                "Mother Nature. They’re tough!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "How could you be tougher than\n",
-                "Mother Nature?\n"
+                "My birds need to warm their\n",
+                "wings...\n"
             ]
         },
         {

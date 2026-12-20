@@ -22,11 +22,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "My Pokémon and I seek only victory!\r"
+            "en_US": [
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Arrrgh! My Pokémon...\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "To swim every sea there is...\n",
-                "That’s my dream!\r"
+                "My Wingull wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Boo!\n",
-                "I’m not done with my dream!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

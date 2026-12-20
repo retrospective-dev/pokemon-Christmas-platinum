@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 9
+            "garbage": 9,
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

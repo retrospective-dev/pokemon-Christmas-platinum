@@ -22,13 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon knows karate!\n",
-                "I’m warning you, it’s a tough one!\r"
+                "I trained through every\n",
+                "snowstorm this winter! Hyah!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I’ve met my match in strength!\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

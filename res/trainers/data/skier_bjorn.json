@@ -30,13 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We Skiers feel Mother Nature through\n",
-                "the soles of our feet!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I got a good taste of your power!\n"
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

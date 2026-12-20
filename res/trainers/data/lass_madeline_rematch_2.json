@@ -37,7 +37,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, I lost! Lalala!\n"
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         }
     ]
 }

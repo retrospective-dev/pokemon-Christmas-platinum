@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 47
+            "garbage": 47,
+            "en_US": [
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 15
+            "garbage": 15,
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

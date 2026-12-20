@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There are Pokémon that grow stronger\n",
-                "when it’s raining.\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Like rain, my tears flow from losing...\n",
-                "They call me the Rain Woman...\n"
+                "My Goldeen needs a mince pie\n",
+                "and a long nap.\n"
             ]
         },
         {

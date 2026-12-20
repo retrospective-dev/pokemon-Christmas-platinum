@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 25
+            "garbage": 25,
+            "en_US": [
+                "Tis the season to battle! Here\n",
+                "I come!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 15
+            "garbage": 15,
+            "en_US": [
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

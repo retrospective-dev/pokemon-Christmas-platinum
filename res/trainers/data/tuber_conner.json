@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Look, look! Look at my Pokémon!\n",
-                "It’s really cool!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wowee! I had to hold on tight to\n",
-                "my inflatable tube!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

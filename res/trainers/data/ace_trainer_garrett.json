@@ -56,15 +56,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I always play for keeps!\n",
-                "This isn’t practice!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Good job!\n",
-                "That was an excellent battle.\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

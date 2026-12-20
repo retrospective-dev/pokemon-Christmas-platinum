@@ -25,7 +25,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re so strong!!!!!\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         }
     ]
 }

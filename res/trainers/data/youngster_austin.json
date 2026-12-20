@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I wear shorts the whole year!\n",
-                "I’ve got energy to burn!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I couldn’t win with just energy...\n",
-                "Nothing’s really that easy!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

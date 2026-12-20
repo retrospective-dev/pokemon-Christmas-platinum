@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Can’t you see I’m fishing?\n",
-                "Don’t talk! You’ll spook the fish!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "How do you like that?\n",
-                "Both my catch and the win got away!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

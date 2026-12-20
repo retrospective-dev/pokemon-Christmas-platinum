@@ -21,17 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "One thing about Water-type Pokémon:\n",
-                "There’s a huge variety!\r",
-                "I’ll show you the Water-type Pokémon I\n",
-                "chose and why I’m so proud of them!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I can’t boast when I lose...\n",
-                "I’m so disappointed...\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

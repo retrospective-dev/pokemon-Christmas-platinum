@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Humph! You’re lost, aren’t you?\n",
-                "I’ll guide you if you can beat me.\r"
+                "Christmas campfire stories...\n",
+                "and a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You didn’t really have to win!\n",
-                "I’m not going to guide you now!\n"
+                "Time to warm up by the\n",
+                "campfire.\n"
             ]
         },
         {

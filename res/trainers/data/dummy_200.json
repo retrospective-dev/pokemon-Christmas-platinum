@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 48
+            "garbage": 48,
+            "en_US": [
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 26
+            "garbage": 26,
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

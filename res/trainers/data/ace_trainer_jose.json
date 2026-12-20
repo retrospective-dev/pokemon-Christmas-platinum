@@ -56,13 +56,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Have you any knowledge of levels\n",
-                "or the stats of Pokémon? Well, I do!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Hmm. I like how you attack.\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

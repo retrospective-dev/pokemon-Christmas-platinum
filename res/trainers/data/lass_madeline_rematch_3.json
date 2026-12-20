@@ -37,7 +37,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, I lost! Lalala!\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         }
     ]
 }

@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 30
+            "garbage": 30,
+            "en_US": [
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 15
+            "garbage": 15,
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -21,13 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "To find my favorite Pokémon, I’ll go\n",
-                "east, west, or any which way!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "But they’re rare Pokémon!\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

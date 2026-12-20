@@ -30,17 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’re a Pokémon Trainer, and so\n",
-                "am I.\r",
-                "When Trainers lock eyes, that means\n",
-                "a battle is on!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing makes me mad, but that\n",
-                "was still a bunch of fun!"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

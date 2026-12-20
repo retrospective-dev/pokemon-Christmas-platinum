@@ -30,14 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Spark!\r",
-                "This is what our Gym Leader did\n",
-                "to the Gym out of boredom!\r"
+                "My guitar’s tuned to Christmas\n",
+                "cheer! Let’s rock!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Spark...\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

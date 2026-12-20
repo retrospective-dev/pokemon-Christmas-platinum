@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 18
+            "garbage": 18,
+            "en_US": [
+                "Tis the season to battle! Here\n",
+                "I come!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 17
+            "garbage": 17,
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

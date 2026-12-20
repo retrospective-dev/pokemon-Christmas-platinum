@@ -56,15 +56,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll take on anyone!\n",
-                "It can only make me stronger!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You won and I lost, but the both of\n",
-                "us gained something from this.\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

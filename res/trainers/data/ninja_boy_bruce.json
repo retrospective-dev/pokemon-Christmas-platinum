@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I am one of the Ninja Trio!\n",
-                "Being discovered means I must battle!\r",
-                "But how did you discover me?\n",
-                "Don’t tell me you’re a ninja, too!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I concede defeat...\n"
+            "en_US": [
+                "Spotted in the snow...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

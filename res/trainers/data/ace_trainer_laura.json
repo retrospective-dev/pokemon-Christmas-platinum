@@ -28,13 +28,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m fully kitted up and equipped!\n",
-                "Anytime will be fine!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Hunh?!\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

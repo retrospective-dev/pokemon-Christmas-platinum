@@ -22,15 +22,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll pound the fear of my fists into\n",
-                "you all karate style, punk!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m so sorry...\n",
-                "I got a bit mouthy there, didn’t I?\n"
+                "My festive fists failed me!\n"
             ]
         },
         {

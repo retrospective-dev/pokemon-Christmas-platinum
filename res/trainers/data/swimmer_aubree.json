@@ -29,13 +29,16 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "Excuse me for wearing my bikini!\r"
+            "en_US": [
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Was I multitasking too much, battling\n",
-                "and swimming at the same time?\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I only live to swim. Teach me what’s\n",
-                "so fun about Pokémon!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, yeah, that was fun!\n",
-                "I learned something good!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

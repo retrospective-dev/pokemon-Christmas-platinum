@@ -22,15 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh, a weak-looking Trainer...\n",
-                "Do you want to have a go?\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Aww...\n",
-                "I should have said no.\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

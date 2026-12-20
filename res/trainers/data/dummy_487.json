@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 85
+            "garbage": 85,
+            "en_US": [
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 30
+            "garbage": 30,
+            "en_US": [
+                "My hypothesis has melted.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

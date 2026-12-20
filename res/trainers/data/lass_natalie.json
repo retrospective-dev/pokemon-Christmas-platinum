@@ -23,13 +23,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "My Swinub found truffles under\n",
-                "the snow! It wants a battle now!"
+                "the snow! It wants a battle now!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Aww, no truffles for us..."
+                "Aww, no truffles for us...\n"
             ]
         },
         {

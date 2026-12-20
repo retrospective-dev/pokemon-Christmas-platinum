@@ -42,16 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The Trainers and Pokémon that gather\n",
-                "here aren’t pushovers.\f",
-                "They all have tricks up their sleeves!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re not a Trainer that can be\n",
-                "taken lightly!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

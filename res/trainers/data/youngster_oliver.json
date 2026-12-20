@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Waah! Ghost! Get away! Eek!\n",
-                "Help me, team!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Hey...\n",
-                "You’re no ghost...\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

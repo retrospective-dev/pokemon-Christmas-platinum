@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A Trainer riding a Pokémon!\n",
-                "I like that! Let’s battle it out!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Awesome!\n",
-                "You’re a real wild child!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

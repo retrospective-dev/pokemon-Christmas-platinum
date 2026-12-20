@@ -39,13 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "With one mighty flap, my birds blow\n",
-                "away the embers of aggression!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "We failed to get off the ground...\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 22
+            "garbage": 22,
+            "en_US": [
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 16
+            "garbage": 16,
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

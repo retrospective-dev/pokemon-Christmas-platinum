@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 26
+            "garbage": 26,
+            "en_US": [
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 17
+            "garbage": 17,
+            "en_US": [
+                "My Rattata needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

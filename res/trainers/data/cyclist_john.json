@@ -30,15 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "That Bike you’ve got there...it’s the\n",
-                "type that can change gears!\r",
-                "You gotta love that!\n",
-                "Sure, I’ll give you a battle!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Crash! Tinkle...\n"
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

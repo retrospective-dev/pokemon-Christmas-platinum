@@ -192,8 +192,9 @@
     {
       "id": "SunyshoreCity_Text_ThatGiantRock",
       "en_US": [
-        "That giant rock...\n",
-        "Isn’t it really a Pokémon?"
+        "We hold a Christmas Day swim\n",
+        "in the sea every year. It’s\r",
+        "freezing. I love it!"
       ]
     },
     {
@@ -223,18 +224,17 @@
     {
       "id": "SunyshoreCity_Text_MajorPortTown",
       "en_US": [
-        "This is a major port town.\n",
-        "And...\r",
-        "It’s the gateway to the Pokémon\n",
-        "League."
+        "The solar panels are covered\n",
+        "in snow, so the town’s running\r",
+        "on Christmas spirit!"
       ]
     },
     {
       "id": "SunyshoreCity_Text_PeopleAndPokemonAdapt",
       "en_US": [
-        "Whatever the environment, people\n",
-        "and Pokémon adapt to live there.\r",
-        "That’s what we all do to survive."
+        "The lighthouse has a Christmas\n",
+        "star on top. Ships can see it\r",
+        "from miles away!"
       ]
     },
     {

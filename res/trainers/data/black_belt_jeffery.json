@@ -26,16 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for tears with\n",
-                "my fist! Hiyah, teeeeeeaaaaaaaaars!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m so hungry, kid...\n",
-                "I don’t have any strength left...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

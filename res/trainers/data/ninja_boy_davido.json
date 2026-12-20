@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A ninja can use all kinds of skills.\n",
-                "Like this and like that!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Hmm...\n",
-                "My ninja techniques failed to work...\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

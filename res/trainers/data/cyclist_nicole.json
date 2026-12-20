@@ -39,16 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The both of us are on Bikes, and we\n",
-                "both have Pokémon!\r",
-                "I can’t let you get the better of me!\r"
+                "Fairy lights on my bike! Let’s\n",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, geez...\n",
-                "I seem to have fallen off my Bike."
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

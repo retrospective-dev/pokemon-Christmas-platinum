@@ -32,13 +32,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I took great pains raising my partners.\n",
-                "I’ll show you how strong I made them!\r"
+                "My Tyrogue has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "It needs to be leveled more?!\n"
+            "en_US": [
+                "A worthy rival to end the\n",
+                "year!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

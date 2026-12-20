@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Mike: I can’t embarrass myself again.\n",
-                "Not in front of my girlfriend!\r"
+                "We’re battling together, just\n",
+                "like every Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
             "en_US": [
-                "Mike: Awww, jeez.\n",
-                "Man, that’s a downer...\n"
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
             ]
         },
         {
@@ -58,15 +58,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Nat: I don’t want to look bad again.\n",
-                "Not when my boyfriend is watching!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
             "en_US": [
-                "Nat: This makes me feel hollow\n",
-                "inside... Oh, so hollow...\n"
+                "We’ll share our Christmas\n",
+                "pudding to cheer up.\n"
             ]
         },
         {

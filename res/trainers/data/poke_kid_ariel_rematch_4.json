@@ -38,7 +38,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Pi-Pikachu!\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         }
     ]
 }

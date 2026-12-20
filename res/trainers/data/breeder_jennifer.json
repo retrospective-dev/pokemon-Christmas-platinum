@@ -48,15 +48,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Please, let me battle the Pokémon\n",
-                "you’ve raised!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Giggle...\n",
-                "They’re raised with a lot of care!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

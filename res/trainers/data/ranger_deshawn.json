@@ -41,17 +41,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I work to protect beautiful, natural\n",
-                "environments.\r",
-                "My Pokémon are my constant\n",
-                "companions while I work.\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, my gosh!\n",
-                "My poor Pokémon!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

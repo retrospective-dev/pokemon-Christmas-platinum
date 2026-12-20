@@ -40,17 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Every good Hiker gets a boost of\n",
-                "energy when surrounded by boulders!\r",
-                "Wrooooar! Coming at you!\n",
-                "Let me blow off some steam!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Whew... Crazy, delicious sugar!\n",
-                "I think I’ve calmed down now...\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

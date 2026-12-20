@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 32
+            "garbage": 32,
+            "en_US": [
+                "They had midwinter festivals\n",
+                "thousands of years ago! Let’s\r",
+                "battle like the ancients!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 23
+            "garbage": 23,
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

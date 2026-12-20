@@ -814,15 +814,18 @@
     {
       "id": "JubilifeCity_Text_DidYouSeeMeOnTV",
       "en_US": [
-        "Did you see me on TV?\n",
-        "I was in an interview!"
+        "The whole city lit up its\n",
+        "Christmas lights last night. I\r",
+        "could see them from space!\n",
+        "Probably."
       ]
     },
     {
       "id": "JubilifeCity_Text_GraduallyGrowFriendlier",
       "en_US": [
-        "When you walk with your Pokémon,\n",
-        "they gradually grow friendlier."
+        "I’m queuing for the TV\n",
+        "station’s holiday special.\r",
+        "I’ve been here since dawn."
       ]
     },
     {
@@ -837,12 +840,9 @@
     {
       "id": "JubilifeCity_Text_WheredYouComeFrom",
       "en_US": [
-        "Hiya, where’d you come from?\r",
-        "...\r",
-        "Twinleaf Town, huh...\n",
-        "It’s a nice place. Quiet and all.\r",
-        "Jubilife City is a big place, so it\n",
-        "might be a bit of a shock to you."
+        "Everyone’s rushing around\n",
+        "buying presents. I already\r",
+        "wrapped mine in October!"
       ]
     },
     {
@@ -896,7 +896,12 @@
     },
     {
       "id": "JubilifeCity_Text_ImTradingPokemon",
-      "en_US": "I’m trading Pokémon with my buddy!"
+      "en_US": [
+        "Jubilife has the tallest\n",
+        "Christmas tree in Sinnoh.\r",
+        "Don’t tell Hearthome I said\n",
+        "that."
+      ]
     },
     {
       "id": "JubilifeCity_Text_IMadePokemonHoldItem",

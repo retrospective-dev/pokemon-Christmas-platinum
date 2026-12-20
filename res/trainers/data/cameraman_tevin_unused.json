@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve spotted a charismatic Trainer!\n",
-                "We just might have a scoop here!\r"
+                "Smile for the Christmas\n",
+                "special! Now let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My camera’s too heavy.\n",
-                "I couldn’t battle effectively...\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

@@ -56,15 +56,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re all good to go!\n",
-                "We just have to battle now!\r"
+                "My Luxray wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Aww...\n",
-                "I’m out of useful items!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

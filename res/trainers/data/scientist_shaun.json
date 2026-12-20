@@ -41,15 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh? Here comes a nice-looking\n",
-                "Trainer. This is worth evaluation.\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Our research has arrived at this one\n",
-                "conclusion: you’re a tough one!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

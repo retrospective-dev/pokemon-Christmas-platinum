@@ -29,15 +29,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I find it reassuring to be on this\n",
-                "damp soil...\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ufufufufu...\n",
-                "You had to beat me...\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

@@ -62,7 +62,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Hmm...\n"
+            "en_US": [
+                "Ho ho... oh no.\n"
+            ]
         }
     ]
 }

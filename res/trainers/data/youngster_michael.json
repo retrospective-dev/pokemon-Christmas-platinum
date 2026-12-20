@@ -31,13 +31,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "I’ve been naughty this year.\n",
-                "Might as well battle!"
+                "Might as well battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Coal in my stocking for sure..."
+                "Coal in my stocking for sure...\n"
             ]
         },
         {

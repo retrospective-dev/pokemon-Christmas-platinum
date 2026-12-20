@@ -21,15 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you a novice?\n",
-                "Or around midlevel?\r"
+                "I’ve been skiing since\n",
+                "Christmas morning! Battle me\r",
+                "on the slopes!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I never expected you to be an\n",
-                "expert...\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

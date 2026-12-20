@@ -55,16 +55,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Very well. I’ve decided.\r",
-                "I’ll battle one last time, with you,\n",
-                "then I’m retiring as a Trainer.\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ve lost, but...\n",
-                "What is this rush I feel?!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

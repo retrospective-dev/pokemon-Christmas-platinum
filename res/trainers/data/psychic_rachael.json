@@ -26,15 +26,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This forest is strange, you know...\n",
-                "It seems to fill me with energy...\r"
+                "My powers tell me you’ll get a\n",
+                "lovely present this year. But\r",
+                "first, a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your victory...\n",
-                "There is nothing strange about it."
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

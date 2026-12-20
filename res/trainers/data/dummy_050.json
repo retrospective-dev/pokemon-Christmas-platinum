@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 22
+            "garbage": 22,
+            "en_US": [
+                "My Pokémon get their own\n",
+                "Christmas presents every year!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 28
+            "garbage": 28,
+            "en_US": [
+                "My poor festive darlings!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

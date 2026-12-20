@@ -40,17 +40,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hi, what kinds of Pokémon do you\n",
-                "have with you?\r",
-                "I’ll show you my Pokémon while we\n",
-                "have a battle.\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Huh? It’s over already?!\n",
-                "I thought I’d win for sure!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

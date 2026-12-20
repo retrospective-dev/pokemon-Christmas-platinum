@@ -26,15 +26,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We spend all our time battling in the\n",
-                "blizzards of Snowpoint City.\r",
-                "We’ll show you how it’s toughened\n",
-                "us up!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "What’s with your toughness?!\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

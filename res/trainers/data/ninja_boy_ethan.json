@@ -30,13 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There are several clans of ninjas.\n",
-                "Are you from the Iga clan? Or Kouga?\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I’m not much of a ninja either way...\n"
+            "en_US": [
+                "Spotted in the snow...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

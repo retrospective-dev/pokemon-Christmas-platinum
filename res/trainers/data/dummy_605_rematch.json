@@ -24,7 +24,11 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 33
+            "garbage": 33,
+            "en_US": [
+                "You’ve got the spirit of a\n",
+                "true champion!\n"
+            ]
         }
     ]
 }

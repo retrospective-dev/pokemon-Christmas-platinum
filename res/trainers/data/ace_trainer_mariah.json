@@ -56,13 +56,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Show me how you’ve battled to get\n",
-                "here! Let’s do this!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "So, that’s how you battled...?\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

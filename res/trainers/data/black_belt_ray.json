@@ -41,13 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon can destroy anything.\n",
-                "And you think you can win?!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "We weren’t up to the task!\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

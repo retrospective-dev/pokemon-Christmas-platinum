@@ -27,15 +27,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hear the howl of my iron fists!\n",
-                "Howdy! I’m crazy for karate!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing made it clear to me.\n",
-                "You’re crazy about Pokémon!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

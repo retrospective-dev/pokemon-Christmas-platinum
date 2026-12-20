@@ -21,13 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ehehe...\n",
-                "I can battle, too!\r"
+                "My Marill has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Losing made me all hungry now.\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

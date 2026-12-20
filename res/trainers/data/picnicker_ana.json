@@ -23,14 +23,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What every good picnic needs is a\n",
-                "cute setting, good food, and a fun\f",
-                "battle!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "That wasn’t any fun for me!\n"
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

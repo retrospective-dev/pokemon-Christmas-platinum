@@ -30,13 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hi, traveler!\n",
-                "How would you like to battle?\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve bested this fisherman traveler.\n"
+            "en_US": [
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

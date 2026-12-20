@@ -56,13 +56,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You... One look at you tells me\n",
-                "you’re a real contender!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re as tough as you look."
+            "en_US": [
+                "A worthy rival to end the\n",
+                "year!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

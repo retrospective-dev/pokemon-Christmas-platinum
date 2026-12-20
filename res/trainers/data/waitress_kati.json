@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Welcome!\n",
-                "This place is my pride and joy!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I take losses with an unusually big\n",
-                "smile! Do you find that odd at all?\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

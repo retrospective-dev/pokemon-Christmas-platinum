@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 17
+            "garbage": 17,
+            "en_US": [
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 16
+            "garbage": 16,
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

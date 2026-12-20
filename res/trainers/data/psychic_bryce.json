@@ -40,15 +40,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I am a Psychic!\n",
-                "I can see your future!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "So be it! I will now divulge what\n",
-                "I know of your future... Hmm!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

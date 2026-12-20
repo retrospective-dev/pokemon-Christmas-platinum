@@ -28,15 +28,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I constantly analyze Pokémon and\n",
-                "various battles on my laptop.\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "...Things don’t always work out\n",
-                "according to my calculations...\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

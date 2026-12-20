@@ -30,13 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I work in the fiery foundry.\n",
-                "You bet I’m hot and sweaty!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I burned out...\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

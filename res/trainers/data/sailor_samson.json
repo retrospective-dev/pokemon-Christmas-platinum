@@ -51,16 +51,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Like the raging sea, I crash down\n",
-                "and wash away everything before me!\r",
-                "That’s just how I roll!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That wave didn’t even wash\n",
-                "my hands...\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

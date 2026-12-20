@@ -36,7 +36,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Th-this is so hard...\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         }
     ]
 }

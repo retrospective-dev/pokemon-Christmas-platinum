@@ -20,11 +20,21 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 76
+            "garbage": 76,
+            "en_US": [
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 30
+            "garbage": 30,
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

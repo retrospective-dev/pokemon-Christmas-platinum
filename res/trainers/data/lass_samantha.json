@@ -22,15 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "May I please trouble you for a\n",
-                "battle?\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh...\n",
-                "You’re so strong...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

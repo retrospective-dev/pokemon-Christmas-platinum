@@ -39,13 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey! This is no playground!\n",
-                "If you’re gonna play, battle me!\r"
+                "Hard hat, tinsel and a battle.\n",
+                "That’s how I do Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You played me like an amateur!\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

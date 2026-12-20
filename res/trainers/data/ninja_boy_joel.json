@@ -48,16 +48,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I just startled you!\r",
-                "While you’re still struggling to\n",
-                "recover, I’ll already be the winner!\r"
+                "Even ninjas celebrate\n",
+                "Christmas! Surprise!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, what’s that?\n",
-                "You’re supposed to be fumbling more.\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -46,7 +46,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My spirit is broken...\n"
+            "en_US": [
+                "My festive fists failed me!\n"
+            ]
         }
     ]
 }

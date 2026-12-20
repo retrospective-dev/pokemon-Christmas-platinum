@@ -40,15 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There’s no mountain here, but I’m\n",
-                "dressed to hike! Gahaha! Here goes!\r"
+                "I climbed a mountain to find\n",
+                "the perfect Christmas tree.\r",
+                "Now let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, yeah!\n",
-                "A refreshing battle that was!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

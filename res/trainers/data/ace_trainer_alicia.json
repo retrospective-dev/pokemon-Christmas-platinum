@@ -42,16 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you feeling all run-down?\r",
-                "But a good Trainer is one who wins no\n",
-                "matter the situation!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That’s right. A good Trainer will win,\n",
-                "no matter what the situation may be.\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

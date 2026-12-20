@@ -38,8 +38,9 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh...\n",
-                "You’re so strong...\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         }
     ]

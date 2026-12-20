@@ -23,18 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon sleeps in a bed I got from\n",
-                "overseas.\r",
-                "I’m very well off, if you haven’t\n",
-                "noticed!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What? Over already?\n",
-                "Well, that’s fine.\f",
-                "Rich people like me don’t fight.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

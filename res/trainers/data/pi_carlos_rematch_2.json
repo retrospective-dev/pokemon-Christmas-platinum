@@ -31,7 +31,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I guessed wrong too often.\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         }
     ]
 }

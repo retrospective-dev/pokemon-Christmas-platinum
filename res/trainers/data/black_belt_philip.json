@@ -22,13 +22,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I can withstand this cold. That means\n",
-                "I can take any kind of attack!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Huh? It’s over, you say?\n"
+            "en_US": [
+                "My Machoke needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

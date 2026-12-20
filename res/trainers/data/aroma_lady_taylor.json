@@ -31,15 +31,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What kind of person are you, to be\n",
-                "drawn here by the scent of flowers?\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "It was a strong Trainer who was drawn\n",
-                "here by the scent of flowers!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

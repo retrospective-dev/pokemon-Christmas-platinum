@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 14
+            "garbage": 14,
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -48,13 +48,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m getting bored of fishing.\n",
-                "Let’s have a quick battle!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I’ve been done in...\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -42,16 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There is something missing in the\n",
-                "way I battle...\r",
-                "I’ve come here to find it.\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I see it now...\n",
-                "I know what I lack.\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

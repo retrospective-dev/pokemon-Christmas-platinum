@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "While I’m making sure the lifts are\n",
-                "safe, I’ll focus on a battle with you!\r"
+                "We’re putting up the town’s\n",
+                "Christmas lights. Battle me on\r",
+                "my break!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A-OK! Looks safe to me!\n",
-                "Not a problem in sight!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

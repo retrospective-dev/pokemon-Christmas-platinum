@@ -56,15 +56,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You seem to have a lot of confidence.\n",
-                "Let’s see if it’s justified!\r"
+                "My Scyther has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Haha!\n",
-                "A total loss for me!\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

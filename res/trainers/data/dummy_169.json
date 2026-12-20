@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 32
+            "garbage": 32,
+            "en_US": [
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 8
+            "garbage": 8,
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

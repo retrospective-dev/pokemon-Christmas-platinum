@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "A trainer! The best present I\n",
+                "could ask for!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 9
+            "garbage": 9,
+            "en_US": [
+                "Ho ho... oh no.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

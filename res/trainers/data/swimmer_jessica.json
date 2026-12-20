@@ -48,15 +48,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Swimming is a workout for your entire\n",
-                "body.\r",
-                "Jump in and swim!\n",
-                "Swim, you!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Sunk like a stone!\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

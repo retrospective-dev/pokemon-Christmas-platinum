@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 32
+            "garbage": 32,
+            "en_US": [
+                "Do you like my Christmas\n",
+                "outfit? Let’s battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 23
+            "garbage": 23,
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

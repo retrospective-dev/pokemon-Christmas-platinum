@@ -56,15 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m a Veteran, yes, but don’t you\n",
-                "dare treat me like a senior citizen!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Grrr...\n",
-                "So young, and yet so talented!\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

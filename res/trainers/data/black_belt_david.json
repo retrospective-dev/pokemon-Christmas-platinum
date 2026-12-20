@@ -41,15 +41,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Aiyaah! We’re coming out swinging\n",
-                "with super-heavy judo chops!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was...\n",
-                "A complete trashing!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

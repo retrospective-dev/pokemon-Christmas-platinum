@@ -25,7 +25,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re so strong!!\n"
+            "en_US": [
+                "My Clefairy needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         }
     ]
 }

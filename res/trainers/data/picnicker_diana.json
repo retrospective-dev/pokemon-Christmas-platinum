@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "To celebrate my getting through this\n",
-                "cave, I’m going to battle you!\r"
+                "A winter picnic! Hot cocoa and\n",
+                "mince pies! Want to battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Well, I guess losing is something\n",
-                "to commemorate, too...\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

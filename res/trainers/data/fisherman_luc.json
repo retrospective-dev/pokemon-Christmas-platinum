@@ -57,15 +57,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Yeah, yeah...\n",
-                "Nothing’s biting!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Can’t catch a fish!\n",
-                "Can’t catch a break!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

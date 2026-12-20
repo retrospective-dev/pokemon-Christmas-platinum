@@ -42,14 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve pumped up my gang till they can’t\n",
-                "get pumped no more.\r",
-                "They’re going to school your Pokémon!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My bunch got schooled, and how!\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

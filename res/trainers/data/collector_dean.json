@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m proud of my Pokémon!\n",
-                "Here, I’ll show you why!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Youch! You sure showed me how tough\n",
-                "you were.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

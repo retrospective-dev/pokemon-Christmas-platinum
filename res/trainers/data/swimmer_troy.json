@@ -21,14 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Yes, I know I can surf, but I’d\n",
-                "rather swim instead.\r",
-                "It does seem weird, I agree.\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Kaploosh!\n"
+            "en_US": [
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

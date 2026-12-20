@@ -32,15 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’ve grown strong together in\n",
-                "nature and in the concrete jungle.\r",
-                "We make everywhere we go our\n",
-                "playground!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re really tough, aren’t you?!\n"
+            "en_US": [
+                "I’ll get you next Christmas!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

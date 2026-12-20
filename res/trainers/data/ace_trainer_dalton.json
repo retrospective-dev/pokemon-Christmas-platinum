@@ -42,13 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This cold is but nothing compared\n",
-                "to the fire that burns in my heart!\r"
+                "Christmas in the snow is where\n",
+                "real trainers are made!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Your heart burns as hot as mine!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

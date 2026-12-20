@@ -21,13 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Jogging is about rhythm.\n",
-                "Battling is about rhythm, too!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "It’s a goal of sorts, I’d say!\n"
+            "en_US": [
+                "My Staravia needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

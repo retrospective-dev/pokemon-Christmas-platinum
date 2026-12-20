@@ -42,13 +42,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What sort of moves have you taught?\n",
-                "That tells me how good you are!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Yowch!\n"
+            "en_US": [
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -21,13 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If you beat me, you can count on\n",
-                "something rotten coming your way!\r"
+                "Fairy lights on my bike! Let’s\n",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Kerrrash!"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

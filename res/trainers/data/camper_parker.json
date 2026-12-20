@@ -39,16 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Huh? Are you lost too?\n",
-                "No? It doesn’t matter.\f",
-                "Let’s have a quick Pokémon battle!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Lost?\n",
-                "There’s nothing lost about this kid!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

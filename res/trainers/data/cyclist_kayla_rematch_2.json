@@ -28,7 +28,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Kerrrash!"
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         }
     ]
 }

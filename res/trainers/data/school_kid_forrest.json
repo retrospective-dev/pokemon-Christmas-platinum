@@ -28,14 +28,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This is the toughest Gym in Sinnoh.\r",
-                "That’s why I’m here--to learn the\n",
-                "best battle techniques around!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "...You’re tough.\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

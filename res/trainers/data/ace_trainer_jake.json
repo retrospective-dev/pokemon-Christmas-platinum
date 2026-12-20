@@ -40,16 +40,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "They call me an Ace Trainer.\r",
-                "Allow me to demonstrate the talent\n",
-                "that makes me so!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m burning with jealousy over your\n",
-                "raw talent!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

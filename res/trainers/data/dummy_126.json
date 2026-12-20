@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 31
+            "garbage": 31,
+            "en_US": [
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 30
+            "garbage": 30,
+            "en_US": [
+                "My festive fists failed me!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

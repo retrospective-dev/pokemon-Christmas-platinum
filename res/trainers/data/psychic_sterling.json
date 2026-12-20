@@ -31,14 +31,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I had a revelation this morning.\r",
-                "I knew that I would have a wonderful\n",
-                "encounter here today.\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "There’s nothing wonderful about this!\n"
+            "en_US": [
+                "My Solrock needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

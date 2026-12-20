@@ -32,15 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What kinds of Pokémon live around\n",
-                "here, I wonder?\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m shocked!\n",
-                "How did I lose?\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

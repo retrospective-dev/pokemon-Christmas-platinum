@@ -53,15 +53,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What’s cool, you might ask? No?\n",
-                "I’ll tell you anyway: bug Pokémon!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Don’t ignore bug Pokémon!\n",
-                "That really bugs me!\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

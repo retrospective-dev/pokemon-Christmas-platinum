@@ -55,15 +55,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I see it!\n",
-                "I see a victory for me!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The future...is different!\n",
-                "Why?!\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

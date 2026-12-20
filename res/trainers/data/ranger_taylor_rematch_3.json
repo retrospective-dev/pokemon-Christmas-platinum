@@ -47,7 +47,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve got energy to burn!\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         }
     ]
 }

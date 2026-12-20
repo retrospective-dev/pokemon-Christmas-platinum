@@ -23,15 +23,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I travel all over the world in search of\n",
-                "mysteries.\r"
+                "I’m searching for ancient\n",
+                "Christmas decorations in the\r",
+                "ruins!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Gasp... One more... Gasp...\n",
-                "It’s like I went on a diet...\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

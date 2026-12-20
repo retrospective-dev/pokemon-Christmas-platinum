@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "ZUBAT! Doesn’t that sound like a\n",
-                "ninja bursting from cover?\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh!\n",
-                "My ZUBAT tristars...\n"
+                "Spotted in the snow...\n"
             ]
         },
         {

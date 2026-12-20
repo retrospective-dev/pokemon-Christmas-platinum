@@ -56,15 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I came here after winning my way\n",
-                "through the Battle Tower!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "But...\n",
-                "I had a win streak going...\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

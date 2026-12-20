@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 55
+            "garbage": 55,
+            "en_US": [
+                "Ice fishing at Christmas is\n",
+                "the most peaceful thing. Until\r",
+                "a trainer shows up!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 10
+            "garbage": 10,
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

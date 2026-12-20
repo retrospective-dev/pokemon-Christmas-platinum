@@ -56,15 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll wheel out some wicked Pokémon\n",
-                "and even wickeder moves!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "All I can manage now is to wheeze\n",
-                "out a few meek sighs...\n"
+                "You’ve got the spirit of a\n",
+                "true champion!\n"
             ]
         },
         {

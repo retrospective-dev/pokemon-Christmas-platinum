@@ -50,13 +50,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "It’s my holiday party!\n",
-                "Everyone’s invited to battle!"
+                "Everyone’s invited to battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Party’s over... Merry Christmas!"
+                "Party’s over... Merry Christmas!\n"
             ]
         },
         {

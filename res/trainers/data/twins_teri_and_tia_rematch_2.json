@@ -36,7 +36,10 @@
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
-            "en_US": "Teri: Even with both of us we lost.\n"
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_REMATCH_2",
@@ -47,7 +50,10 @@
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
-            "en_US": "Tia: We two couldn’t win.\n"
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         }
     ]
 }

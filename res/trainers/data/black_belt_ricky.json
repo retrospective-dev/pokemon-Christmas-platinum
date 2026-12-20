@@ -27,16 +27,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Steel represents an unbending spirit!\r",
-                "If one refuses to accept defeat,\n",
-                "the path to victory reveals itself!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I never gave up, but still I failed to\n",
-                "win...\n"
+                "My festive fists failed me!\n"
             ]
         },
         {

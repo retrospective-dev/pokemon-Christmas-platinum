@@ -30,17 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’re a Pokémon Trainer, and so\n",
-                "am I.\r",
-                "When Trainers lock eyes, that means\n",
-                "a battle is on!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing makes me mad, but that\n",
-                "was still a bunch of fun!"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

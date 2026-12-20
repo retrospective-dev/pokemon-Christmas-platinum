@@ -21,13 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I bought a new bikini!\n",
-                "It’s this year’s newest model!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Psssssh!\n"
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -22,15 +22,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve lost my way...\n",
-                "Here of all places...\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Having lost his way, the Trainer lost\n",
-                "the battle too...\n"
+                "I’m snowed under!\n"
             ]
         },
         {

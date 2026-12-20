@@ -38,14 +38,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for hope with my\n",
-                "fist! Hiyah, hoooooooooooooope!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "We came up short, but not by much.\n"
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 49
+            "garbage": 49,
+            "en_US": [
+                "Christmas came early! A\n",
+                "challenger!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 18
+            "garbage": 18,
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

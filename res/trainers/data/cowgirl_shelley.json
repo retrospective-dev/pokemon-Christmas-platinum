@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Say, honey, where’d you come from?\n",
-                "What kinds of Pokémon are you with?\r"
+                "Yee-haw! The ranch is covered\n",
+                "in snow! Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Fancy folks like you have fancy\n",
-                "Pokémon too, it looks like.\n"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

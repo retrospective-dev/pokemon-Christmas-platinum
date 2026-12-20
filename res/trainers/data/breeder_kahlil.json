@@ -30,13 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, check this out! Look at the\n",
-                "luster of my Pokémon’s fur!\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Hey, hey, did you take a good look?\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -21,16 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon toughened up while working\n",
-                "on the ranch.\r",
-                "I’m right proud of them!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Hahahah! Your Pokémon sure can be\n",
-                "counted on!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

@@ -32,15 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let me ask to see if you know.\n",
-                "What is time?\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Another memory...\n",
-                "In a chain of memories.\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

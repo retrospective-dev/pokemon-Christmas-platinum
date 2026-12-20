@@ -30,13 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If I battle now, won’t it mess up my\n",
-                "usual pace?\r"
+                "Burning off the Christmas\n",
+                "pudding! Battle me!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My pace is completely off...\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

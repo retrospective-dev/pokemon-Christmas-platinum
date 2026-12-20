@@ -39,13 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Traveling alone, are you? That’s\n",
-                "impressive! How about we battle?\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re good, pip-squeak!\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

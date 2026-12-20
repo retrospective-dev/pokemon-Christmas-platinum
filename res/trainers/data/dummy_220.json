@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 18
+            "garbage": 18,
+            "en_US": [
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 15
+            "garbage": 15,
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

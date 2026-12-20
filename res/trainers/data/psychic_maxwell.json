@@ -31,16 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "For some reason I was drawn here,\n",
-                "and it is here that I met you...\r",
-                "I want to know what all this means!\r"
+                "I foresaw a battle on this\n",
+                "snowy day... and here you are!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I see...\r",
-                "So that’s what it means...\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

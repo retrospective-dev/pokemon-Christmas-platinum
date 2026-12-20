@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you going to the Pal Park, too?\r",
-                "For you, I’m willing to show off my\n",
-                "prized Pokémon!\r"
+                "My Togetic wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "So? Hot stuff, huh?\n",
-                "That’s why I’m so proud of my Pokémon!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

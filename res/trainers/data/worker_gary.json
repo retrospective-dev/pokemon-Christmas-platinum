@@ -24,15 +24,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A Pokémon Gym isn’t only about seeing\n",
-                "how tough your Pokémon happen to be.\r",
-                "It’s so much deeper than just that.\n",
-                "It’s a test of you as a person.\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "That move was devastating!\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

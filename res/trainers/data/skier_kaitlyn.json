@@ -30,13 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The fun things about winter!\n",
-                "One, skiing! Two, Pokémon!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Snivel..."
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

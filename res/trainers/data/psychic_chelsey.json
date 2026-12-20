@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll use my mystifying psychic power\n",
-                "to pulverize you!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That’s what I get for making idle\n",
-                "claims...\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

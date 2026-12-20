@@ -20,14 +20,16 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "I’m a Collector, and I love Honey!\r"
+            "en_US": [
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What’ve you done to my Pokémon?!\r",
-                "It took me forever to catch it using\n",
-                "Honey!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Try not to be shocked when you lay your\n",
-                "eyes on my Pokémon!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, my...\n",
-                "Good golly ’n’ gosh...\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

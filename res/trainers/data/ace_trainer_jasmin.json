@@ -28,15 +28,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Can you answer this for me?\n",
-                "What is space?\r"
+                "My Drapion wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "And another...\n",
-                "A new memory was born.\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

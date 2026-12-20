@@ -63,7 +63,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You made me lose my confidence...\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         }
     ]
 }

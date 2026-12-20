@@ -41,15 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Allow me to demonstrate how a true\n",
-                "Psychic conducts a battle!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Did I get to show you anything...?\n",
-                "Anything at all?\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

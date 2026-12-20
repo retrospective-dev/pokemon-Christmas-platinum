@@ -24,13 +24,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I need to shake off my sorrow...\n",
-                "Please, battle with me!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My sorrow has deepened...\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

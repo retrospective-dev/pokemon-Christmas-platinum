@@ -34,7 +34,11 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, how very impressive of you.\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         }
     ]
 }

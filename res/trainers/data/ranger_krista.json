@@ -32,13 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you getting worn out from all\n",
-                "the running you’ve done?\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re not tired at all?!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

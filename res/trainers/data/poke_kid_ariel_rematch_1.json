@@ -38,7 +38,9 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Pi-Pikachu!\n"
+            "en_US": [
+                "Can I open my presents now?\n"
+            ]
         }
     ]
 }

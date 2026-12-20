@@ -28,7 +28,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Kerrrash!"
+            "en_US": [
+                "My Pikachu needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         }
     ]
 }

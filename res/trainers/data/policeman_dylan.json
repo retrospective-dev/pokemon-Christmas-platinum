@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s enjoy a fierce battle in the\n",
-                "chilly night winds! Brrrr! Refreshing!\r"
+                "My Hoothoot wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I need to explain, all right?\n",
-                "It was too dark and hard to see.\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

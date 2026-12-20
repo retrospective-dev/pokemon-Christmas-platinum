@@ -41,17 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Tough Pokémon...\n",
-                "Tough Trainers...\r",
-                "You tell me, where else can I find\n",
-                "a place as good as this to train?\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That was good.\n",
-                "You’ve bonded well with your Pokémon.\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

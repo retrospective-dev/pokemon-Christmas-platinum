@@ -26,15 +26,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A strange presence has been felt...\n",
-                "It is emanating from...you!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, no!\n",
-                "My MEDITITE!"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

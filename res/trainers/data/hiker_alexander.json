@@ -31,15 +31,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "They call me the Echo Man!\n",
-                "Battle with me! Yahoo!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ohh... Yo...\n",
-                "Yodelay...\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

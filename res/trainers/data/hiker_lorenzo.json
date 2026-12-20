@@ -22,17 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Wandering around, I got hungry, so\n",
-                "I ate some wild mushrooms...\r",
-                "They gave me gas, and now I can’t\n",
-                "stop burping! Bluurrf!\r"
+                "I climbed a mountain to find\n",
+                "the perfect Christmas tree.\r",
+                "Now let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bleff! Hurk!\n",
-                "I think...I’m getting better...\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

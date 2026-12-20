@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I want to be with my water Pokémon!\n",
-                "That’s why I swim!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Glub glub...\n",
-                "I’m sinking...\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

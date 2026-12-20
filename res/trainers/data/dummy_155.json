@@ -29,11 +29,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
-            "garbage": 35
+            "garbage": 35,
+            "en_US": [
+                "Merry Christmas! We’re a\n",
+                "double dose of holiday cheer!\r"
+            ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
-            "garbage": 5
+            "garbage": 5,
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
@@ -45,11 +53,19 @@
         },
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
-            "garbage": 33
+            "garbage": 33,
+            "en_US": [
+                "Merry Christmas! We’re a\n",
+                "double dose of holiday cheer!\r"
+            ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
-            "garbage": 5
+            "garbage": 5,
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",

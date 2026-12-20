@@ -26,17 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My body isn’t the only thing I\n",
-                "work on toughening up here.\r",
-                "I also work on my Pokémon and my\n",
-                "spirit!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow, Trainer! You just might be\n",
-                "tougher than our Gym Leader!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

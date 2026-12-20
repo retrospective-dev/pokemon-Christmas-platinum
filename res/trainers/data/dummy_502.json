@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 80
+            "garbage": 80,
+            "en_US": [
+                "Hard hat, tinsel and a battle.\n",
+                "That’s how I do Christmas!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 30
+            "garbage": 30,
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

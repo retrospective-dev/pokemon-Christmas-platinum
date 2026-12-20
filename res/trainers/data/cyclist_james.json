@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ding-ding! Watch out, you!\n",
-                "Or, did you want to battle?\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Despite all the effort, I’m just spinning\n",
-                "my wheels...\r",
-                "It’s always that way with me!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

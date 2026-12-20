@@ -22,16 +22,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Gahahaha! You’re just a little kid!\r",
-                "How’re you supposed to beat a big\n",
-                "man like me?\r"
+                "I climbed a mountain to find\n",
+                "the perfect Christmas tree.\r",
+                "Now let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh my, a big man like me got schooled\n",
-                "by a little kid like you!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

@@ -32,17 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "How do you do?\n",
-                "I’m Stanley, and I’m a Dragon Tamer.\r",
-                "What do you say we let our Pokémon\n",
-                "have it out? Sound OK to you?\r"
+                "My dragons breathe fire to\n",
+                "keep me warm in the snow!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Victory!\n",
-                "That is, victory for you...\n"
+                "My dragons need to warm up by\n",
+                "the fire.\n"
             ]
         },
         {

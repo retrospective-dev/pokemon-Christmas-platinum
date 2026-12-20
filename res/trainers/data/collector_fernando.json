@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We were having a heated discussion\n",
-                "over Pokémon the way Collectors do.\r"
+                "I collect Christmas ornaments\n",
+                "shaped like Pokémon! Want to\r",
+                "see? After the battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Knowledge alone isn’t everything,\n",
-                "you know...\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 22
+            "garbage": 22,
+            "en_US": [
+                "A Christmas Day swim and a\n",
+                "battle? Best holiday ever!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 7
+            "garbage": 7,
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

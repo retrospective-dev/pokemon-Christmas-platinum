@@ -22,13 +22,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "Spheal rolls down snowy hills\n",
-                "faster than any sled!"
+                "faster than any sled!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "We rolled right into a wall..."
+                "We rolled right into a wall...\n"
             ]
         },
         {

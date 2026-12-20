@@ -42,17 +42,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m not just looking for tough\n",
-                "Trainers to battle.\r",
-                "I’ve been battling here because\n",
-                "I want to feel the rush!\r"
+                "My Electabuzz wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your power is thrilling...\n",
-                "I’m thrilled down to my toes!\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

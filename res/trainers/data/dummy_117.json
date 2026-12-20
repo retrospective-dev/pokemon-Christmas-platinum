@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 26
+            "garbage": 26,
+            "en_US": [
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 16
+            "garbage": 16,
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -38,17 +38,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Pokémon and people have worked\n",
-                "together for many years.\r",
-                "Let us show you an example of that\n",
-                "history!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A spectacular loss!\n",
-                "But it’s still a loss!\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 8
+            "garbage": 8,
+            "en_US": [
+                "I didn’t foresee that!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

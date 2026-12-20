@@ -41,14 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I have meditated under a waterfall\n",
-                "to temper my spirit.\r",
-                "Allow me to demonstrate its strength!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Ha-choo! Sniffle...\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

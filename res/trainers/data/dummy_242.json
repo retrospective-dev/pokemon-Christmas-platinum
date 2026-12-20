@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 41
+            "garbage": 41,
+            "en_US": [
+                "My Rattata wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 14
+            "garbage": 14,
+            "en_US": [
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

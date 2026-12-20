@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Isn’t this nice?\n",
-                "I love my inflatable tube!\r"
+                "The pool’s heated so I can\n",
+                "splash in the snow! Battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "It’s not easy trying to move holding\n",
-                "on to this inflatable tube.\n"
+                "I’m going back in the warm\n",
+                "water!\n"
             ]
         },
         {

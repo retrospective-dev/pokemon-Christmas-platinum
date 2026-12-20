@@ -63,8 +63,9 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Magnificent!\n",
-                "I am aglow with inspiration!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         }
     ]

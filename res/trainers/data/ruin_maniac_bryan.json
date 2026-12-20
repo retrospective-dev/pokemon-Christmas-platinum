@@ -32,16 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ah-ha! I found me a Trainer!\r",
-                "I challenge you to battle with\n",
-                "the Pokémon I’ve found!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "It’s a challenge trying to win with\n",
-                "Pokémon one isn’t familiar with...\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

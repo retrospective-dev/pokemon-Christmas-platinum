@@ -40,15 +40,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I am a Psychic!\n",
-                "I can see your past!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your past...\n",
-                "You’ve been through a lot...\n"
+                "I didn’t foresee that!\n"
             ]
         },
         {

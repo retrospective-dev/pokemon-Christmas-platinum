@@ -22,15 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hiyah!\n",
-                "There’s no holding anything back!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I... I concede!\n",
-                "I think you’re on a different level...\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

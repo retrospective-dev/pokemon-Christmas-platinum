@@ -39,17 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, now!\n",
-                "You’re not even close to the door yet.\r",
-                "You have to beat me before you can\n",
-                "go, you know?\r"
+                "I got a Running Shoes upgrade\n",
+                "for Christmas! Battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Argh! I should’ve dazzled you by\n",
-                "shining my light in your eyes!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

@@ -48,15 +48,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Look at the way I’m dressed.\n",
-                "Can’t you see that I’m hardcore?\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I was being serious!\n",
-                "Don’t laugh at me! I mean it!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

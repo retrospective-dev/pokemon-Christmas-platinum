@@ -457,17 +457,16 @@
     {
       "id": "VeilstoneCity_Text_GameCornerIsDangerous",
       "en_US": [
-        "The Game Corner is dangerous!\r",
-        "Why is it dangerous?\n",
-        "It’s so fun, I lose track of time!"
+        "Veilstone’s rocks look like\n",
+        "giant snow cones this winter."
       ]
     },
     {
       "id": "VeilstoneCity_Text_IGotATMFromGameCorner",
       "en_US": [
-        "I got a TM as a prize from the\n",
-        "Game Corner.\r",
-        "I used it on my Pokémon right away!"
+        "I’ve been saving up all year\n",
+        "for one perfect present. It’s\r",
+        "for my mum!"
       ]
     },
     {
@@ -482,27 +481,25 @@
     {
       "id": "VeilstoneCity_Text_ICameToShopAtDepartmentStore",
       "en_US": [
-        "I came to this city just so I could\n",
-        "go shopping at the department store.\r",
-        "But with all these rock walls around,\n",
-        "this place feels kind of cold."
+        "The store’s selling Christmas\n",
+        "jumpers in every size. Even\r",
+        "Snorlax size!"
       ]
     },
     {
       "id": "VeilstoneCity_Text_IBoughtANewParasol",
       "en_US": [
-        "I bought a new parasol.\r",
-        "But I don’t want it to get rained on,\n",
-        "so I watch the TV weather reports."
+        "I hung a stocking for each of\n",
+        "my Pokémon. Machop needs four.\r",
+        "Don’t ask."
       ]
     },
     {
       "id": "VeilstoneCity_Text_AClownIsGivingAwayCoinCases",
       "en_US": [
-        "Do you know where one might find\n",
-        "a Coin Case?\r",
-        "I heard that there’s a clown giving\n",
-        "’em away, but..."
+        "The department store is\n",
+        "packed! Everyone’s doing their\r",
+        "Christmas shopping at once."
       ]
     },
     {
@@ -548,10 +545,9 @@
     {
       "id": "VeilstoneCity_Text_AManSpokeInForeignLanguage",
       "en_US": [
-        "A man spoke to me in a foreign language.\n",
-        "He really surprised me!\r",
-        "I think he was asking if I liked Pokémon\n",
-        "or something."
+        "I’m wrapping presents for my\n",
+        "whole family. I’ve used three\r",
+        "rolls of paper already."
       ]
     },
     {

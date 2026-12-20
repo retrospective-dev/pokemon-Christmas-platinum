@@ -21,14 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "After enjoying a meal at the hotel\n",
-                "restaurant, one has a battle.\r",
-                "That’s the social etiquette.\r"
+                "Do you like my Christmas\n",
+                "outfit? Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Enchanting.\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -63,7 +63,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You made me lose my confidence...\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         }
     ]
 }

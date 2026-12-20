@@ -40,15 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You come along with your heart\n",
-                "pounding!\r",
-                "You think you can win like that?!\n",
-                "Hiyah!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Gurgle...\n"
+            "en_US": [
+                "I’ll get you next Christmas!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

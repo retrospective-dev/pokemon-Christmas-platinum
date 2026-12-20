@@ -39,7 +39,9 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Tough, aren’t you...?\n"
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         }
     ]
 }

@@ -24,7 +24,11 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 11
+            "garbage": 11,
+            "en_US": [
+                "Even my Miltank are laughing\n",
+                "at me!\n"
+            ]
         }
     ]
 }

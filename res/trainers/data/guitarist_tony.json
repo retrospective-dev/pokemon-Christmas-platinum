@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let it rock!\n",
-                "It’s the rhythm of battle!\r"
+                "It’s too cold to stand around.\n",
+                "Let’s warm up with a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Can you hear it?\n",
-                "That’s my guitar weeping...\n"
+                "My Christmas concert is\n",
+                "cancelled...\n"
             ]
         },
         {

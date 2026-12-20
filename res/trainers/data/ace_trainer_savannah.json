@@ -56,17 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Is the Gym’s trick floor making you\n",
-                "a little hot under the collar?\r",
-                "If you can’t maintain your cool in\n",
-                "battle, you’ll freeze up.\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You were surprisingly cool...\n",
-                "At least I have my warm boots.\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

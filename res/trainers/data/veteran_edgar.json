@@ -56,15 +56,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I can sense that your Pokémon have\n",
-                "a lot of trust in you.\r",
-                "You and your Pokémon...\n",
-                "You seem to be aglow.\r"
+                "A battle on a snowy day...\n",
+                "reminds me of my youth!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Ah, I understand it now!\n"
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -46,7 +46,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I’m super bummed out now...\n"
+            "en_US": [
+                "I’ll ask Santa for stronger\n",
+                "Pokémon!\n"
+            ]
         }
     ]
 }

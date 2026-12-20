@@ -29,15 +29,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I won’t let you disrupt our research!\n",
-                "This is for Team Galactic!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I got whipped...\n",
-                "I look pathetic...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

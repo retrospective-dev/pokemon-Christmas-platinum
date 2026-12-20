@@ -20,11 +20,21 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 23
+            "garbage": 23,
+            "en_US": [
+                "My Rattata wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 11
+            "garbage": 11,
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

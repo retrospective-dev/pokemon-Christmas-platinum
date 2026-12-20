@@ -48,15 +48,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let me see how much you’ve raised\n",
-                "your Pokémon.\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Good stuff! Your Pokémon are in\n",
-                "impeccable condition.\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

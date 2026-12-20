@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m warmed up and limber.\n",
-                "I’m OK to battle!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "...Oh, serious woe.\n",
-                "I wasn’t prepared emotionally for this.\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

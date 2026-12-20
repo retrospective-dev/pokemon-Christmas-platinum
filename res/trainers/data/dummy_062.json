@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 10
+            "garbage": 10,
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

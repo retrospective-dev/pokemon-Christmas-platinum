@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "The human body floats more easily in\n",
-                "the sea, so it’s easy to swim!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The sea is salty, but all I taste is\n",
-                "bitterness...\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

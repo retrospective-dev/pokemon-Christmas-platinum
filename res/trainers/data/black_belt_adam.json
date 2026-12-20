@@ -22,15 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This buff physique isn’t just for\n",
-                "show!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "B-but!\n",
-                "My buff physique!"
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
             ]
         },
         {

@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Teri: Yay! We’re gonna battle with\n",
-                "lots of Pokémon!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
             "en_US": [
-                "Teri: We tried really hard together,\n",
-                "but we lost anyway.\n"
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
             ]
         },
         {
@@ -62,15 +63,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Tia: Yay!\n",
-                "We’re all going to battle!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
             "en_US": [
-                "Tia: We tried really hard together,\n",
-                "but we couldn’t win anyway.\n"
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
             ]
         },
         {

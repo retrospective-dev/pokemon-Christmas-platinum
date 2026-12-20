@@ -32,15 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My dragon Pokémon chose to become\n",
-                "powerful here. They sure like it!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your battle style...\n",
-                "So savage...\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

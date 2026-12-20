@@ -20,11 +20,21 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 19
+            "garbage": 19,
+            "en_US": [
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 25
+            "garbage": 25,
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

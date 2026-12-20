@@ -41,19 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If we were to battle, your Pokémon \n",
-                "would become tougher.\r",
-                "Likewise, my Pokémon would also\n",
-                "become tougher.\r",
-                "It’s all good.\n",
-                "This calls for a battle!\r"
+                "Let’s see if you’re good\n",
+                "enough to be my Christmas\r",
+                "challenge!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You know, I would have really enjoyed\n",
-                "a win there. Would’ve been real nice.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

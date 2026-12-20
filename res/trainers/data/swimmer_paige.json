@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Deep breathing before battle!\n",
-                "Breathe in...and out!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Breathe in...and out.\n",
-                "Breathe in...and out!\n"
+                "My Marill needs a mince pie\n",
+                "and a long nap.\n"
             ]
         },
         {

@@ -21,16 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are we all ready to have some fun?\n",
-                "I sure am! Aren’t you having fun?!\f",
-                "Let’s make it fun! OK?! Mwahahah!\r"
+                "Ho ho ho! I’m the Christmas\n",
+                "clown! Let’s have a laugh and\r",
+                "a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, no, no, no!\n",
-                "Mwahahah?\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

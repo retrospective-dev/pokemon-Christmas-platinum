@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I came out here because I wanted to\n",
-                "see the Pokémon League for myself.\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’m shocked...\n",
-                "No, really, I am.\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

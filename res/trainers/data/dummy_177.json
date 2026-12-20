@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 16
+            "garbage": 16,
+            "en_US": [
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 6
+            "garbage": 6,
+            "en_US": [
+                "Ho ho... oh no.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

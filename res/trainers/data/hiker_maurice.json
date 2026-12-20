@@ -31,13 +31,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "When you’re up in the mountains,\n",
-                "a battle’d do for a proper greeting!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Yahoo!\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -32,16 +32,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Dragon Pokémon are sacred beings...\n",
-                "That’s what my master taught me.\r",
-                "And now I’ll prove it to you!\r"
+                "My dragons breathe fire to\n",
+                "keep me warm in the snow!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not good enough!\n",
-                "We’re still not strong enough!\n"
+                "My Trapinch needs a mince pie\n",
+                "and a long nap.\n"
             ]
         },
         {

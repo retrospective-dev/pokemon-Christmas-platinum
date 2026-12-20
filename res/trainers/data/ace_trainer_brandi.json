@@ -42,15 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I will win. I am sure of it.\n",
-                "Therefore, you will lose!\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "But...\n",
-                "This isn’t possible!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

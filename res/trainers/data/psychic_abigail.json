@@ -40,15 +40,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There!\n",
-                "Behind you!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My plan to spook you didn’t go over\n",
-                "well at all.\n"
+                "My Chingling needs a mince pie\n",
+                "and a long nap.\n"
             ]
         },
         {

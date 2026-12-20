@@ -29,15 +29,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Can you make it to the Gym Leader?\n",
-                "You sure now?\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The gears spin round and round...\n",
-                "I spin down and out...\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

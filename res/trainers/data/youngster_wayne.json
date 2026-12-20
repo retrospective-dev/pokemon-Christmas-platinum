@@ -39,13 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Did you come to play, too?\n",
-                "Wanna play battle with me?\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You were just toying with me!"
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

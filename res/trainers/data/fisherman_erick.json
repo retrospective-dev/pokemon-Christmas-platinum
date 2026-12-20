@@ -52,15 +52,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve landed the most fish Pokémon\n",
-                "in the world. I’m next!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Being number one in the world doesn’t\n",
-                "mean a thing...\n"
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
             ]
         },
         {

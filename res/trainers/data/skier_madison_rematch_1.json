@@ -28,7 +28,11 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The conditions weren’t very good.\n"
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         }
     ]
 }

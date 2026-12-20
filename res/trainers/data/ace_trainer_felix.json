@@ -41,13 +41,17 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "Welcome to my Pokémon show!\r"
+            "en_US": [
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Did you enjoy the show?\n",
-                "Super fabulous, wasn’t it?\n"
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
             ]
         },
         {

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 86
+            "garbage": 86,
+            "en_US": [
+                "I’m singing at the Christmas\n",
+                "concert tonight! Let me warm\r",
+                "up with a battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 5
+            "garbage": 5,
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

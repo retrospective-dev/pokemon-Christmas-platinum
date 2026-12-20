@@ -41,15 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whilst exploring the ruins, I spotted\n",
-                "a Trainer! I must investigate!\r"
+                "I’m searching for ancient\n",
+                "Christmas decorations in the\r",
+                "ruins!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My investigation has revealed the\n",
-                "Trainer to be tough! Ouch...\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

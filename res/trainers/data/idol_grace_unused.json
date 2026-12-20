@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll let you join my fan club if you can\n",
-                "beat me!\r"
+                "My Clefairy has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Ouch! Are you one of those loyal\n",
-                "fans? You sure are rowdy!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

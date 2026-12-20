@@ -56,17 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What, were you just dawdling around\n",
-                "hoping I’d notice you for a battle?\r",
-                "You know you’re going to get whupped\n",
-                "here, don’t you?\r"
+                "Let’s see if you’re good\n",
+                "enough to be my Christmas\r",
+                "challenge!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I kinda deserved that, didn’t I?\n",
-                "I gotta stop mouthing off like that...\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

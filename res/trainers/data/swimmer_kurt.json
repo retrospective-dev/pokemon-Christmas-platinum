@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Check out my physique! The rough\n",
-                "seas sculpted this awesome body!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ve got a muscular physique, but\n",
-                "there’s no strength behind it...\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

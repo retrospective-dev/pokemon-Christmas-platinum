@@ -39,16 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I train at a Pokémon Gym, too.\r",
-                "Don’t think you’re going to win\n",
-                "easily!\r"
+                "The sea’s freezing, but I swim\n",
+                "every Christmas Day! Battle me\r",
+                "while I thaw!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Master Wake...\n",
-                "I mean, Crasher Wake, sorry!\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

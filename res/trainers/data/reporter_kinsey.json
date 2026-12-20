@@ -29,7 +29,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The media is the victim!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         }
     ]
 }

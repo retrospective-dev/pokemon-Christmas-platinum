@@ -48,7 +48,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Your heart burns as hot as mine!\n"
+            "en_US": [
+                "You’re colder than the\n",
+                "blizzard!\n"
+            ]
         }
     ]
 }

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 62
+            "garbage": 62,
+            "en_US": [
+                "Christmas came early! A\n",
+                "challenger!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

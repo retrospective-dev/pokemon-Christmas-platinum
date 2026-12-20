@@ -24,15 +24,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "When a Trainer and a Pokémon bond\n",
-                "as one, a wondrous power is born...\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Urmmm...\n",
-                "Urrrrmmmmm...\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

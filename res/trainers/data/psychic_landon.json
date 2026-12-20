@@ -41,13 +41,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Now we shall battle, and from it will\n",
-                "emerge one loser...\r"
+                "I’ll unwrap your strategy like\n",
+                "a present!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "...!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -24,15 +24,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You avoided the long way around?\n",
-                "Let’s see why you’d do that!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Now I understand why you decided to\n",
-                "battle with me.\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

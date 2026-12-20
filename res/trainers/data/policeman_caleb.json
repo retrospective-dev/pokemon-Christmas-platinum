@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whether there are problems or not, or\n",
-                "if crimes have been committed or not,\f",
-                "I still go out on patrol.\r"
+                "I’m patrolling for anyone\n",
+                "who’s been naughty this\r",
+                "Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Big trouble! Officer in need\n",
-                "of assistance!\n"
+                "You’re cleared for Christmas!\n"
             ]
         },
         {

@@ -204,11 +204,9 @@
     {
       "id": "EternaCity_Text_IllLetYouKeepPokemon",
       "en_US": [
-        "Hey, you! Yeah, you, Trainer!\r",
-        "Errr...\n",
-        "It’s OK. Never mind. You look tough.\r",
-        "I won’t take... Um, I’ll just let you\n",
-        "keep your Pokémon. Carry on!"
+        "I go sledging down the hill\n",
+        "behind town every winter. Best\r",
+        "run in Sinnoh!"
       ]
     },
     {
@@ -273,23 +271,25 @@
     {
       "id": "EternaCity_Text_TheySayThisIsAnOldCity",
       "en_US": [
-        "They say this is an old city.\r",
-        "It doesn’t look it, though.\n",
-        "Not with all these tall buildings."
+        "Somebody built a snowman of\n",
+        "every legendary Pokémon. The\r",
+        "town square looks amazing!"
       ]
     },
     {
       "id": "EternaCity_Text_EternaCitysNotLikeBefore",
       "en_US": [
-        "Eterna City’s not anything like it\n",
-        "was before, way back in the day."
+        "Eterna’s history goes back\n",
+        "thousands of years. So do some\r",
+        "of our fruitcakes."
       ]
     },
     {
       "id": "EternaCity_Text_AwesomePokemonFromLongAgo",
       "en_US": [
-        "They say this is an awesome Pokémon\n",
-        "that people saw long ago."
+        "The old statue in town is\n",
+        "wearing a knitted scarf.\r",
+        "Nobody knows who put it there."
       ]
     },
     {

@@ -42,15 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Worthy opponents... The search for\n",
-                "them drives me to travel far.\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I’ve certainly found a tough\n",
-                "adversary in you...\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

@@ -41,13 +41,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "People! Nature! Pokémon!\n",
-                "Harmony is essential!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re A-OK!\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

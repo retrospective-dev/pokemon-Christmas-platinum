@@ -29,7 +29,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, how very impressive of you.\n"
+            "en_US": [
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
+            ]
         }
     ]
 }

@@ -42,13 +42,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’re willing to battle?\n",
-                "Let me see what you have?\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Your love of Pokémon really shows!\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

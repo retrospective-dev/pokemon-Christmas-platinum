@@ -37,7 +37,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I’m totally bummed out again...\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         }
     ]
 }

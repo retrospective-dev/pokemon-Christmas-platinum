@@ -39,13 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m skiing right now, but OK.\n",
-                "As we Skiers say, “Spur thing!”\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "...I’ve hit an ice patch!\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

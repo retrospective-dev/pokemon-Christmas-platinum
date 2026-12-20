@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I let my bird Pokémon carry me to\n",
-                "wherever. And so, here I am!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Sheesh... I arrive in a new place, and\n",
-                "it turns out to be the Battle Zone...\n"
+                "That was colder than the snow\n",
+                "outside!\n"
             ]
         },
         {

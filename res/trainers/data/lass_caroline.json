@@ -37,15 +37,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "A forest inside a Gym...\n",
-                "Shocking, isn’t it?\r"
+                "My Cherubi wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Giggle...\n",
-                "The clock will turn now.\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

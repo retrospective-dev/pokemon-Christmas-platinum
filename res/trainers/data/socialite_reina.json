@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve never battled a young Trainer like\n",
-                "yourself. It’s quite nerve wracking.\r"
+                "Darling, my Christmas party\n",
+                "needs a guest of honour.\r",
+                "Battle me first!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, dear... That wasn’t anything like\n",
-                "battling with my friends.\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

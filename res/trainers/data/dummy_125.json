@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 31
+            "garbage": 31,
+            "en_US": [
+                "Snowflakes in my hair and a\n",
+                "battle ahead. Perfect!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 23
+            "garbage": 23,
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

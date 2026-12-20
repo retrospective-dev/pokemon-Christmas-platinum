@@ -48,15 +48,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Water Pokémon sure get happy when\n",
-                "it rains. So do I!\r"
+                "I’m trying to catch a\n",
+                "Christmas Magikarp for dinner.\r",
+                "Battle me while I wait!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oof. Just got trampled right under\n",
-                "your feet that time!\n"
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
             ]
         },
         {

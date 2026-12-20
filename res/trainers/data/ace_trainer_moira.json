@@ -55,11 +55,16 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "Please don’t hold anything back.\r"
+            "en_US": [
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Hmm...\n"
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

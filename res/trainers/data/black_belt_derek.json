@@ -22,13 +22,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Check the sharpness of my fighting\n",
-                "Pokémon’s moves.\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve dulled its sharpness...\n"
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

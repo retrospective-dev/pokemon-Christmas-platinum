@@ -53,14 +53,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "By focusing on only one type, you can\n",
-                "really see the strengths and\f",
-                "weaknesses of that Pokémon.\r"
+                "Let’s see if you’re good\n",
+                "enough to be my Christmas\r",
+                "challenge!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My focus was too narrow minded..."
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

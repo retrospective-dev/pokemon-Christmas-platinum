@@ -29,7 +29,11 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The media is the victim!\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         }
     ]
 }

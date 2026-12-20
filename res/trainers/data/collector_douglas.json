@@ -39,16 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "For the sake of my collection, I\n",
-                "take on people I know I can’t beat.\f",
-                "That’s what a Collector does.\r"
+                "I collect Christmas ornaments\n",
+                "shaped like Pokémon! Want to\r",
+                "see? After the battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "That attack right then was remarkable!\n",
-                "You ought to be proud of it!\n"
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
             ]
         },
         {

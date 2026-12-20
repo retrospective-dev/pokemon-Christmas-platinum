@@ -21,14 +21,18 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Rainy days make me feel blue...\r",
-                "But the instant it starts to snow,\n",
-                "I’m as happy as can be!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The conditions weren’t very good.\n"
+            "en_US": [
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

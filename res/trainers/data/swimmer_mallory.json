@@ -30,17 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m a mermaid drifting among the\n",
-                "waves...\r",
-                "And a high-spirited gal who battles with\n",
-                "Pokémon!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing...\n",
-                "Makes my tears well up.\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

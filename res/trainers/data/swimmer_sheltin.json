@@ -39,15 +39,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I swim the whole year round.\n",
-                "I’m not losing a battle at sea!\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I lost at sea! But I swim here the\n",
-                "whole year round!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

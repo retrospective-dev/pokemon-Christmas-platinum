@@ -26,16 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Whether you’re a Trainer or a\n",
-                "Guitarist, it takes dedication to\f",
-                "improve your mad skills!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "My skills seem to have let me down.\n",
-                "I must have been out of tune!\n"
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
             ]
         },
         {

@@ -32,16 +32,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "In deep tunnels and caves, there’re\n",
-                "a couple things you’re sure to see.\r",
-                "ZUBAT and Ruin Maniacs!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your awesome power...\n",
-                "It’s mystifying.\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

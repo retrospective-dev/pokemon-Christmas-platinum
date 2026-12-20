@@ -37,17 +37,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hi, what kinds of Pokémon do you\n",
-                "have with you?\r",
-                "I’ll show you my Pokémon while we\n",
-                "have a battle.\r"
+                "Christmas is the cutest time\n",
+                "of year! Battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Huh? It’s over already?!\n",
-                "I thought I’d win for sure!\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

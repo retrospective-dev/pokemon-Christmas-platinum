@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 8
+            "garbage": 8,
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -60,7 +60,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Wow. I admit to being surprised.\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         }
     ]
 }

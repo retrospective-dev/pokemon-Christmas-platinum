@@ -21,13 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "How about that!\n",
-                "I’ve netted me a feisty Trainer!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I let a big win slip away...\n"
+            "en_US": [
+                "Ho ho... oh no.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

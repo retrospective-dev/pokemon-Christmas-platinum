@@ -40,15 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’m not afraid of picnicking anywhere,\n",
-                "so I’ve learned all sorts of things.\r"
+                "My Drifloon has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your toughness...\n",
-                "It’s something new to me."
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

@@ -20,11 +20,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 28
+            "garbage": 28,
+            "en_US": [
+                "Christmas in the snow is so\n",
+                "elegant, don’t you think?\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 17
+            "garbage": 17,
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 59
+            "garbage": 59,
+            "en_US": [
+                "A trainer! The best present I\n",
+                "could ask for!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 14
+            "garbage": 14,
+            "en_US": [
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

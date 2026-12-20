@@ -39,14 +39,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Well, I am fishing, but...\r",
-                "Very well!\n",
-                "I accept your challenge!\r"
+                "My Magikarp has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "A bittersweet smile is on my lips.\n"
+            "en_US": [
+                "My Magikarp needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

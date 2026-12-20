@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 24
+            "garbage": 24,
+            "en_US": [
+                "My Rattata has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 15
+            "garbage": 15,
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

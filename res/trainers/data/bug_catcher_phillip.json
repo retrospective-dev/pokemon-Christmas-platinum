@@ -52,11 +52,18 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "Here comes the swarm!\r"
+            "en_US": [
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Whoooh...\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

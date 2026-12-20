@@ -45,7 +45,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "OK, we lost.\n"
+            "en_US": [
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
+            ]
         }
     ]
 }

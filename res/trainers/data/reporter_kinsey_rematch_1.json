@@ -29,7 +29,9 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The media is the victim!\n"
+            "en_US": [
+                "What a Christmas scoop!\n"
+            ]
         }
     ]
 }

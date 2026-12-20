@@ -40,17 +40,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’re a Pokémon Trainer, and so\n",
-                "am I.\r",
-                "When Trainers lock eyes, that means\n",
-                "a battle is on!\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing makes me mad, but that\n",
-                "was still a bunch of fun!"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

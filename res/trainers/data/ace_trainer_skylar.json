@@ -56,17 +56,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I was born in Floaroma Town.\n",
-                "I’m sure thrilled to be here.\r",
-                "It took a long time to get here.\n",
-                "We’re not going to lose again!\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "We went down...\n",
-                "We couldn’t stick it out...\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

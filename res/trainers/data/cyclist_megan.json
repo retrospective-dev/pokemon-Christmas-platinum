@@ -21,16 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Cycling feels great!\r",
-                "It will feel even better when I beat\n",
-                "you in a battle!\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Whew!\n",
-                "You worked us over.\n"
+                "Skidded on the ice!\n"
             ]
         },
         {

@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Judo chop!\n",
-                "Pokémon battle!\r"
+                "Christmas came early! A\n",
+                "challenger!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wrroar!\n",
-                "Judo chop defeated!"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

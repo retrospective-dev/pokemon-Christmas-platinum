@@ -30,13 +30,17 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Emma: We’re tough because we battle\n",
-                "together!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
-            "en_US": "Emma: Waaah!\n"
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_1",
@@ -63,13 +67,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Lil: We’re gonna crunch and\n",
-                "munch you all up!\r"
+                "We’re battling together, just\n",
+                "like every Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
-            "en_US": "Lil: Hwaaah!\n"
+            "en_US": [
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",

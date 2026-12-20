@@ -40,13 +40,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I dress light wherever I go.\n",
-                "Hiyah!\r"
+                "I trained through every\n",
+                "snowstorm this winter! Hyah!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Achoo!\n"
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

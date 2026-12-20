@@ -28,17 +28,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "An ace has the knowledge and\n",
-                "experience of battling at high levels.\r",
-                "I’ll demonstrate what that means to\n",
-                "a noob like you!\r"
+                "An elite trainer never takes\n",
+                "Christmas off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wow...\n",
-                "I’m in the mood to sing a lullaby...\n"
+                "Even the snow’s on your side\n",
+                "today!\n"
             ]
         },
         {

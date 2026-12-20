@@ -27,7 +27,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I can see why you’re an expert...\n"
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         }
     ]
 }

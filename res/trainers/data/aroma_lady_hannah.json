@@ -31,14 +31,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh, you want to have a battle?\r",
-                "I was meaning to enter a Contest,\n",
-                "but beating you won’t take long...\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, you have us beaten.\n"
+            "en_US": [
+                "Not quite the gift I was\n",
+                "hoping for!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

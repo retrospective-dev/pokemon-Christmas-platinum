@@ -31,16 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "There is nothing here... And yet\n",
-                "there is a power lurking...\r",
-                "Were you drawn by it, as well?\r"
+                "I’ll battle you, then it’s\n",
+                "back home for hot cocoa!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The power that slumbers within you...\n",
-                "It is rather marvelous indeed...\n"
+                "That battle melted me like a\n",
+                "snowman in spring!\n"
             ]
         },
         {

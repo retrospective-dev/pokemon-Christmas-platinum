@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 66
+            "garbage": 66,
+            "en_US": [
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 19
+            "garbage": 19,
+            "en_US": [
+                "Your table is ready... for a\n",
+                "victory feast!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

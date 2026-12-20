@@ -53,13 +53,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Really? So you think you can beat me?\n",
-                "I’m an Ace Trainer, you do realize?\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I admit defeat...\n"
+            "en_US": [
+                "My Cherrim needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

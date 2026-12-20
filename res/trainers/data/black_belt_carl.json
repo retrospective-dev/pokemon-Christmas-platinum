@@ -31,13 +31,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "All right, my Pokémon squad!\n",
-                "Get out there and kick up a storm!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The squad failed to hit its stride...\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

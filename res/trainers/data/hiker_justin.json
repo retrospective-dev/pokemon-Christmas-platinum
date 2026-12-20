@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I just got through Mt. Coronet, but\n",
-                "I’ve still got energy to burn!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Whoops!\n",
-                "Taken down easily!\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

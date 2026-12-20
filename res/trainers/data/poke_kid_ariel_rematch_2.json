@@ -38,7 +38,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Pi-Pikachu!\n"
+            "en_US": [
+                "I’ll be getting coal in my\n",
+                "stocking after that...\n"
+            ]
         }
     ]
 }

@@ -66,16 +66,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What’s that?!\r",
-                "You say you have a Pokédex?\n",
-                "An authentic one!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your Pokédex fills me with such envy,\n",
-                "envy, envy...\n"
+                "Not quite the gift I was\n",
+                "hoping for!\n"
             ]
         },
         {

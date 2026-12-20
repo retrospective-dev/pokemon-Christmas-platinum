@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Your spirit’s vibes, man... I can feel\n",
-                "that you’ve got rock in your soul!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You beat me, man, but...\n",
-                "I feel totally amped to jam harder!\n"
+                "My Christmas concert is\n",
+                "cancelled...\n"
             ]
         },
         {

@@ -51,14 +51,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for love with my\n",
-                "fist! Hiyah, looooooooove!\r"
+                "I trained through every\n",
+                "snowstorm this winter! Hyah!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Argh! Crunched!\n"
+            "en_US": [
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

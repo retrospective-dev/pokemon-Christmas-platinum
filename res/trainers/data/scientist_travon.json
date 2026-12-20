@@ -26,15 +26,18 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our mission is to implement our\n",
-                "operations without question.\r",
-                "It is all for the new world order\n",
-                "that our boss will lead!\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "This won’t go unpunished...\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’re going to win!\n",
-                "That’s the future I saw!\r"
+                "My Xatu has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What I saw in the future turned out\n",
-                "to be true...\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

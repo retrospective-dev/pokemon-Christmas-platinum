@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 45
+            "garbage": 45,
+            "en_US": [
+                "Fresh snow, fresh battle!\n",
+                "Let’s go!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 9
+            "garbage": 9,
+            "en_US": [
+                "My Rattata needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

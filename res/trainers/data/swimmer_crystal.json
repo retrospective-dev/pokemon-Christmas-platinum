@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Your Pokémon doesn’t seem to be tiring\n",
-                "at all from carrying you on its back.\r",
-                "Let me see how strong it is!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I can’t take any more...\n",
-                "I’m all tired out!\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

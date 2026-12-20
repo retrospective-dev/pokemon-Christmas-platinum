@@ -27,7 +27,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I can see why you’re an expert...\n"
+            "en_US": [
+                "Ho ho... oh no.\n"
+            ]
         }
     ]
 }

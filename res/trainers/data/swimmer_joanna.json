@@ -30,13 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "People keep coming to us for battles.\n",
-                "I really don’t know why! Teehee!\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "OK, we lost.\n"
+            "en_US": [
+                "I’ll get you next Christmas!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

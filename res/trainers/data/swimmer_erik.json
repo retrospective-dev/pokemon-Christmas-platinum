@@ -21,15 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "On your marks, get set, go!\r",
-                "...When I say that, let’s start.\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Yow-ow-ow-ow!\n",
-                "My leg’s cramped up!\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

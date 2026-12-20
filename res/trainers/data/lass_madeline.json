@@ -22,13 +22,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I got a nifty-keen Gym Badge from\n",
-                "the Gym Leader in Oreburgh City!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, I lost! Lalala!\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

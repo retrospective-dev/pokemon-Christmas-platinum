@@ -20,7 +20,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re a lucky one...\n"
+            "en_US": [
+                "My team’s going to need extra\n",
+                "Christmas pudding to recover.\n"
+            ]
         }
     ]
 }

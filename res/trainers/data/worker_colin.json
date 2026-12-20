@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Fine, all righty then.\n",
-                "Just a quick battle on my break!\r"
+                "Hard hat, tinsel and a battle.\n",
+                "That’s how I do Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wahaha!\n",
-                "Mercy, I cry mercy!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

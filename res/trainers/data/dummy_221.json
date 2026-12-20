@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 18
+            "garbage": 18,
+            "en_US": [
+                "My Rattata wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 13
+            "garbage": 13,
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

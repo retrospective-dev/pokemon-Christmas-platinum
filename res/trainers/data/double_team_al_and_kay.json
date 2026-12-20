@@ -40,16 +40,15 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Al: I intend to perfect my Double\n",
-                "Battle technique.\r",
-                "That will make me better all around.\r"
+                "We’re battling together, just\n",
+                "like every Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
             "en_US": [
-                "Al: You! You’re an expert\n",
-                "double battler, too!\n"
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
             ]
         },
         {
@@ -71,16 +70,15 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Kay: I want to improve my doubles\n",
-                "technique as much as I can.\r",
-                "That will improve me as a Trainer.\r"
+                "Merry Christmas! We’re a\n",
+                "double dose of holiday cheer!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
             "en_US": [
-                "Kay: My goodness!\n",
-                "You’re great at doubles, too!"
+                "Our double Christmas wish\n",
+                "didn’t come true!\n"
             ]
         },
         {

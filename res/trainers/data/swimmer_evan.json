@@ -30,16 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Brr... I’m starting to get chilly.\n",
-                "I could use a win to get warmed up.\r"
+                "Snow’s falling, the lights are\n",
+                "up... perfect weather for a\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The chill of the sea, and the\n",
-                "coldness of defeat...\r",
-                "It’s a double whammy.\n"
+                "Brr! I’m going back in to warm\n",
+                "up. Wait...\n"
             ]
         },
         {

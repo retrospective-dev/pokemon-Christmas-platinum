@@ -40,15 +40,15 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Ty: You’re not supposed to intrude\n",
-                "on my time with Sue!\r"
+                "Merry Christmas! We’re a\n",
+                "double dose of holiday cheer!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
             "en_US": [
-                "Ty: I only have eyes for Sue.\n",
-                "Maybe that’s why we lost?\n"
+                "We’ll share our Christmas\n",
+                "pudding to cheer up.\n"
             ]
         },
         {
@@ -76,14 +76,17 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Sue: Huh?\n",
-                "You want to battle with me?\r",
-                "I will if I can team with Ty!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
-            "en_US": "Sue: I’m sorry, Ty!\n"
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",

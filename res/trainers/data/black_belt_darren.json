@@ -49,14 +49,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We’re the Karate Quads!\r",
-                "I will strike a blow for courage with\n",
-                "my fist! Hiyah, couraaaaaaaaaaage!\r"
+                "I’ve been practising all\n",
+                "through the holidays. Let’s\r",
+                "see if it paid off!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I couldn’t force my way to victory...\n"
+            "en_US": [
+                "Bah! Humbug!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

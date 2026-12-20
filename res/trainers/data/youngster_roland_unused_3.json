@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You got Pokémon! I got Pokémon!\n",
-                "Let’s see whose Pokémon is the best!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I give up! You’re too much!\n",
-                "Are you maybe a Pokémon genius?\n"
+                "I’ll ask Santa for stronger\n",
+                "Pokémon!\n"
             ]
         },
         {

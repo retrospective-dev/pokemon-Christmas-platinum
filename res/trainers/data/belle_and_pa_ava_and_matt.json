@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_1",
             "en_US": [
-                "Matt: Uhohoho! I’ll show y’all how\n",
-                "tightly I’ve bonded with my daughter!\r"
+                "Two of us, two times the\n",
+                "Christmas spirit! Let’s\r",
+                "battle!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_1",
             "en_US": [
-                "Matt: Parent-and-child power couldn’t\n",
-                "get the job done.\n"
+                "We’ll share our Christmas\n",
+                "pudding to cheer up.\n"
             ]
         },
         {
@@ -66,13 +67,16 @@
         {
             "type": "TRMSG_PRE_DOUBLE_BATTLE_2",
             "en_US": [
-                "Ava: I can get away with slacking\n",
-                "off if I have my Pokémon out!\r"
+                "Merry Christmas! We’re a\n",
+                "double dose of holiday cheer!\r"
             ]
         },
         {
             "type": "TRMSG_DOUBLE_BATTLE_DEFEAT_2",
-            "en_US": "Ava: Oh, sheesh!\n"
+            "en_US": [
+                "Even together, we lost...\n",
+                "Merry Christmas anyway!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_DOUBLE_BATTLE_2",

@@ -42,16 +42,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "When Trainers lock eyes...\r",
-                "That’s right! It’s time to let\n",
-                "their Pokémon go wild!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your Pokémon have a real peppy feel to\n",
-                "them!\n"
+                "A worthy rival to end the\n",
+                "year!\n"
             ]
         },
         {

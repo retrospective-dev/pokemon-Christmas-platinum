@@ -28,7 +28,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Wow... You’re out there.\n"
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         }
     ]
 }

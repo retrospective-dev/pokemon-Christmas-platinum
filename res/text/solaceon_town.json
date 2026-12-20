@@ -34,8 +34,9 @@
     {
       "id": "SolaceonTown_Text_BreathingInRefreshingAir",
       "en_US": [
-        "Breathing in this refreshing air...\n",
-        "It perks up Pokémon, don’t you think?"
+        "Solaceon’s so peaceful in the\n",
+        "snow. You can hear the\r",
+        "snowflakes landing."
       ]
     },
     {
@@ -59,26 +60,25 @@
     {
       "id": "SolaceonTown_Text_ImTooLittle",
       "en_US": [
-        "I’m too little, so I don’t know\n",
-        "how to battle very good.\r",
-        "The nice Day-Care Lady is raising\n",
-        "my Pokémon for me."
+        "Our whole town has dinner\n",
+        "together on Christmas Eve.\r",
+        "You’re invited!"
       ]
     },
     {
       "id": "SolaceonTown_Text_IVisitTheLostTower",
       "en_US": [
-        "Every Sunday, I visit the Lost\n",
-        "Tower..."
+        "The ruins look magical under\n",
+        "the snow. Even the Unown look\r",
+        "festive."
       ]
     },
     {
       "id": "SolaceonTown_Text_UsedToBeNothing",
       "en_US": [
-        "There used to be nothing here but\n",
-        "a road that went straight through.\r",
-        "Over time, Pokémon and people just\n",
-        "gathered, and the town came to be."
+        "My Pokémon fell asleep in\n",
+        "front of the fire. I don’t\r",
+        "have the heart to move it."
       ]
     },
     {

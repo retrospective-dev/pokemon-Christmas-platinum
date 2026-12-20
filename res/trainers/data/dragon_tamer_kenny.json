@@ -41,13 +41,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you seeking the mythical\n",
-                "Pokémon, too? Let’s battle, then!\r"
+                "Even dragons love Christmas!\n",
+                "Let’s battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "There’s nothing left...\n"
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -38,7 +38,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "We have to get tougher than this..."
+            "en_US": [
+                "Back to my patrol.\n"
+            ]
         }
     ]
 }

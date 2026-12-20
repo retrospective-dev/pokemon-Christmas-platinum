@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If it pleases you, may I challenge you\n",
-                "to a battle?\r"
+                "You look like you could use\n",
+                "some holiday cheer. A battle\r",
+                "should do it!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Bravo! Your technique is impeccable\n",
-                "for someone so young.\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

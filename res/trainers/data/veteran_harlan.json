@@ -56,15 +56,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "What do you expect to achieve here?\n",
-                "I’ll be the one to make that call!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’ve earned the right to be here.\n",
-                "Both you and your Pokémon.\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

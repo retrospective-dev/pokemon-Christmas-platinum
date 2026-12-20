@@ -21,17 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Oh, we’ll ride upon the sea,\n",
-                "in a boat, just you and me!\r",
-                "That’s the way of the Sailor!\n",
-                "Way of the Sailor. Sing it!\r"
+                "My ship’s decked with lights\n",
+                "from bow to stern! Ahoy and\r",
+                "Merry Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your Pokémon...\n",
-                "They’re looking good!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

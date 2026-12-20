@@ -39,15 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll show you the techniques I had\n",
-                "drummed into me at ski school!\r"
+                "I’ve been skiing since\n",
+                "Christmas morning! Battle me\r",
+                "on the slopes!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I don’t believe it...\n",
-                "My techniques were rebuffed...\n"
+                "Wiped out on the slopes!\n"
             ]
         },
         {

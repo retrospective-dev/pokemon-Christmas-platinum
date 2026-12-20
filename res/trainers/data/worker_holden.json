@@ -39,17 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Well! It’s not often we get a visitor\n",
-                "like you to the ironworks!\r",
-                "Let’s mark the occasion with\n",
-                "a battle!\r"
+                "Santa brought me new moves\n",
+                "this year. Want to see them?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Fire! And once more, only because I\n",
-                "feel like it, fiyaaaah!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

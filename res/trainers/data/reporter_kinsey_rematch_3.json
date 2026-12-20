@@ -29,7 +29,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The media is the victim!\n"
+            "en_US": [
+                "Wow! Merry Christmas to you,\n",
+                "winner!\n"
+            ]
         }
     ]
 }

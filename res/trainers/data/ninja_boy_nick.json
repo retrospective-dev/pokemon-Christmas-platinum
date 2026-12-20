@@ -30,13 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Speed is a ninja’s best weapon!\n",
-                "Can you keep up?\r"
+                "My Skorupi wants to battle\n",
+                "before the Christmas dinner\r",
+                "gets cold!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I did a lot to conceal myself, too...\n"
+            "en_US": [
+                "My Skorupi needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

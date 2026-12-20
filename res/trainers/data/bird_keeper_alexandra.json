@@ -29,13 +29,16 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "Look at these beautiful wings!\r"
+            "en_US": [
+                "My bird Pokémon fly the\n",
+                "Christmas cards to my friends!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh, you!\n",
-                "I’m going to peck you for that!\n"
+                "My birds need to warm their\n",
+                "wings...\n"
             ]
         },
         {

@@ -21,15 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Poof!\r",
-                "You’ve got a good eye spotting me!\r"
+                "I hid in a snowdrift to ambush\n",
+                "you! Merry Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You also saw through my weak\n",
-                "spots...\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

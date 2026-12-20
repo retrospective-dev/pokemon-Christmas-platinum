@@ -38,18 +38,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ve been around the world, going from\n",
-                "place to place training Pokémon.\r",
-                "It’s this Gym I’ve chosen to make my\n",
-                "home!\r",
-                "You can bet it’s tough!\r"
+                "My Wingull has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You!\n",
-                "You’re truly top-class tough!\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 85
+            "garbage": 85,
+            "en_US": [
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 5
+            "garbage": 5,
+            "en_US": [
+                "My Rattata needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

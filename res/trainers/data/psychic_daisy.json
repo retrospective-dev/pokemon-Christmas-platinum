@@ -31,15 +31,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Right after this, you will send out your\n",
-                "Pokémon to do battle!\r"
+                "I’m on the nice list, but I\n",
+                "battle like I’m on the naughty\r",
+                "one!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "After this, I will reluctantly hand over\n",
-                "the prize money to you...\n"
+                "You unwrapped my whole team!\n"
             ]
         },
         {

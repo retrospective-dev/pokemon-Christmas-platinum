@@ -47,7 +47,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My, you are tough.\n"
+            "en_US": [
+                "My Linoone needs a mince pie\n",
+                "and a long nap.\n"
+            ]
         }
     ]
 }

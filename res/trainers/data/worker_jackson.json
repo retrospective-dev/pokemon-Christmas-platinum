@@ -51,13 +51,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Up and down you go on the lifts.\n",
-                "Me? I like to battle!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’ve got me feeling down!\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

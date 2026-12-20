@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’d like to begin now.\n",
-                "Are you quite prepared?\r"
+                "My team’s been fed on\n",
+                "Christmas pudding. They’re\r",
+                "full of energy!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Oh!\n",
-                "How terrible of you...\n"
+                "I’ll get you next Christmas!\n"
             ]
         },
         {

@@ -270,8 +270,9 @@
     {
       "id": "PastoriaCity_Text_ImInTheMiddle",
       "en_US": [
-        "Here where I am standing, I’m\n",
-        "smack-dab in the middle of town."
+        "I’m having a Christmas party\n",
+        "for all the Pokémon from the\r",
+        "marsh. Snacks for everyone!"
       ]
     },
     {
@@ -323,10 +324,9 @@
     {
       "id": "PastoriaCity_Text_GreatMarshKeepsWeatherCool",
       "en_US": [
-        "The Great Marsh keeps the weather\n",
-        "cool in the summertime.\r",
-        "This is a good town for Water-type\n",
-        "Pokémon."
+        "The marsh froze over! The\n",
+        "Croagunk are ice skating.\r",
+        "Badly."
       ]
     },
     {

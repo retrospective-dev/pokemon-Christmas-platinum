@@ -22,13 +22,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "My Delibird hands out presents!\n",
-                "Yours is a battle!"
+                "Yours is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You unwrapped that fast!"
+                "You unwrapped that fast!\n"
             ]
         },
         {

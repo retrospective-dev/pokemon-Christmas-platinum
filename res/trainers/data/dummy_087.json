@@ -20,11 +20,21 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 18
+            "garbage": 18,
+            "en_US": [
+                "My Rattata has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "You’ve got more fight in you\n",
+                "than a Delibird with a sack of\r",
+                "presents!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

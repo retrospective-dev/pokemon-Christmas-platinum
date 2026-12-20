@@ -41,15 +41,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Ancient ruins rife with the UNOWN...\n",
-                "There has to be a meaning!\r",
-                "But its significance eludes me, and\n",
-                "that’s gotten me cranky!\r"
+                "I hung up my stocking and came\n",
+                "straight out to battle. Let’s\r",
+                "go!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "The search must continue!\n"
+            "en_US": [
+                "That was colder than the snow\n",
+                "outside!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

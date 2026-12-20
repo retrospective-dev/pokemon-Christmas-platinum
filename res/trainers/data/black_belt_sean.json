@@ -40,13 +40,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hah! Hah!\n",
-                "I’m psyched for this! Here goes!\r"
+                "I trained through every\n",
+                "snowstorm this winter! Hyah!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I don’t get why we can’t win.\n"
+            "en_US": [
+                "That was the best present I\n",
+                "got all year.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

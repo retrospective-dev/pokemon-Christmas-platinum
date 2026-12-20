@@ -27,7 +27,10 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I let a big win slip away...\n"
+            "en_US": [
+                "My Christmas wish didn’t come\n",
+                "true...\n"
+            ]
         }
     ]
 }

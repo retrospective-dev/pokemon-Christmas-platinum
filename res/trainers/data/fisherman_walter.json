@@ -24,15 +24,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I wield the stupendous power of water!\n",
-                "Don’t think you can win!\r"
+                "I finished my Christmas\n",
+                "shopping, so now I’ve got time\r",
+                "to battle you!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "But the kid wins anyway!\n",
-                "I’m just bowled over!\n"
+                "Lost you like a fish off the\n",
+                "hook... wait, I lost!\n"
             ]
         },
         {

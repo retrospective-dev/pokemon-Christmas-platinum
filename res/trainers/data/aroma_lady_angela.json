@@ -26,15 +26,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Even concealed, there is no hiding\n",
-                "the aroma of flowers.\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Just like your inability to conceal\n",
-                "your abundant skill.\n"
+                "What a lovely festive scent of\n",
+                "defeat.\n"
             ]
         },
         {

@@ -56,16 +56,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I want my Pokémon to get a taste of\n",
-                "the sweetness that is victory.\r",
-                "I can’t afford to lose this one!\r"
+                "Merry Christmas! My present to\n",
+                "you is a battle!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "This defeat has the tang of my bitter\n",
-                "tears..."
+                "Bah! Humbug!\n"
             ]
         },
         {

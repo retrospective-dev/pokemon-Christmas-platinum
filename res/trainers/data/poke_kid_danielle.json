@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hi, hi!\n",
-                "I’m a Pokémon!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "So sad...\n",
-                "So bitter...\n"
+                "My Christmas wish didn’t come\n",
+                "true...\n"
             ]
         },
         {

@@ -32,13 +32,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "Bugs are hibernating for winter,\n",
-                "so I caught these instead!"
+                "so I caught these instead!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I miss my bugs..."
+                "I miss my bugs...\n"
             ]
         },
         {

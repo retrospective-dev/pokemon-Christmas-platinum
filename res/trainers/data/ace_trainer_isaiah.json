@@ -28,14 +28,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My willpower was shaped and tempered\n",
-                "by howling blizzards.\r",
-                "I’ll bring it to bear on you!\r"
+                "Let’s see whose team is the\n",
+                "merriest!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You weren’t even fazed...\n"
+            "en_US": [
+                "You’re colder than the\n",
+                "blizzard!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

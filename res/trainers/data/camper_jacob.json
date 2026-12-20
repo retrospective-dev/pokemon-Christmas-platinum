@@ -26,13 +26,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey, how about you and me battle before\n",
-                "I go into Eterna Forest?\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "That really dampened my spirits.\n"
+            "en_US": [
+                "Well, that’s my New Year’s\n",
+                "resolution sorted: train\r",
+                "harder!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

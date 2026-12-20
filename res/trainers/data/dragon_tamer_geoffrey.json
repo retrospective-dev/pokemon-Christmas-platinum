@@ -32,13 +32,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "See the potential of dragon Pokémon!\n",
-                "The Championship is within my sights!\r"
+                "My dragons breathe fire to\n",
+                "keep me warm in the snow!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Potential doesn’t mean I can win...\n"
+            "en_US": [
+                "Even the snow’s on your side\n",
+                "today!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -22,13 +22,13 @@
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
                 "I built a snowman this morning!\n",
-                "Then it battled me. Your turn!"
+                "Then it battled me. Your turn!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Brr! My snowman’s melting!"
+                "Brr! My snowman’s melting!\n"
             ]
         },
         {

@@ -23,15 +23,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Heya, Trainer!\n",
-                "Are you being good to Mother Nature?\r"
+                "Ho ho ho! Ready for a festive\n",
+                "battle?\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Good. You seem to be a kindhearted\n",
-                "Trainer.\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Pokémon were taken from me...\n",
-                "Team Galactic did it...\r",
-                "Ever since, I’ve never forgiven\n",
-                "their faces...\r"
+                "Even tough guys love\n",
+                "Christmas! Battle me!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Gwaaaaaah!\n"
+            "en_US": [
+                "...Merry Christmas, I guess.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

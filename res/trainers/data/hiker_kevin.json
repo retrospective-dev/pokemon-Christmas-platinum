@@ -49,15 +49,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Wahaha!\n",
-                "Laughter brings good fortune!\r"
+                "Snowy trails, rocky paths...\n",
+                "and a battle at the end! Merry\r",
+                "Christmas!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wahahaha! There’s nothing that\n",
-                "I can do but laugh!\n"
+                "Ho ho... oh no.\n"
             ]
         },
         {

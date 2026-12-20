@@ -23,16 +23,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "May we have a battle, please?\r",
-                "It will be something to lighten up this\n",
-                "boring picnic with.\r"
+                "My Raichu has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "We’re not going to win if we play\n",
-                "around like that...\n"
+                "You’re definitely on the nice\n",
+                "list. And on my list of strong\r",
+                "trainers!\n"
             ]
         },
         {

@@ -37,15 +37,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Only those who want to win can\n",
-                "challenge a Pokémon Gym!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Gggh...\n",
-                "This is humiliating!\n"
+                "I lost, but I’m still in the\n",
+                "Christmas spirit!\n"
             ]
         },
         {

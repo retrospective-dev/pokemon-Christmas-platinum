@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 85
+            "garbage": 85,
+            "en_US": [
+                "I’m singing at the Christmas\n",
+                "concert tonight! Let me warm\r",
+                "up with a battle!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 5
+            "garbage": 5,
+            "en_US": [
+                "I’ll sing a sad Christmas\n",
+                "song...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

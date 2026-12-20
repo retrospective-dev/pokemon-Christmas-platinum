@@ -46,7 +46,9 @@
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Kerrrash!"
+            "en_US": [
+                "You unwrapped my whole team!\n"
+            ]
         }
     ]
 }

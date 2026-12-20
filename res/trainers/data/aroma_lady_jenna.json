@@ -52,16 +52,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "My Grass-type Pokémon can dole out\n",
-                "special attacks...\r",
-                "I won’t let you win easily!\r"
+                "A trainer! The best present I\n",
+                "could ask for!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "The more beautiful a flower,\n",
-                "the faster it withers...\n"
+                "Bah! Humbug!\n"
             ]
         },
         {

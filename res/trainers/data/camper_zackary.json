@@ -23,15 +23,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It’s a long way between Floaroma\n",
-                "and Eterna City. So, let’s battle!\r"
+                "Let’s make this battle a\n",
+                "Christmas memory!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wawawaah!\n",
-                "I’m out of Pokémon that can go!\n"
+                "That was the best present I\n",
+                "got all year.\n"
             ]
         },
         {

@@ -40,15 +40,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Every drop of sweat I shed makes\n",
-                "me that much stronger!\r"
+                "Tis the season to battle! Here\n",
+                "I come!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I should be lighter by the amount of\n",
-                "sweat I just shed!\r"
+                "My festive fists failed me!\n"
             ]
         },
         {

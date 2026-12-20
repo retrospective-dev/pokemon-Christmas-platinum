@@ -41,13 +41,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "When eyes meet...\n",
-                "That’s when a battle starts!\r"
+                "My Dugtrio has been looking\n",
+                "forward to this since\r",
+                "Christmas Eve!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You won’t let me win?\n"
+            "en_US": [
+                "A worthy rival to end the\n",
+                "year!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",
