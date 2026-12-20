@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_EternaCity",
   "textBank": "TEXT_BANK_ETERNA_CITY_DP_GYM",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
+  "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_OREBURGH_GYM",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",

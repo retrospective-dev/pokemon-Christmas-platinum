@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_JubilifeTV",
   "textBank": "TEXT_BANK_JUBILIFE_TV_3F_GLOBAL_RANKING_ROOM",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
+  "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_2",
   "mapType": "MAP_TYPE_INDOORS",

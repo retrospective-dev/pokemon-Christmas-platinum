@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_Route217",
   "textBank": "TEXT_BANK_ROUTE_217_NORTHEAST_HOUSE",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
+  "weather": "OVERWORLD_WEATHER_30",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",

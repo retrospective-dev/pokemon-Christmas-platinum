@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_Route218",
   "textBank": "TEXT_BANK_ROUTE_218_GATE_TO_JUBILIFE_CITY",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
+  "weather": "OVERWORLD_WEATHER_CLEAR",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",
