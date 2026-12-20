@@ -19,11 +19,11 @@
         },
         {
             "level": 20,
-            "species": "SPECIES_SNOVER"
+            "species": "SPECIES_ROSELIA"
         },
         {
             "level": 19,
-            "species": "SPECIES_SNEASEL"
+            "species": "SPECIES_PONYTA"
         },
         {
             "level": 19,
@@ -31,7 +31,7 @@
         },
         {
             "level": 21,
-            "species": "SPECIES_ROSELIA"
+            "species": "SPECIES_SNOVER"
         },
         {
             "level": 21,
