@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_GalacticHQ",
   "textBank": "TEXT_BANK_GALACTIC_HQ_B2F",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_26",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_2",
   "mapType": "MAP_TYPE_INDOORS",

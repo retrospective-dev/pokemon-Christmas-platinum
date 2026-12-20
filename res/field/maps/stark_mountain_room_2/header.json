@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_StarkMountain",
   "textBank": "TEXT_BANK_STARK_MOUNTAIN_ROOM_2",
   "popupStyle": "MAP_LABEL_WINDOW_CAVE",
-  "weather": "OVERWORLD_WEATHER_28",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_STARK_MOUNTAIN_ROOM_2",
   "battleBackground": "BACKGROUND_CAVE_2",
   "mapType": "MAP_TYPE_CAVE",

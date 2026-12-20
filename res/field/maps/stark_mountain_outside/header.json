@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_StarkMountain",
   "textBank": "TEXT_BANK_STARK_MOUNTAIN_OUTSIDE",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_SLOW_ASHFALL",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_DEFAULT",
   "battleBackground": "BACKGROUND_MOUNTAIN",
   "mapType": "MAP_TYPE_OUTDOORS",

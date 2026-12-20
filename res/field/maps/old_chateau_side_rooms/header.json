@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_OldChateau",
   "textBank": "TEXT_BANK_OLD_CHATEAU_SIDE_ROOMS",
   "popupStyle": "MAP_LABEL_WINDOW_INDOORS",
-  "weather": "OVERWORLD_WEATHER_27",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_3",
   "mapType": "MAP_TYPE_CAVE",

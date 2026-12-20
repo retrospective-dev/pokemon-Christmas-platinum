@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_SolaceonRuins",
   "textBank": "TEXT_BANK_SOLACEON_RUINS_ROOM_1",
   "popupStyle": "MAP_LABEL_WINDOW_CAVE",
-  "weather": "OVERWORLD_WEATHER_29",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_CAVE",
   "battleBackground": "BACKGROUND_CAVE_2",
   "mapType": "MAP_TYPE_CAVE",

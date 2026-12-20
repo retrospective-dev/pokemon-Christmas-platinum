@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_OreburghGate",
   "textBank": "TEXT_BANK_OREBURGH_GATE_B1F",
   "popupStyle": "MAP_LABEL_WINDOW_CAVE",
-  "weather": "OVERWORLD_WEATHER_CLOUDY",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_CAVE",
   "battleBackground": "BACKGROUND_CAVE_1",
   "mapType": "MAP_TYPE_CAVE",

@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_Cafe",
   "textBank": "TEXT_BANK_CAFE",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_CLEAR",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_3",
   "mapType": "MAP_TYPE_INDOORS",

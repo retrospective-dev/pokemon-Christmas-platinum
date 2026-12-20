@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_LakeAcuity",
   "textBank": "TEXT_BANK_LAKE_ACUITY",
   "popupStyle": "MAP_LABEL_WINDOW_LAKE",
-  "weather": "OVERWORLD_WEATHER_CLEAR",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_LAKE_ACUITY",
   "battleBackground": "BACKGROUND_SNOW",
   "mapType": "MAP_TYPE_CAVE",

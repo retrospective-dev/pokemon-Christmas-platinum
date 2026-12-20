@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_SunyshoreCity",
   "textBank": "TEXT_BANK_SUNYSHORE_CITY_GYM_ROOM_3",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_CLEAR",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_DEFAULT",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",

@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_SolaceonTown",
   "textBank": "TEXT_BANK_SOLACEON_TOWN_NORTHEAST_HOUSE",
   "popupStyle": "MAP_LABEL_WINDOW_TOWN",
-  "weather": "OVERWORLD_WEATHER_CLEAR",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",

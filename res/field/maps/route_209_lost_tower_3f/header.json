@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_Route209",
   "textBank": "TEXT_BANK_JUBILIFE_CITY",
   "popupStyle": "MAP_LABEL_WINDOW_ROUTE",
-  "weather": "OVERWORLD_WEATHER_FOG",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_3",
   "mapType": "MAP_TYPE_INDOORS",

@@ -4,7 +4,7 @@
   "locationName": "LocationNames_Text_EternaCity",
   "textBank": "TEXT_BANK_ETERNA_CITY_POKECENTER_2F",
   "popupStyle": "MAP_LABEL_WINDOW_WATER",
-  "weather": "OVERWORLD_WEATHER_CLEAR",
+  "weather": "OVERWORLD_WEATHER_HEAVY_SNOW",
   "cameraType": "CAMERA_TYPE_INTERIOR_ORTHOGRAPHIC",
   "battleBackground": "BACKGROUND_INDOORS_1",
   "mapType": "MAP_TYPE_INDOORS",
