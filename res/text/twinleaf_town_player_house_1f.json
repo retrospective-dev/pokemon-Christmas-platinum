@@ -431,7 +431,7 @@
       "en_US": [
         "DAN: Merry Christmas! You made\n",
         "it to Christmas Day!\r",
-        "Sean and Alisdair got here\n",
+        "Sean and David got here\n",
         "first and found the mince\r",
         "pies."
       ]
@@ -446,9 +446,9 @@
       ]
     },
     {
-      "id": "TwinleafTownPlayerHouse1F_Text_XmasAlisdair",
+      "id": "TwinleafTownPlayerHouse1F_Text_XmasDavid",
       "en_US": [
-        "ALISDAIR: Merry Christmas!\r",
+        "DAVID: Merry Christmas!\r",
         "Pull a Christmas cracker with\n",
         "me? ...Ha! I got the paper\r",
         "hat!"

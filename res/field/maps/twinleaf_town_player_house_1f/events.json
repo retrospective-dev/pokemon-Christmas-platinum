@@ -127,12 +127,12 @@
             "y": 0
         },
         {
-            "id": "LOCALID_XMAS_ALISDAIR",
+            "id": "LOCALID_XMAS_DAVID",
             "graphics_id": "OBJ_EVENT_GFX_SKIER_M",
             "movement_type": "MOVEMENT_TYPE_LOOK_WEST",
             "trainer_type": "TRAINER_TYPE_NONE",
             "hidden_flag": "FLAG_HIDE_CANALAVE_LIBRARY_1F_LUCIAN",
-            "script": "TwinleafTownPlayerHouse1F_XmasAlisdair",
+            "script": "TwinleafTownPlayerHouse1F_XmasDavid",
             "initial_dir": "DIR_WEST",
             "data": [],
             "movement_range_x": 0,

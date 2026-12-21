@@ -16,7 +16,7 @@
     ScriptEntry TwinleafTownPlayerHouse1F_OnFrame_Postgame
     ScriptEntry TwinleafTownPlayerHouse1F_XmasDan
     ScriptEntry TwinleafTownPlayerHouse1F_XmasSean
-    ScriptEntry TwinleafTownPlayerHouse1F_XmasAlisdair
+    ScriptEntry TwinleafTownPlayerHouse1F_XmasDavid
     ScriptEntryEnd
 
 TwinleafTownPlayerHouse1F_OnTransition:
@@ -843,6 +843,6 @@ TwinleafTownPlayerHouse1F_XmasSean:
     NPCMessage TwinleafTownPlayerHouse1F_Text_XmasSean
     End
 
-TwinleafTownPlayerHouse1F_XmasAlisdair:
-    NPCMessage TwinleafTownPlayerHouse1F_Text_XmasAlisdair
+TwinleafTownPlayerHouse1F_XmasDavid:
+    NPCMessage TwinleafTownPlayerHouse1F_Text_XmasDavid
     End

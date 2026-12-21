@@ -44,7 +44,7 @@ the DS clock (minutes still tick; the date and weekday are untouched):
 After you beat Cynthia and enter the Hall of Fame it becomes Christmas Day, 09:00.
 Lighting, day/night Pokémon and anything else that reads the clock follow this.
 
-Post-game: after the Hall of Fame, Dan, Sean and Alisdair are spending Christmas Day in the
+Post-game: after the Hall of Fame, David, Dan and Sean are spending Christmas Day in the
 player's house in Twinleaf (downstairs, by the rug). Talk to them for their Christmas greetings.
 
 Christmas Eve story: Professor Rowan opens on Christmas Eve, Team Galactic is stealing every
