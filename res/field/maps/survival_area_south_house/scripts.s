@@ -3,6 +3,9 @@
 
 
     ScriptEntry SurvivalAreaSouthHouse_BlackBelt
+    ScriptEntry SurvivalAreaSouthHouse_XmasHost
+    ScriptEntry SurvivalAreaSouthHouse_XmasSean
+    ScriptEntry SurvivalAreaSouthHouse_XmasAlisdair
     ScriptEntryEnd
 
 SurvivalAreaSouthHouse_BlackBelt:
@@ -29,4 +32,16 @@ SurvivalAreaSouthHouse_BagIsFull:
     CallCommonScript CommonScript_BagIsFull
     CloseMessage
     ReleaseAll
+    End
+
+SurvivalAreaSouthHouse_XmasHost:
+    NPCMessage SurvivalAreaSouthHouse_Text_XmasHost
+    End
+
+SurvivalAreaSouthHouse_XmasSean:
+    NPCMessage SurvivalAreaSouthHouse_Text_XmasSean
+    End
+
+SurvivalAreaSouthHouse_XmasAlisdair:
+    NPCMessage SurvivalAreaSouthHouse_Text_XmasAlisdair
     End

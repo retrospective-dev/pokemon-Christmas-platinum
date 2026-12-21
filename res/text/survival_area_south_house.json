@@ -19,6 +19,34 @@
         "Your opponent will think twice about\n",
         "poisoning or paralyzing your Pokémon."
       ]
+    },
+    {
+      "id": "SurvivalAreaSouthHouse_Text_XmasHost",
+      "en_US": [
+        "RETRO: Merry Christmas! You\n",
+        "made it to Christmas Day!\r",
+        "Sean and Alisdair got here\n",
+        "first and found the mince\r",
+        "pies."
+      ]
+    },
+    {
+      "id": "SurvivalAreaSouthHouse_Text_XmasSean",
+      "en_US": [
+        "SEAN: Merry Christmas!\r",
+        "We got snowed in here on\n",
+        "Christmas Eve. Best Christmas\r",
+        "ever!"
+      ]
+    },
+    {
+      "id": "SurvivalAreaSouthHouse_Text_XmasAlisdair",
+      "en_US": [
+        "ALISDAIR: Merry Christmas!\r",
+        "Pull a Christmas cracker with\n",
+        "me? ...Ha! I got the paper\r",
+        "hat!"
+      ]
     }
   ]
 }

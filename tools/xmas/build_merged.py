@@ -41,6 +41,31 @@ def merge_palettes(v,a,x):
         out[p['off']:p['off']+2*p['n']]=x[q['off']:q['off']+2*q['n']]; n+=1
     return bytes(out) if n else None
 merge_narc_members('fielddata/areadata/area_map_tex/map_tex_set.narc', merge_palettes)
+def keep_ap(v,a,x): return None   # never override a member AP changed
+def script_entries(b):
+    """Gen 4 script file: s32 offsets (relative to the end of each field) until the u16 0xFD13 marker."""
+    ents=[];pos=0
+    while struct.unpack_from('<H',b,pos)[0]!=0xFD13:
+        rel=struct.unpack_from('<i',b,pos)[0]; ents.append(pos+4+rel); pos+=4
+    return ents,pos+2
+def append_script_entries(v,a,x):
+    """AP rewrote this map's script: keep AP's code and entries, append the entries Christmas added."""
+    ve,_=script_entries(v); ae,acode=script_entries(a); xe,_=script_entries(x)
+    if len(xe)<=len(ve) or xe[:len(ve)]!=[e for e in xe[:len(ve)]]: return None
+    extra=xe[len(ve):]; start=min(extra)
+    if any(e<max(xe[:len(ve)]) for e in extra): return None      # added scripts must sit after the originals
+    tail=x[start:]
+    n=len(ae)+len(extra); hdr=4*n+2; shift=hdr-acode
+    body=a[acode:]
+    if len(body)%2: body+=b'\0'
+    targets=[t+shift for t in ae]+[hdr+len(body)+(e-start) for e in extra]
+    out=bytearray()
+    for k,t in enumerate(targets): out+=struct.pack('<i',t-(4*k+4))
+    out+=struct.pack('<H',0xFD13)+body+tail
+    log.append(f'   script merged: AP {len(ae)} entries + {len(extra)} Christmas entries')
+    return bytes(out)
+merge_narc_members('fielddata/script/scr_seq.narc', append_script_entries)
+merge_narc_members('fielddata/eventdata/zone_event.narc', keep_ap)
 # 3) text: bank swap; on conflict merge message by message
 def merge_bank(v,a,x):
     sv,mv=gen4msg.decode(v); sa,ma=gen4msg.decode(a); sx,mx=gen4msg.decode(x)
