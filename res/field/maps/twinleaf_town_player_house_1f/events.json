@@ -95,6 +95,51 @@
             "x": 6,
             "z": 10,
             "y": 1
+        },
+        {
+            "id": "LOCALID_XMAS_DAN",
+            "graphics_id": "OBJ_EVENT_GFX_ACE_TRAINER_M",
+            "movement_type": "MOVEMENT_TYPE_LOOK_WEST",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_CANALAVE_LIBRARY_1F_LUCIAN",
+            "script": "TwinleafTownPlayerHouse1F_XmasDan",
+            "initial_dir": "DIR_WEST",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 9,
+            "z": 8,
+            "y": 0
+        },
+        {
+            "id": "LOCALID_XMAS_SEAN",
+            "graphics_id": "OBJ_EVENT_GFX_HIKER",
+            "movement_type": "MOVEMENT_TYPE_LOOK_WEST",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_CANALAVE_LIBRARY_1F_LUCIAN",
+            "script": "TwinleafTownPlayerHouse1F_XmasSean",
+            "initial_dir": "DIR_WEST",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 9,
+            "z": 7,
+            "y": 0
+        },
+        {
+            "id": "LOCALID_XMAS_ALISDAIR",
+            "graphics_id": "OBJ_EVENT_GFX_SKIER_M",
+            "movement_type": "MOVEMENT_TYPE_LOOK_WEST",
+            "trainer_type": "TRAINER_TYPE_NONE",
+            "hidden_flag": "FLAG_HIDE_CANALAVE_LIBRARY_1F_LUCIAN",
+            "script": "TwinleafTownPlayerHouse1F_XmasAlisdair",
+            "initial_dir": "DIR_WEST",
+            "data": [],
+            "movement_range_x": 0,
+            "movement_range_z": 0,
+            "x": 9,
+            "z": 9,
+            "y": 0
         }
     ],
     "warp_events": [

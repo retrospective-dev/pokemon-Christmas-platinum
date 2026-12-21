@@ -425,6 +425,34 @@
         "The Leftovers are from Christmas dinner.\n",
         "Your Pokémon can snack on them!\r"
       ]
+    },
+    {
+      "id": "TwinleafTownPlayerHouse1F_Text_XmasDan",
+      "en_US": [
+        "DAN: Merry Christmas! You made\n",
+        "it to Christmas Day!\r",
+        "Sean and Alisdair got here\n",
+        "first and found the mince\r",
+        "pies."
+      ]
+    },
+    {
+      "id": "TwinleafTownPlayerHouse1F_Text_XmasSean",
+      "en_US": [
+        "SEAN: Merry Christmas!\r",
+        "We got snowed in here on\n",
+        "Christmas Eve. Best Christmas\r",
+        "ever!"
+      ]
+    },
+    {
+      "id": "TwinleafTownPlayerHouse1F_Text_XmasAlisdair",
+      "en_US": [
+        "ALISDAIR: Merry Christmas!\r",
+        "Pull a Christmas cracker with\n",
+        "me? ...Ha! I got the paper\r",
+        "hat!"
+      ]
     }
   ]
 }

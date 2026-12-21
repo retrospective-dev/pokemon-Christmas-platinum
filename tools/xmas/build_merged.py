@@ -25,6 +25,7 @@ def merge_narc_members(path, member_merge):
         if nx.files[i]==nv.files[i]: continue
         if na.files[i]==nv.files[i]: na.files[i]=nx.files[i]; log.append(f'{path}[{i}] swap')
         else:
+            global CUR_INDEX; CUR_INDEX=i
             new=member_merge(nv.files[i],na.files[i],nx.files[i])
             if new is not None: na.files[i]=new; log.append(f'{path}[{i}] merged')
             else: log.append(f'{path}[{i}] SKIPPED (conflict)')
@@ -42,6 +43,13 @@ def merge_palettes(v,a,x):
     return bytes(out) if n else None
 merge_narc_members('fielddata/areadata/area_map_tex/map_tex_set.narc', merge_palettes)
 def keep_ap(v,a,x): return None   # never override a member AP changed
+import re as _re
+_order=[l.strip() for l in open('/home/user/pokeplatinum/res/field/scripts.order')]
+_tb={m[1]:int(m[2]) for m in (_re.match(r'\s*TEXT_BANK_(\w+)\s*=\s*(\d+),',l) for l in open('/home/user/pokeplatinum/build/generated/text_banks.h')) if m}
+TEXT_REMAP={_order.index('scripts_twinleaf_town_player_house_1f'):_tb['TWINLEAF_TOWN_PLAYER_HOUSE_1F']}
+PENDING_TEXT={}
+CUR_INDEX=None
+def _bank(r,bi): return gen4msg.decode(bytes(ndspy.narc.NARC(r.getFileByName('msgdata/pl_msg.narc')).files[bi]))
 def script_entries(b):
     """Gen 4 script file: s32 offsets (relative to the end of each field) until the u16 0xFD13 marker."""
     ents=[];pos=0
@@ -54,7 +62,17 @@ def append_script_entries(v,a,x):
     if len(xe)<=len(ve) or xe[:len(ve)]!=[e for e in xe[:len(ve)]]: return None
     extra=xe[len(ve):]; start=min(extra)
     if any(e<max(xe[:len(ve)]) for e in extra): return None      # added scripts must sit after the originals
-    tail=x[start:]
+    tail=bytearray(x[start:])
+    if CUR_INDEX in TEXT_REMAP:
+        bi=TEXT_REMAP[CUR_INDEX]
+        seed,amsgs=PENDING_TEXT.get(bi) or _bank(A,bi); _,xmsgs=_bank(X,bi); amsgs=list(amsgs)
+        ops={bytes(x[e+8:e+10]) for e in extra}
+        assert len(ops)==1, 'appended scripts are not NPCMessage-shaped'
+        for e in extra:
+            old=x[e+10]; amsgs.append(xmsgs[old]); tail[e-start+10]=len(amsgs)-1
+        PENDING_TEXT[bi]=(seed,amsgs)
+        log.append(f'   text for appended scripts moved to bank {bi} ids {len(amsgs)-len(extra)}..{len(amsgs)-1}')
+    tail=bytes(tail)
     n=len(ae)+len(extra); hdr=4*n+2; shift=hdr-acode
     body=a[acode:]
     if len(body)%2: body+=b'\0'
@@ -76,6 +94,10 @@ def merge_bank(v,a,x):
     log.append(f'   text bank merged {n} messages')
     return gen4msg.encode(sa,out) if n else None
 merge_narc_members('msgdata/pl_msg.narc', merge_bank)
+if PENDING_TEXT:
+    nt=ndspy.narc.NARC(A.getFileByName('msgdata/pl_msg.narc'))
+    for bi,(seed,msgs) in PENDING_TEXT.items(): nt.files[bi]=gen4msg.encode(seed,msgs); log.append(f'text bank {bi}: AP messages + Christmas lines ({len(msgs)} total)')
+    A.setFileByName('msgdata/pl_msg.narc', nt.save())
 # 4) weather table (arm9): match each map header entry ignoring weather byte
 TABLE=0x020E601C-0x02000000; N=0x3798//24
 v9=V.arm9; x9=X.arm9; a9=bytearray(A.arm9)

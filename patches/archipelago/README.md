@@ -27,8 +27,8 @@ the DS clock (minutes still tick; the date and weekday are untouched):
 After you beat Cynthia and enter the Hall of Fame it becomes Christmas Day, 09:00.
 Lighting, day/night Pokémon and anything else that reads the clock follow this.
 
-Post-game: in the Survival Area (Battle Zone) south house, Retro, Sean and Alisdair are spending
-Christmas together. Talk to them for their Christmas greetings.
+Post-game: after the Hall of Fame, Dan, Sean and Alisdair are spending Christmas Day in the
+player's house in Twinleaf (downstairs, by the rug). Talk to them for their Christmas greetings.
 
 What it adds: snow-covered ground, trees and roofs outdoors, frosty lighting, heavy snowfall on
 outdoor routes and towns (no battle Hail), snowy plain/forest battle backgrounds, festive town

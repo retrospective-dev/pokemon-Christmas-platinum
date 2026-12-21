@@ -14,6 +14,9 @@
     ScriptEntry TwinleafTownPlayerHouse1F_KitchenSink
     ScriptEntry TwinleafTownPlayerHouse1F_KitchenCounter
     ScriptEntry TwinleafTownPlayerHouse1F_OnFrame_Postgame
+    ScriptEntry TwinleafTownPlayerHouse1F_XmasDan
+    ScriptEntry TwinleafTownPlayerHouse1F_XmasSean
+    ScriptEntry TwinleafTownPlayerHouse1F_XmasAlisdair
     ScriptEntryEnd
 
 TwinleafTownPlayerHouse1F_OnTransition:
@@ -831,3 +834,15 @@ TwinleafTownPlayerHouse1F_KitchenCounter:
     End
 
     .balign 4, 0
+
+TwinleafTownPlayerHouse1F_XmasDan:
+    NPCMessage TwinleafTownPlayerHouse1F_Text_XmasDan
+    End
+
+TwinleafTownPlayerHouse1F_XmasSean:
+    NPCMessage TwinleafTownPlayerHouse1F_Text_XmasSean
+    End
+
+TwinleafTownPlayerHouse1F_XmasAlisdair:
+    NPCMessage TwinleafTownPlayerHouse1F_Text_XmasAlisdair
+    End
