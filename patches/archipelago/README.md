@@ -17,6 +17,16 @@ has patched your seed.
 4. Load `Christmas_Platinum_AP.nds` in EmuHawk instead of the original and connect the BizHawk
    client as usual.
 
+Story clock: in-universe it is Christmas Eve, and the time of day follows your badges instead of
+the DS clock (minutes still tick; the date and weekday are untouched):
+
+| Badges | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---|---|---|---|---|---|---|---|---|
+| Hour | 08:00 | 10:00 | 12:00 | 14:00 | 16:00 | 17:00 | 19:00 | 21:00 | 23:00 |
+
+After you beat Cynthia and enter the Hall of Fame it becomes Christmas Day, 09:00.
+Lighting, day/night Pokémon and anything else that reads the clock follow this.
+
 What it adds: snow-covered ground, trees and roofs outdoors, frosty lighting, heavy snowfall on
 outdoor routes and towns (no battle Hail), snowy plain/forest battle backgrounds, festive town
 small talk, trainer battle lines, Poké Mart and nurse lines, town signs and flavour item

@@ -84,6 +84,48 @@ for i in [i for i in range(len(v16)) if v16[i]!=x16[i]]:
 oa[16].data=bytes(a16); oa[16].compressed=False
 A.files[oa[16].fileID]=oa[16].save(compress=False)
 A.arm9OverlayTable=ndspy.code.saveOverlayTable(oa)
+
+# 6) Badge-driven Christmas Eve clock (hook GetTimeCallback -> cave in unused ScrCmd_Unused_2A1)
+import subprocess, tempfile, os, statistics
+sys.path.insert(0,'/tmp/claude-0/s/387484131896/scratchpad/layer'); import fuzzyfind as F
+syms=F.load_syms('/home/user/pokeplatinum/build/main.nef.xMAP')
+a9=bytearray(A.arm9); v9b=bytes(V.arm9)
+need=['SaveData_Ptr','SaveData_GetVarsFlags','SaveData_GetTrainerInfo','SystemFlag_CheckGameCompleted','TrainerInfo_BadgeCount','GetTimeCallback','ScrCmd_Unused_2A1']
+hits={}
+for w in need:
+    addr,size=syms[w]; hits[w]=(addr,[0x02000000+h for h in F.find(bytes(a9),v9b[addr-0x02000000:addr-0x02000000+size])])
+shift=statistics.median([h[0]-a for a,h in hits.values() if len(h)==1])
+res={}
+for w,(addr,hs) in hits.items():
+    t,votes=(None,0)
+    if w not in ('ScrCmd_Unused_2A1','GetTimeCallback'):
+        t,votes=F.resolve_by_callers(w,syms,v9b,bytes(a9))
+    if t and votes>=2: res[w]=t&~1; log.append(f'  {w}: {t:#x} by {votes} callers')
+    elif len(hs)==1: res[w]=hs[0]; log.append(f'  {w}: {hs[0]:#x} by unique byte match')
+    else: raise SystemExit('badge time: could not resolve '+w)
+cave=res['ScrCmd_Unused_2A1']; hook=res['GetTimeCallback']+0x32
+assert a9[hook-0x02000000:hook-0x02000000+6]==bytes.fromhex('00206060 10bd'.replace(' ','')), 'unexpected GetTimeCallback tail'
+d=tempfile.mkdtemp(); asm='/tmp/claude-0/s/387484131896/scratchpad/layer/badgetime.s'
+subprocess.run(['arm-none-eabi-as','-mcpu=arm946e-s','-mthumb',asm,'-o',d+'/b.o'],check=True)
+subprocess.run(['arm-none-eabi-objcopy','-O','binary','-j','.text',d+'/b.o',d+'/b.bin'],check=True)
+code=bytearray(open(d+'/b.bin','rb').read()); assert len(code)<=syms['ScrCmd_Unused_2A1'][1]
+# encode each Thumb BL ourselves (plain Thumb->Thumb BL, never BLX)
+rel=subprocess.run(['arm-none-eabi-objdump','-r',d+'/b.o'],capture_output=True,text=True).stdout
+def bl(at,target):
+    o=target-(at+4); assert -0x400000<=o<0x400000 and o%2==0
+    return struct.pack('<HH',0xF000|((o>>12)&0x7FF),0xF800|((o>>1)&0x7FF))
+nbl=0
+for line in rel.splitlines():
+    pr=line.split()
+    if len(pr)==3 and pr[1].startswith('R_ARM_THM_CALL'):
+        o=int(pr[0],16); code[o:o+4]=bl(cave+o,res[pr[2]]); nbl+=1
+assert nbl==5, rel
+code=bytes(code)
+a9[cave-0x02000000:cave-0x02000000+len(code)]=code
+off=cave-(hook+4); hi=0xF000|((off>>12)&0x7FF); lo=0xF800|((off>>1)&0x7FF)
+a9[hook-0x02000000:hook-0x02000000+6]=struct.pack('<HHH',hi,lo,0xBD10)
+A.arm9=bytes(a9); log.append(f'badge clock: hook {hook:#x} -> cave {cave:#x} ({len(code)} bytes); '+', '.join(f'{k}={v:#x}' for k,v in res.items()))
+
 A.saveToFile(OUT)
 print('\n'.join(l for l in log if 'swap' not in l or 'narc[' not in l))
 print('member swaps:',sum('swap' in l and '[' in l for l in log),' file swaps:',sum(l.startswith('swap ') for l in log))
