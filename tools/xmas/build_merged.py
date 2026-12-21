@@ -113,9 +113,12 @@ start=best[1] if best[0]>=N-5 else None
 changed=0
 if start is None: log.append('WEATHER TABLE NOT FOUND')
 else:
-    for i in range(N):
+    for i in range(N if not __import__('os').environ.get('SKIP_WEATHER') else 0):
         if xent[i][20]!=vent[i][20] and a9[start+24*i+20]==vent[i][20]:
-            a9[start+24*i+20]=xent[i][20]; changed+=1
+            val=xent[i][20]
+            if __import__('os').environ.get('WEATHER_VALUE') and val==6: val=int(__import__('os').environ['WEATHER_VALUE'])
+            if i in [int(x) for x in (__import__('os').environ.get('WEATHER_SKIP_MAPS') or '342').split(',') if x]: continue
+            a9[start+24*i+20]=val; changed+=1
     A.arm9=bytes(a9); log.append(f'weather table at arm9+{start:#x} ({best[0]}/{N} matched): {changed} maps changed')
 # 5) Hail fix in battle overlay 16 (relocated by context)
 ov,oa,ox=V.loadArm9Overlays(),A.loadArm9Overlays(),X.loadArm9Overlays()
@@ -132,6 +135,8 @@ oa[16].data=bytes(a16); oa[16].compressed=False
 A.files[oa[16].fileID]=oa[16].save(compress=False)
 A.arm9OverlayTable=ndspy.code.saveOverlayTable(oa)
 
+import os as _os
+if _os.environ.get('SKIP_CLOCK'): A.saveToFile(OUT); print('\n'.join(log)); raise SystemExit
 # 6) Badge-driven Christmas Eve clock (hook GetTimeCallback -> cave in unused ScrCmd_Unused_2A1)
 import subprocess, tempfile, os, statistics
 sys.path.insert(0,'/tmp/claude-0/s/387484131896/scratchpad/layer'); import fuzzyfind as F

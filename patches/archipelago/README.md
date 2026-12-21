@@ -39,6 +39,9 @@ outdoor routes and towns (no battle Hail), snowy plain/forest battle backgrounds
 small talk, trainer battle lines, Poké Mart and nurse lines, town signs and flavour item
 descriptions.
 
+Route 201 keeps its snowy look but has no falling snow: falling snow there hangs the game when
+the starter battle begins.
+
 What it never touches: items, locations, encounters, trainer parties, species, moves, events or
 anything else the seed changes. Each part is only applied if that part of the ROM is exactly
 Archipelago's base version; anything else is skipped and reported.
