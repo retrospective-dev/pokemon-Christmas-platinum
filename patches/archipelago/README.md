@@ -1,0 +1,27 @@
+# Christmas Platinum — Archipelago layer
+
+For the Archipelago **Pokémon Platinum** world (ljtpetersen/platinum_archipelago, v0.2.x).
+Archipelago only accepts an unmodified ROM, so the Christmas look is added *after* Archipelago
+has patched your seed.
+
+1. Patch your seed as normal (open the `.applatinum` with the Archipelago launcher / BizHawk client).
+   You get an `.nds` next to the patch file.
+2. Install the two Python packages once:
+
+       pip install ndspy bsdiff4
+
+3. Run the layer on that `.nds` (keep the two `.zip` files next to the script):
+
+       python christmas_ap_layer.py "AP_..._P1_YourName.nds" "Christmas_Platinum_AP.nds"
+
+4. Load `Christmas_Platinum_AP.nds` in EmuHawk instead of the original and connect the BizHawk
+   client as usual.
+
+What it adds: snow-covered ground, trees and roofs outdoors, frosty lighting, heavy snowfall on
+outdoor routes and towns (no battle Hail), snowy plain/forest battle backgrounds, festive town
+small talk, trainer battle lines, Poké Mart and nurse lines, town signs and flavour item
+descriptions.
+
+What it never touches: items, locations, encounters, trainer parties, species, moves, events or
+anything else the seed changes. Each part is only applied if that part of the ROM is exactly
+Archipelago's base version; anything else is skipped and reported.
