@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Christmas Platinum player guide</title>
+<meta name="claude:search" content="A one-page setup guide for players joining an Archipelago multiworld with Christmas Platinum. It gives the one file to download, three numbered steps and quick fixes, over a snowy night scene. Also known as an Archipelago setup sheet or how-to-play card.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:dark;--bg:#10233f;--deep:#0a1830;--ink:#f4f8ff;--soft:#b9c8e2;--red:#e0313f;--panel:#173057}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:16px/1.55 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1{font:600 clamp(32px,6vw,50px)/1.05 Fredoka,system-ui,sans-serif;margin:0 0 10px}
+h2{font:600 26px Fredoka,system-ui,sans-serif;margin:0 0 14px}
+p{margin:0 0 12px;max-width:66ch}
+a{color:#ffd7db}
+.band{padding:clamp(24px,4vw,48px) max(5vw,16px)}
+.wrap{max-width:900px;margin:0 auto}
+.hero{background:linear-gradient(#0a1830,#1b3a66);position:relative;overflow:hidden}
+.hero svg{display:block;width:100%;height:auto}
+.dl{display:inline-block;margin:8px 0 6px;font:600 20px Fredoka,system-ui,sans-serif;color:#fff;background:var(--red);border-radius:14px;padding:14px 24px;text-decoration:none;min-height:52px}
+.dl:focus-visible{outline:3px solid #fff;outline-offset:3px}
+ol{list-style:none;padding:0;margin:0;display:grid;gap:14px}
+ol li{background:var(--panel);border-radius:16px;padding:18px 18px 16px 70px;position:relative}
+ol li::before{content:attr(data-n);position:absolute;left:18px;top:16px;width:38px;height:38px;border-radius:50%;background:var(--red);font:600 20px/38px Fredoka,system-ui,sans-serif;text-align:center}
+ol b{font:600 19px Fredoka,system-ui,sans-serif;display:block;margin-bottom:4px}
+.need{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(240px,100%),1fr));gap:12px}
+.need div{background:var(--deep);border-radius:14px;padding:14px 16px}
+.fix{display:grid;gap:10px}
+.fix div{border-left:4px solid var(--red);padding:4px 0 4px 14px}
+.small{color:var(--soft);font-size:14px}
+code{background:#0a1830;padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<div class="hero" aria-hidden="true">
+<svg viewBox="0 0 1200 230" preserveAspectRatio="xMidYMax slice">
+<circle cx="1030" cy="56" r="28" fill="#fff8e1" opacity=".9"/>
+<path d="M0 170 C220 130 420 160 620 140 C820 120 1000 160 1200 140 L1200 230 L0 230Z" fill="#d6e2f2"/>
+<path d="M0 200 C260 180 520 210 760 190 C960 175 1080 200 1200 192 L1200 230 L0 230Z" fill="#eef4fc"/>
+<g fill="#2f7d5a"><path d="M120 180 l40 -90 l40 90z"/><path d="M260 186 l32 -72 l32 72z"/><path d="M900 178 l36 -84 l36 84z"/><path d="M1040 186 l30 -66 l30 66z"/></g>
+<g fill="#fff"><path d="M160 90 l14 30 h-28z"/><path d="M292 114 l11 24 h-22z"/><path d="M936 94 l13 28 h-26z"/><path d="M1070 120 l10 22 h-20z"/></g>
+<g transform="translate(560 140)"><rect width="80" height="52" rx="6" fill="#e0313f"/><rect x="34" width="12" height="52" fill="#ffd54d"/><rect y="20" width="80" height="10" fill="#ffd54d"/></g>
+</svg>
+</div>
+<section class="band"><div class="wrap">
+<h1>Christmas Platinum: player setup</h1>
+<p>You're playing Pokémon Platinum in our Archipelago, with the Christmas edition. It's three steps, and you only download one file.</p>
+<a class="dl" href="https://github.com/retrospective-dev/pokemon-christmas-platinum/raw/christmas/patches/archipelago/christmas_platinum.apworld">Download christmas_platinum.apworld</a>
+<p class="small">If the button doesn't download, open the link outside this page or ask the host for the file.</p>
+</div></section>
+<section class="band" style="background:var(--deep)"><div class="wrap">
+<h2>Steps</h2>
+<ol>
+<li data-n="1"><b>Install the Christmas world</b>Install <a href="https://github.com/ArchipelagoMW/Archipelago/releases">Archipelago</a> (0.6.7 or newer). If you already have the normal Platinum world, delete <code>pokemon_platinum.apworld</code> from Archipelago's <code>custom_worlds</code> folder. Then double-click <code>christmas_platinum.apworld</code>.</li>
+<li data-n="2"><b>Open your patch file</b>The host sends you a <code>.applatinum</code> file. Double-click it. The first time, Archipelago asks for your Pokémon Platinum ROM: pick your own clean dump.</li>
+<li data-n="3"><b>Connect and play</b>Archipelago opens EmuHawk with the Christmas ROM and the BizHawk client. In the client, type the address the host gives you (for example <code>/connect archipelago.gg:12345</code>) and your slot name. Merry Christmas!</li>
+</ol>
+</div></section>
+<section class="band"><div class="wrap">
+<h2>You'll need</h2>
+<div class="need">
+<div><b>Your own Platinum ROM</b><br>A dump of your own US cartridge, Rev 0 or Rev 1. Nobody can send you one.</div>
+<div><b>BizHawk (EmuHawk)</b><br>From <a href="https://github.com/TASEmulators/BizHawk/releases">BizHawk's releases</a>, the version Archipelago's Platinum guide asks for.</div>
+<div><b>Archipelago</b><br>0.6.7 or newer, with the Christmas world installed.</div>
+</div>
+</div></section>
+<section class="band" style="background:var(--deep)"><div class="wrap">
+<h2>Quick fixes</h2>
+<div class="fix">
+<div><b>No snow when the game starts?</b> The normal Platinum world is still installed. Delete <code>pokemon_platinum.apworld</code> from <code>custom_worlds</code>, then open your <code>.applatinum</code> again.</div>
+<div><b>It says the ROM is wrong?</b> Use a clean US dump, not a file that's already been patched. Its MD5 should be <code>ab828b0d13f09469a71460a34d0de51b</code> (Rev 1) or <code>d66ad7a2a0068b5d46e0781ca4953ae9</code> (Rev 0).</div>
+<div><b>Game frozen on a black screen during a battle?</b> Reload your last save and tell the host which battle it was.</div>
+<div><b>Client won't connect?</b> Check the address and port with the host, and that your slot name matches your YAML exactly.</div>
+</div>
+</div></section>
+</body>
+</html>
