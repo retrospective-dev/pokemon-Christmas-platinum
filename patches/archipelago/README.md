@@ -3,15 +3,16 @@
 ## One-click setup (recommended)
 
 1. Install Archipelago 0.6.7 or newer.
-2. Double-click `pokemon_platinum.apworld` (or copy it into Archipelago's `custom_worlds` folder).
-   This is the Pokémon Platinum world v0.2.2 with the Christmas changes built in — it replaces the
-   normal Platinum world on your PC. The person generating the multiworld can keep the normal world.
+2. Remove the normal Platinum world if you have it (`pokemon_platinum.apworld` in `custom_worlds`),
+   then double-click `christmas_platinum.apworld` (or copy it into `custom_worlds`).
+   This is the Pokémon Platinum world v0.2.2 with the Christmas changes built in. It still counts as
+   the "Pokemon Platinum" game, so your seed and the multiworld work as normal. The person generating the multiworld can keep the normal world.
 3. When you get your `.applatinum` file, open it with the Archipelago Launcher ("Open Patch").
    The first time, pick your US Pokémon Platinum dump (Rev 0 or Rev 1).
 4. The `.nds` it makes is already the Christmas version. Play it in EmuHawk with the BizHawk client
    as normal.
 
-To go back to normal Platinum, reinstall the official Platinum `.apworld`.
+To go back to normal Platinum, remove `christmas_platinum.apworld` and reinstall the official Platinum `.apworld`.
 
 ## Manual alternative
 
