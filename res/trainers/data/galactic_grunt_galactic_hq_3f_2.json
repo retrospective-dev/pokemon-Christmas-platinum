@@ -30,13 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Intruder alert!\n",
-                "There’s something smelly about you!\r"
+                "Team Galactic is collecting\n",
+                "every present in Sinnoh\r",
+                "tonight. Yours too!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Oh, it was my own Pokémon’s smell...\n"
+            "en_US": [
+                "The boss won’t like this...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

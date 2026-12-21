@@ -30,14 +30,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Are you enjoying your unescorted,\n",
-                "unauthorized, and unsettling tour\f",
-                "of Team Galactic HQ?\r"
+                "You’re on the naughty list\n",
+                "now. Team Galactic’s naughty\r",
+                "list!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Let me do what I want!\n"
+            "en_US": [
+                "Maybe I’ll keep one present.\n",
+                "Just one.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

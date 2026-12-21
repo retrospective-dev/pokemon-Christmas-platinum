@@ -84,22 +84,22 @@
         {
             "type": "TRMSG_LAST_BATTLER",
             "en_US": [
-                "We’ve gotten out of tighter spots\n",
-                "than this plenty of times before!\n"
+                "My last Pokémon! It’s not over\n",
+                "till Christmas morning!\n"
             ]
         },
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "We’re not done yet! Neither me nor\n",
-                "my Pokémon have given up!"
+                "Don’t worry about me! Worry\n",
+                "about the presents!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What just happened?!\n",
-                "You’re telling me I lost?!\n"
+                "Gah! That’s ten hot chocolates\n",
+                "I owe you now!\n"
             ]
         }
     ]

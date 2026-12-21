@@ -39,17 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Say, listen, do you realize you’re\n",
-                "breaking hearts by being successful?\r",
-                "It’s your fault that Team Galactic\n",
-                "members are in so much pain...\r"
+                "Team Galactic is collecting\n",
+                "every present in Sinnoh\r",
+                "tonight. Yours too!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "See? You’ve left me brokenhearted,\n",
-                "too...\n"
+                "Fine! Take the presents back!\n"
             ]
         },
         {

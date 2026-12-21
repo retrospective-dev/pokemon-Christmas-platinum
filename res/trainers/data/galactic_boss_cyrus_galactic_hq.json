@@ -58,20 +58,24 @@
     "messages": [
         {
             "type": "TRMSG_LAST_BATTLER",
-            "en_US": "My last Pokémon.\n"
+            "en_US": [
+                "Even alone, I will finish what\n",
+                "I started.\n"
+            ]
         },
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "I see... I may lose if this pace\n",
-                "continues...\n"
+                "You still believe in Christmas\n",
+                "morning?\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Interesting.\n",
-                "And quite curious.\n"
+                "So this is the strength people\n",
+                "get from... hope.\r",
+                "Interesting.\n"
             ]
         }
     ]

@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "Hand over those presents, kid!\n",
+                "Orders from the boss!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 16
+            "garbage": 16,
+            "en_US": [
+                "Maybe I’ll keep one present.\n",
+                "Just one.\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

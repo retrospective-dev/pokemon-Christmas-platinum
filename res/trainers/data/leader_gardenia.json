@@ -58,20 +58,22 @@
     "messages": [
         {
             "type": "TRMSG_LAST_BATTLER",
-            "en_US": "It’s not the end yet."
+            "en_US": [
+                "My last Pokémon! Let’s make it\n",
+                "count!\n"
+            ]
         },
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "Are you saying something?\n",
-                "You think you have me cornered?\n"
+                "You’re making my holly wilt!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Amazing!\n",
-                "You’re very good, aren’t you?\n"
+                "Wow! Your team’s as strong as\n",
+                "an old pine tree!\n"
             ]
         }
     ]

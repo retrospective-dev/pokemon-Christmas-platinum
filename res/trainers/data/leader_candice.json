@@ -73,22 +73,21 @@
         {
             "type": "TRMSG_LAST_BATTLER",
             "en_US": [
-                "I’m going to break the ice and bring\n",
-                "out my last-resort Pokémon!\n"
+                "Last one! Focus, focus!\n"
             ]
         },
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "I can sense your will to win, but I\n",
-                "promise you I’m not about to lose!\n"
+                "This battle’s getting me all\n",
+                "toasty!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I must say, I’ve warmed up to you!\n",
-                "I might even admire you a little.\n"
+                "Wow! Your heart’s warmer than\n",
+                "a Christmas fire!\n"
             ]
         }
     ]

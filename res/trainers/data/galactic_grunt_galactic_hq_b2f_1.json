@@ -21,15 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Well, what have we here?\n",
-                "A Trainer who’s lost their way?\r"
+                "Hand over those presents, kid!\n",
+                "Orders from the boss!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re lost but you won!\n",
-                "That burns me up to eleven!\n"
+                "The boss won’t like this...\n"
             ]
         },
         {

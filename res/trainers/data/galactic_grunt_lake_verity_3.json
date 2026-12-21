@@ -29,11 +29,17 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "en_US": "I’ll knock your Pokémon into orbit!\r"
+            "en_US": [
+                "This sack of stolen presents\n",
+                "isn’t going to guard itself!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "My mind is going orbital!\n"
+            "en_US": [
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We set off the Galactic Bomb!\n",
-                "Its blast force was phenomenal!\r"
+                "By Christmas morning, nobody\n",
+                "in Sinnoh will have a single\r",
+                "gift!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Your Pokémon attack with phenomenal\n",
-                "power...\n"
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
             ]
         },
         {

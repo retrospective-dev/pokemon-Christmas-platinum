@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 27
+            "garbage": 27,
+            "en_US": [
+                "You’re on the naughty list\n",
+                "now. Team Galactic’s naughty\r",
+                "list!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 13
+            "garbage": 13,
+            "en_US": [
+                "Our sack of presents...\n",
+                "dropped!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

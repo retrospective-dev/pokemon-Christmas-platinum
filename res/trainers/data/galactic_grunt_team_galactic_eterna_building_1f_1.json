@@ -30,14 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We are acquiring Pokémon for a most\n",
-                "astonishing undertaking!\r",
-                "Your meddling won’t be tolerated!\r"
+                "By Christmas morning, nobody\n",
+                "in Sinnoh will have a single\r",
+                "gift!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I feel like I got meddled with...\n"
+            "en_US": [
+                "The boss won’t like this...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

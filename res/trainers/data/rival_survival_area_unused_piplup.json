@@ -101,15 +101,15 @@
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "I’m not giving up till the end!\n",
-                "I can’t give up!\n"
+                "Don’t worry about me! Worry\n",
+                "about the presents!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What just went down?!\n",
-                "You wait! I’ll get tougher!\n"
+                "No way! Okay, let’s go save\n",
+                "Christmas together!\n"
             ]
         }
     ]

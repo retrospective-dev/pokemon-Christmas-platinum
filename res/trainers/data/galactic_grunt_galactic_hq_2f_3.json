@@ -30,15 +30,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You should be tired out by now.\n",
-                "It’s Team Galactic’s turn to shine!\r"
+                "Hand over those presents, kid!\n",
+                "Orders from the boss!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What? I don’t get it.\n",
-                "What’s your rush?\n"
+                "The boss won’t like this...\n"
             ]
         },
         {

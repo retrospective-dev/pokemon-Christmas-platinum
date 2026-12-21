@@ -30,19 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "...Our boss is going to do something\n",
-                "huge at the summit.\r",
-                "But here I am dealing with some pesky\n",
-                "intruder.\r",
-                "You’re spoiling the atmosphere.\n",
-                "You can lose quickly, right?\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You’re not supposed to work me\n",
-                "over like that.\n"
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
             ]
         },
         {

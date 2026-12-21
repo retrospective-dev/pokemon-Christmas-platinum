@@ -40,15 +40,15 @@
         {
             "type": "TRMSG_FIRST_DAMAGE",
             "en_US": [
-                "What do you think you’re doing to my\n",
-                "Pokémon?!"
+                "Not bad for someone on the\n",
+                "nice list!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "This can’t be?! I lost?!\n",
-                "You...you uppity brat!\n"
+                "You’re spoiling a perfectly\n",
+                "quiet Christmas!\n"
             ]
         }
     ]

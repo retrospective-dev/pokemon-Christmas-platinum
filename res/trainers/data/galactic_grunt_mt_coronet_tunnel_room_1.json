@@ -39,13 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I can’t believe you chased me here...\n",
-                "OK, let’s see how tough you are.\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Where do you get that power?!\n"
+            "en_US": [
+                "Fine! Take the presents back!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

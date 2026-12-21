@@ -55,22 +55,22 @@
         {
             "type": "TRMSG_LAST_BATTLER",
             "en_US": [
-                "Think you can take down the \n",
-                "next Pokémon like you did earlier?\n"
+                "Last one! I’m not done yet!\n"
             ]
         },
         {
             "type": "TRMSG_LAST_BATTLER_HALF_HP",
             "en_US": [
-                "No way! Not yet!\n",
-                "Not giving up!\n"
+                "You’re making this a real\n",
+                "Christmas cracker of a battle!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "W-what? That can’t be!\n",
-                "My buffed-up Pokémon!\n"
+                "You hit like a minecart full\n",
+                "of presents! Here, take the\r",
+                "badge!\n"
             ]
         }
     ]

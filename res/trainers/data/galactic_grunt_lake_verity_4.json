@@ -30,15 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "If this mission is successful, we\n",
-                "will get a nice bonus.\r"
+                "This sack of stolen presents\n",
+                "isn’t going to guard itself!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "There goes our bonus...\n",
-                "This is an epic tragedy...\n"
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
             ]
         },
         {

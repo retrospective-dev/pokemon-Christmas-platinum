@@ -21,15 +21,14 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "This is our final operation.\n",
-                "No one will interfere!\r"
+                "This sack of stolen presents\n",
+                "isn’t going to guard itself!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "You turned the tables on me...\n",
-                "I call interference...\n"
+                "The boss won’t like this...\n"
             ]
         },
         {

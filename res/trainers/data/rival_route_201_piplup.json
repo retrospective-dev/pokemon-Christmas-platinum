@@ -23,22 +23,22 @@
         {
             "type": "TRMSG_FIRST_DAMAGE",
             "en_US": [
-                "What in the...?!\n",
-                "That one hurt, you!\n"
+                "Whoa! That hit harder than a\n",
+                "snowball!\n"
             ]
         },
         {
             "type": "TRMSG_ACTIVE_BATTLER_HALF_HP",
             "en_US": [
-                "No way! We can keep going!\n",
-                "This is where we hit our stride!\n"
+                "Don’t worry about me! Worry\n",
+                "about the presents!\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "What are you saying?!\n",
-                "We ended up losing?!\n"
+                "Gah! That’s ten hot chocolates\n",
+                "I owe you now!\n"
             ]
         }
     ]

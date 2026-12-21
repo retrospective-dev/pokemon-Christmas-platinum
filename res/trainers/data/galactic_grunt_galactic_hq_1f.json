@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Who do you think you are?\n",
-                "Desecrating the halls of our HQ?!\r"
+                "You’re on the naughty list\n",
+                "now. Team Galactic’s naughty\r",
+                "list!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "A tough little Trainer is what you\n",
-                "are...\n"
+                "Fine! Take the presents back!\n"
             ]
         },
         {

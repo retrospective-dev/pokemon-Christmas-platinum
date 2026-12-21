@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Hey there, little Trainer!\n",
-                "You’re famous among Team Galactic.\r",
-                "The order has been issued--we get\n",
-                "a promotion if we put you down!\r"
+                "You’re on the naughty list\n",
+                "now. Team Galactic’s naughty\r",
+                "list!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "I just blew my promotion...\n"
+            "en_US": [
+                "The boss won’t like this...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

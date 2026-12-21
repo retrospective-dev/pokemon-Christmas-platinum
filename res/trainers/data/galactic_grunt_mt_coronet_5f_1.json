@@ -30,17 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Team Galactic will take control of\n",
-                "everything!\r",
-                "You can try all you want, but you\n",
-                "can’t do anything alone!\r"
+                "Team Galactic is collecting\n",
+                "every present in Sinnoh\r",
+                "tonight. Yours too!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "All you gave me was the taste of\n",
-                "defeat...\n"
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
             ]
         },
         {

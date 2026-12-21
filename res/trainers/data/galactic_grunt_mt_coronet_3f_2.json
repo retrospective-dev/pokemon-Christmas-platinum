@@ -21,18 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "We Grunts have two jobs.\r",
-                "One, ensure the success of our\n",
-                "operation at the summit.\r",
-                "Two, utterly destroy any intruders\n",
-                "to stop their meddling!\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I don’t accept this!\n",
-                "I will not accept this!\n"
+                "Our sack of presents...\n",
+                "dropped!\n"
             ]
         },
         {

@@ -21,15 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our objectives are incredible!\n",
-                "Too incredible for me to understand!\r",
-                "I’ll fight blindly to defend them,\n",
-                "and your intrusion won’t be forgiven!\r"
+                "By Christmas morning, nobody\n",
+                "in Sinnoh will have a single\r",
+                "gift!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "What was I fighting for, again?"
+            "en_US": [
+                "The boss won’t like this...\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

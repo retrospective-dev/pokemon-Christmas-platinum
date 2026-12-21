@@ -30,6 +30,10 @@ Lighting, day/night Pokémon and anything else that reads the clock follow this.
 Post-game: after the Hall of Fame, Dan, Sean and Alisdair are spending Christmas Day in the
 player's house in Twinleaf (downstairs, by the rug). Talk to them for their Christmas greetings.
 
+Christmas Eve story: Professor Rowan opens on Christmas Eve, Team Galactic is stealing every
+present in Sinnoh before morning, and the rival, Galactic, gym leaders, Elite Four and Champion
+all have new battle lines that follow the night through to Christmas Day.
+
 What it adds: snow-covered ground, trees and roofs outdoors, frosty lighting, heavy snowfall on
 outdoor routes and towns (no battle Hail), snowy plain/forest battle backgrounds, festive town
 small talk, trainer battle lines, Poké Mart and nurse lines, town signs and flavour item

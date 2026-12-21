@@ -48,15 +48,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "I’ll punish you in place of our\n",
-                "boss for defying Team Galactic!\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Grr...\n",
-                "I took the punishment...\n"
+                "Maybe I’ll keep one present.\n",
+                "Just one.\n"
             ]
         },
         {

@@ -39,17 +39,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "You’ve worked so hard to get here.\n",
-                "You should be proud of yourself!\r",
-                "And now, I’ll send you packing home\n",
-                "with only that happy thought!\r"
+                "This sack of stolen presents\n",
+                "isn’t going to guard itself!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Wh-- How dare you! That’s how you\n",
-                "respond to my generosity?\n"
+                "Grr! Christmas isn’t cancelled\n",
+                "YET!\n"
             ]
         },
         {

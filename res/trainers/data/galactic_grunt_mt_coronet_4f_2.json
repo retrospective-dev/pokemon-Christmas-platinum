@@ -30,16 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Team Galactic is all powerful!\r",
-                "Only a fool would show defiance to\n",
-                "the mighty might of Team Galactic!\r"
+                "By Christmas morning, nobody\n",
+                "in Sinnoh will have a single\r",
+                "gift!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Not standing up to the mighty is\n",
-                "foolish, you say...\n"
+                "The boss won’t like this...\n"
             ]
         },
         {

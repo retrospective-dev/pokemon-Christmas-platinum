@@ -41,15 +41,16 @@
         {
             "type": "TRMSG_FIRST_DAMAGE",
             "en_US": [
-                "How insolent.\n",
-                "Take a bite of this, child!\n"
+                "You’re tougher than you look\n",
+                "in that scarf.\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing to some child...\n",
-                "Being careless cost me too much.\n"
+                "Impressive. But one Trainer\n",
+                "can’t deliver every present in\r",
+                "Sinnoh.\n"
             ]
         }
     ]

@@ -20,11 +20,20 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 23
+            "garbage": 23,
+            "en_US": [
+                "Team Galactic is collecting\n",
+                "every present in Sinnoh\r",
+                "tonight. Yours too!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 25
+            "garbage": 25,
+            "en_US": [
+                "Our sack of presents...\n",
+                "dropped!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

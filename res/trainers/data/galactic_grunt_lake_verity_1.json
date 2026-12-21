@@ -21,15 +21,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "It is our mission to stall you.\n",
-                "Sorry, but we gotta do our job.\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Losing was a part of my job, too.\n",
-                "...I feel better by saying that.\n"
+                "Maybe I’ll keep one present.\n",
+                "Just one.\n"
             ]
         },
         {

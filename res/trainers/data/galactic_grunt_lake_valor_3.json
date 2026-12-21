@@ -30,13 +30,15 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "...Would you like to join the MAGIKARP\n",
-                "and flop around in the mud?\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "...Overwhelming!\n"
+            "en_US": [
+                "Fine! Take the presents back!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

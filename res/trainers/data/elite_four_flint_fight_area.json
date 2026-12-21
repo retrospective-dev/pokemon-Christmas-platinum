@@ -58,7 +58,10 @@
     "messages": [
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "...\n"
+            "en_US": [
+                "What a Christmas present that\n",
+                "battle was!\n"
+            ]
         }
     ]
 }

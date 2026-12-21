@@ -39,15 +39,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our time is coming!\n",
-                "A time for us alone!\r",
-                "We’ll send you back in time.\n",
-                "A time before you started training!\r"
+                "This sack of stolen presents\n",
+                "isn’t going to guard itself!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "Gyah!\n"
+            "en_US": [
+                "Our sack of presents...\n",
+                "dropped!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

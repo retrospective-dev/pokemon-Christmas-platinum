@@ -21,13 +21,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Our time has come!\n",
-                "It’s Team Galactic’s time now!\r"
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "When’s it gonna be my turn...\n"
+            "en_US": [
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

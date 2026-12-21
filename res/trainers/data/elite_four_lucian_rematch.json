@@ -88,16 +88,15 @@
         {
             "type": "TRMSG_LAST_BATTLER",
             "en_US": [
-                "Hmm...\n",
-                "Now what should I do...\n"
+                "My last Pokémon. The story\n",
+                "isn’t finished yet.\n"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I see...\r",
-                "Your getting past the three before\n",
-                "me was no fluke. Your power is real.\n"
+                "What a Christmas present that\n",
+                "battle was!\n"
             ]
         }
     ]

@@ -53,13 +53,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "In order for us to bring peace to\n",
-                "the world, we must control it!\r"
+                "Hand over those presents, kid!\n",
+                "Orders from the boss!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "You’re too young to understand.\n"
+            "en_US": [
+                "Grr! Christmas isn’t cancelled\n",
+                "YET!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

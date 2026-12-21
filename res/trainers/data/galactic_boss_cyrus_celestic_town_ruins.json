@@ -57,13 +57,17 @@
     "messages": [
         {
             "type": "TRMSG_LAST_BATTLER",
-            "en_US": "You’ve forced my hand this time!\n"
+            "en_US": [
+                "Even alone, I will finish what\n",
+                "I started.\n"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "Impressive.\n",
-                "Your prowess is notable.\n"
+                "So this is the strength people\n",
+                "get from... hope.\r",
+                "Interesting.\n"
             ]
         }
     ]

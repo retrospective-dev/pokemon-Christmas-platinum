@@ -21,13 +21,17 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Let’s see how good this Pokémon is!\n",
-                "I stole it from some weak Trainer.\r"
+                "You’re on the naughty list\n",
+                "now. Team Galactic’s naughty\r",
+                "list!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "en_US": "What is this?!\n"
+            "en_US": [
+                "Our sack of presents...\n",
+                "dropped!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",

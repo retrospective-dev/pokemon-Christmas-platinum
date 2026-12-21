@@ -21,8 +21,8 @@
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "This won’t do... Time to retreat.\n",
-                "This mission is a failure.\n"
+                "Grr! Christmas isn’t cancelled\n",
+                "YET!\n"
             ]
         }
     ]

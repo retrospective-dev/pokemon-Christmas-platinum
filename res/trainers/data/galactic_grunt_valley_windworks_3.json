@@ -30,15 +30,16 @@
         {
             "type": "TRMSG_PRE_BATTLE",
             "en_US": [
-                "Collecting electricity from the Valley\n",
-                "Windworks... That’s our mission.\r"
+                "By Christmas morning, nobody\n",
+                "in Sinnoh will have a single\r",
+                "gift!\r"
             ]
         },
         {
             "type": "TRMSG_DEFEAT",
             "en_US": [
-                "I really don’t like kids who also\n",
-                "happen to be tough Trainers...\n"
+                "Even Team Galactic gets coal,\n",
+                "huh?\n"
             ]
         },
         {

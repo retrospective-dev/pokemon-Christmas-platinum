@@ -4,9 +4,10 @@
     {
       "id": "RowanIntro_Text_HelloThere",
       "en_US": [
-        "Hello there!\n",
-        "It’s so very nice to meet you!\r",
-        "Welcome to the world of Pokémon!\r"
+        "Ah, there you are. Merry\n",
+        "Christmas Eve!\r",
+        "I am glad you came, even on\n",
+        "such a snowy morning.\r"
       ]
     },
     {
@@ -243,17 +244,19 @@
     {
       "id": "RowanIntro_Text_EndDialogue",
       "en_US": [
-        "All right, {STRVAR_1 3, 0, 0}, the time\n",
-        "has come.\r",
-        "Your very own tale of grand\n",
-        "adventure is about to unfold.\r",
-        "On your journey, you will meet\n",
-        "countless Pokémon and people.\r",
-        "I’m sure that along the way you will\n",
-        "discover many things, perhaps even\f",
-        "something about yourself.\r",
-        "Now, go on, leap into the world of\n",
-        "Pokémon!\r"
+        "{STRVAR_1 3, 0, 0}! Listen\n",
+        "well.\r",
+        "This morning, Team Galactic\n",
+        "began stealing Christmas\r",
+        "presents all across Sinnoh.\r",
+        "If nobody stops them, the\n",
+        "whole region will wake up\r",
+        "tomorrow to empty stockings.\r",
+        "Your journey begins on\n",
+        "Christmas Eve, and it must end\r",
+        "before Christmas morning.\r",
+        "Now go. The snow is falling,\n",
+        "and Sinnoh is counting on you!\r"
       ]
     },
     {

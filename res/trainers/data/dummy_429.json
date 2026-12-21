@@ -20,11 +20,19 @@
     "messages": [
         {
             "type": "TRMSG_PRE_BATTLE",
-            "garbage": 28
+            "garbage": 28,
+            "en_US": [
+                "No presents, no wishes. That’s\n",
+                "the Galactic way!\r"
+            ]
         },
         {
             "type": "TRMSG_DEFEAT",
-            "garbage": 24
+            "garbage": 24,
+            "en_US": [
+                "Grr! Christmas isn’t cancelled\n",
+                "YET!\n"
+            ]
         },
         {
             "type": "TRMSG_POST_BATTLE",
